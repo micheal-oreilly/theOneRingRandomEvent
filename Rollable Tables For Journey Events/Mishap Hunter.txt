@@ -1,0 +1,227 @@
+{
+    "name": "JEMishapHunter",
+    "showplayers": false,
+    "id": "-NfS3QgdcpAmoqEZ50cV",
+    "items": {
+        "-NfedMTNGMFj_OKANzQ4": {
+            "id": "-NfedMTNGMFj_OKANzQ4",
+            "name": "While foraging for food, you stumble upon a patch of poisonous berries that cause stomach cramps and nausea. The delay in the journey ensues as you recover, and the added fatigue weighs heavily on you."
+        },
+        "-NfedPtEciTA5Y4nsFs1": {
+            "id": "-NfedPtEciTA5Y4nsFs1",
+            "name": " In pursuit of game, you accidentally disturb a nest of aggressive bees. The ensuing chaos results in the Company having to retreat hastily, leading to a delay in the journey and an extra fatigue from the stings."
+        },
+        "-Nfeddq6gM36aN2gOvCC": {
+            "id": "-Nfeddq6gM36aN2gOvCC",
+            "name": "You stumble upon a patch of poisonous plants while foraging for food. After realizing the mistake, you must backtrack to find safe provisions, causing a delay in the journey and increasing fatigue."
+        },
+        "-NfedgzbOEcZdvgmpHJK": {
+            "id": "-NfedgzbOEcZdvgmpHJK",
+            "name": "During a successful hunt, you inadvertently attract the attention of a pack of wolves. Fending them off consumes time and energy, leading to a delay in the journey and added fatigue."
+        },
+        "-NfediUeJqKuJnrsp6l7": {
+            "id": "-NfediUeJqKuJnrsp6l7",
+            "name": "Tracking a herd of game leads you into a marshy area. The difficult terrain hinders your progress, resulting in a delay and the added strain of slogging through the muck, increasing fatigue."
+        },
+        "-NfedmTENLulbZNzCCmT": {
+            "id": "-NfedmTENLulbZNzCCmT",
+            "name": "While setting traps for game, you accidentally trigger one yourself. Untangling from the trap proves time-consuming, causing a delay in the journey and leaving you fatigued."
+        },
+        "-NfedokbqTslAl_Y_cwe": {
+            "id": "-NfedokbqTslAl_Y_cwe",
+            "name": "Your attempt at a stealthy approach to a potential hunting ground attracts the attention of hostile creatures. Evading them requires detouring, causing a delay in the journey and accumulating extra fatigue."
+        },
+        "-NfeduYSqT36QQbcjrrF": {
+            "id": "-NfeduYSqT36QQbcjrrF",
+            "name": "A rare and aggressive creature challenges you during the hunt. Subduing it takes longer than expected, resulting in a delay in the journey and heightened fatigue among the Company."
+        },
+        "-NfedwTe3iuDAmlzkYNO": {
+            "id": "-NfedwTe3iuDAmlzkYNO",
+            "name": "A sudden swarm of biting insects descends upon you and the hunting party. The distraction forces you to abandon the current hunting ground, causing a delay in the journey and increased fatigue."
+        },
+        "-NfedyPceW5l-0JzuJwK": {
+            "id": "-NfedyPceW5l-0JzuJwK",
+            "name": " While tracking game, you accidentally step into a hidden animal burrow. The fall is not severe, but it takes time to extricate yourself from the hole, leading to a delay in the journey and added fatigue."
+        },
+        "-Nfee0muNn3DRet9DNRp": {
+            "id": "-Nfee0muNn3DRet9DNRp",
+            "name": "Unbeknownst to you, the area you chose for hunting is a known haunt of territorial and aggressive wildlife. Fending off these creatures disrupts the hunt, causing a delay in the journey and accumulating extra fatigue."
+        },
+        "-Nfee2PgDwXej8Vh-lqq": {
+            "id": "-Nfee2PgDwXej8Vh-lqq",
+            "name": "Your attempt to climb a tree for a better vantage point during the hunt goes awry. After a minor fall, you recover, but the delay in the journey and the strain of the incident contribute to increased fatigue."
+        },
+        "-Nfee9NxftcjNSNT7e9G": {
+            "id": "-Nfee9NxftcjNSNT7e9G",
+            "name": "A swarm of bees, disturbed by your presence during a hunt, attacks the Company. Fending off the angry bees proves time-consuming, leading to a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfeeC1y422CegctWVAq": {
+            "id": "-NfeeC1y422CegctWVAq",
+            "name": "While crossing a seemingly stable stream to reach a prime hunting ground, the riverbed gives way, soaking both you and your supplies. The need to dry and rearrange equipment causes a delay in the journey and increased fatigue."
+        },
+        "-NfeeEQYB2vgmYahKrTt": {
+            "id": "-NfeeEQYB2vgmYahKrTt",
+            "name": " The aroma of your cooking attracts not only game but also a larger predator. Fending off the predator requires attention and time, leading to a delay in the journey and additional fatigue."
+        },
+        "-NfeeGsyb8WtW4qNtjMP": {
+            "id": "-NfeeGsyb8WtW4qNtjMP",
+            "name": "A sudden rockslide in the mountainous terrain disrupts your hunting path. Clearing the debris and finding an alternative route takes time, causing a delay in the journey and heightened fatigue."
+        },
+        "-NfeeIUiEMBOQY6rxoUI": {
+            "id": "-NfeeIUiEMBOQY6rxoUI",
+            "name": "You unknowingly approach a territorial beast while hunting, leading to an unexpected confrontation. Subduing the creature takes longer than anticipated, resulting in a delay in the journey and added fatigue."
+        },
+        "-NfeeOyUEcxlh91a69YW": {
+            "id": "-NfeeOyUEcxlh91a69YW",
+            "name": "While chasing game, you inadvertently disturb a nest of aggressive birds. Defending against their attacks consumes time, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfeeQQcRGwrX3jOFtoP": {
+            "id": "-NfeeQQcRGwrX3jOFtoP",
+            "name": " Attempting to harvest edible plants, you accidentally come into contact with a poisonous variety. Dealing with the effects and finding a remedy takes time, leading to a delay in the journey and increased fatigue."
+        },
+        "-NfeeSuS9LznBhkj8pp5": {
+            "id": "-NfeeSuS9LznBhkj8pp5",
+            "name": "A sudden flash flood in the lowlands catches you off guard while tracking prey. Escaping the rising waters becomes a priority, resulting in a delay in the journey and added fatigue."
+        },
+        "-NfeeUilXetacVlm-vsF": {
+            "id": "-NfeeUilXetacVlm-vsF",
+            "name": "A misjudged leap across a small ravine during the hunt leads to a minor injury. While not severe, the need to tend to the wound causes a delay in the journey and increased fatigue."
+        },
+        "-NfeeWKcgsb6iJgqNkQF": {
+            "id": "-NfeeWKcgsb6iJgqNkQF",
+            "name": "Your attempt to set up a makeshift trap goes wrong, and you find yourself entangled instead. Extricating yourself from the trap takes time, causing a delay in the journey and added fatigue."
+        },
+        "-Nfeed_nXNocMpFQ5IOk": {
+            "id": "-Nfeed_nXNocMpFQ5IOk",
+            "name": "During a successful hunt, a rare and territorial creature challenges your intrusion. Fending it off takes longer than expected, resulting in a delay in the journey and heightened fatigue for the Company."
+        },
+        "-Nfeef4duUfJb0Wt6c8f": {
+            "id": "-Nfeef4duUfJb0Wt6c8f",
+            "name": "While tracking game, you unwittingly disturb a beehive. The angered bees swarm the area, forcing you to retreat and find an alternative route, causing a delay in the journey and increased fatigue."
+        },
+        "-NfeegX0SUFwSaXi5xf-": {
+            "id": "-NfeegX0SUFwSaXi5xf-",
+            "name": "A sudden sandstorm sweeps through the landscape, obscuring your vision and disrupting the hunt. Navigating through the storm takes time, causing a delay in the journey and added fatigue."
+        },
+        "-NfeeiAUHb-FptguYJYR": {
+            "id": "-NfeeiAUHb-FptguYJYR",
+            "name": " The scent of your cooking attracts not only game but also a larger predator. Warding off the predator requires attention and time, leading to a delay in the journey and additional fatigue."
+        },
+        "-NfeejzGuHzqYt7nVlu7": {
+            "id": "-NfeejzGuHzqYt7nVlu7",
+            "name": "While traversing a rocky landscape, you accidentally disturb a nest of venomous snakes. Dealing with the threat takes time, causing a delay in the journey and heightened fatigue."
+        },
+        "-NfeeoIaYxW32keLLoID": {
+            "id": "-NfeeoIaYxW32keLLoID",
+            "name": "While hunting, you encounter a patch of quicksand that wasn't visible from a distance. Extricating yourself and your equipment takes time, resulting in a delay in the journey and increased fatigue."
+        },
+        "-Nfeepqsc8wJZF0F2zHJ": {
+            "id": "-Nfeepqsc8wJZF0F2zHJ",
+            "name": "Unintentionally intruding on a breeding ground of large insects, you and the Company must fend off the aggressive swarm. The confrontation causes a delay in the journey and heightened fatigue."
+        },
+        "-NfeerUCfCyFgQnhRZeq": {
+            "id": "-NfeerUCfCyFgQnhRZeq",
+            "name": "Attempting to cross a narrow bridge over a chasm, you disturb a nesting bird, prompting an attack. Fending off the bird leads to a delay in the journey and an extra dose of fatigue."
+        },
+        "-Nfeet1qYzimCWCRgq07": {
+            "id": "-Nfeet1qYzimCWCRgq07",
+            "name": "A sudden earthquake startles the game, making them more difficult to track and hunt. The seismic activity causes a delay in the journey and increased fatigue."
+        },
+        "-Nfeew2p8OajdhjwV0h0": {
+            "id": "-Nfeew2p8OajdhjwV0h0",
+            "name": " A misjudged jump from a ledge during the hunt results in a twisted ankle. While not severe, tending to the injury takes time, causing a delay in the journey and heightened fatigue for the Company."
+        },
+        "-Nfef8uxF93J0IiV-u1w": {
+            "id": "-Nfef8uxF93J0IiV-u1w",
+            "name": "Your attempt to cross a narrow gorge leads to a rockslide, blocking the path. Clearing the debris takes time, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfefAOnJb5TCUZA_ivK": {
+            "id": "-NfefAOnJb5TCUZA_ivK",
+            "name": " The scent of your cooking attracts a large herd of herbivores, disrupting your planned hunting grounds. Redirecting your hunt takes time, resulting in a delay in the journey and increased fatigue."
+        },
+        "-NfefCgHC4EvcAmaMTGT": {
+            "id": "-NfefCgHC4EvcAmaMTGT",
+            "name": "A sudden downpour floods the lowlands where you were tracking game. Navigating through the mud and finding a dry path causes a delay in the journey and heightened fatigue."
+        },
+        "-NfefEcNqWEtqjxp5ohU": {
+            "id": "-NfefEcNqWEtqjxp5ohU",
+            "name": "While foraging for edible plants, you inadvertently trigger a swarm of stinging insects. Escaping the swarm takes time, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfefGpy0sSLBsb_EMk_": {
+            "id": "-NfefGpy0sSLBsb_EMk_",
+            "name": "A disturbance in the ecosystem prompts nocturnal creatures to become active during the day. Adapting to the changes and adjusting your hunting strategy takes time, resulting in a delay in the journey and increased fatigue."
+        },
+        "-NfefQLhX20jTxfYjkq9": {
+            "id": "-NfefQLhX20jTxfYjkq9",
+            "name": "A disturbance in the ecosystem prompts nocturnal creatures to become active during the day. Adapting to the changes and adjusting your hunting strategy takes time, resulting in a delay in the journey and increased fatigue."
+        },
+        "-NfefScHGht1BQM3R2y_": {
+            "id": "-NfefScHGht1BQM3R2y_",
+            "name": "A sudden fog descends, making navigation and hunting challenging. Moving cautiously through the misty terrain causes a delay in the journey and increased fatigue"
+        },
+        "-NfefUiSLTa-Veshv-7A": {
+            "id": "-NfefUiSLTa-Veshv-7A",
+            "name": "The discovery of a rare and alluring plant distracts you from the primary task of hunting. Collecting samples and examining the plant causes a delay in the journey and heightened fatigue."
+        },
+        "-NfefWx4aNpML1W1BZRb": {
+            "id": "-NfefWx4aNpML1W1BZRb",
+            "name": " While tracking game, you stumble upon an ancient burial ground. Superstitious beliefs among the Company necessitate a detour, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-Nfefd51U9w6VPLkMNUO": {
+            "id": "-Nfefd51U9w6VPLkMNUO",
+            "name": "While foraging for edible plants, you inadvertently disturb a nest of aggressive insects. Fending off the swarm takes time, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfegHuZw8WYO7Gdnfby": {
+            "id": "-NfegHuZw8WYO7Gdnfby",
+            "name": "While foraging for food, you come across an ancient, eerie statue surrounded by a swarm of unsettling shadows. Investigating the mysterious site takes time, causing a delay in the journey and heightened fatigue."
+        },
+        "-NfegOAwbKU98UvvGqgH": {
+            "id": "-NfegOAwbKU98UvvGqgH",
+            "name": "During the hunt, you stumble upon a patch of enchanted mushrooms that emit a disorienting glow. The need to navigate carefully around them results in a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfegRd6aj1C2L6tPiT3": {
+            "id": "-NfegRd6aj1C2L6tPiT3",
+            "name": "The game you were tracking leads you into a grove of elusive and swift creatures. The chase takes longer than expected, causing a delay in the journey and accumulating extra fatigue."
+        },
+        "-NfegeUowlw5TR63Du5q": {
+            "id": "-NfegeUowlw5TR63Du5q",
+            "name": "The landscape suddenly transforms, and the path you were following becomes a shifting labyrinth. Navigating through the ever-changing maze takes time, causing a delay in the journey and an extra dose of fatigue."
+        },
+        "-NfegkYcgBZn7xL6WQE6": {
+            "id": "-NfegkYcgBZn7xL6WQE6",
+            "name": "Your attempt to gather herbs for medicinal purposes leads to the accidental release of magical spores. The need to wait until the effects wear off contributes to a delay in the journey and increased fatigue."
+        },
+        "-NfegvxM3pVwEUrhq60S": {
+            "id": "-NfegvxM3pVwEUrhq60S",
+            "name": "Your attempt to trap game goes awry when a misstep alerts the creatures to your presence. The chase leads you off the planned path, causing a delay in the journey and adding to your fatigue."
+        },
+        "-Nfeh4_aRpaqZZ9BX8_v": {
+            "id": "-Nfeh4_aRpaqZZ9BX8_v",
+            "name": "A normally docile herbivore unexpectedly becomes aggressive during the hunt. The ensuing struggle disrupts the journey, requiring the Company to take a longer, more cautious route, leading to extra fatigue."
+        },
+        "-Nfeh7rJ51VSDjuyq2jq": {
+            "id": "-Nfeh7rJ51VSDjuyq2jq",
+            "name": " Unpredictable terrain hampers your tracking skills, causing you to lose your way temporarily. The detour adds time to the journey, and the frustration contributes to heightened fatigue among the Company."
+        },
+        "-NfehA0AbLzh8sD7jxH8": {
+            "id": "-NfehA0AbLzh8sD7jxH8",
+            "name": "Your attempt to catch fish results in a slip on a mossy riverbank. While recovering from the fall, the Company realizes they must find an alternative route, causing a delay in the journey and an increase in fatigue."
+        },
+        "-NfehJRGwjJdie6QAFKW": {
+            "id": "-NfehJRGwjJdie6QAFKW",
+            "name": "Your pursuit of a particularly elusive prey takes longer than anticipated, leading the Company off the intended path. The extended hunt results in a delay in the journey and increased fatigue among the members."
+        },
+        "-NfehP7FraNEf3hLPDdW": {
+            "id": "-NfehP7FraNEf3hLPDdW",
+            "name": "While tracking game, you stumble upon an area with quicksand. Extricating yourself takes time, and the Company must find a safer route, causing a delay in the journey and additional fatigue."
+        },
+        "-NfehSYqRwbokqLjnG6N": {
+            "id": "-NfehSYqRwbokqLjnG6N",
+            "name": "The forest you're exploring is unexpectedly dense, making it challenging to find a clear path. Navigating through the thick foliage slows the Company down, resulting in a delay in the journey and heightened fatigue."
+        },
+        "-NfehV8yT3W9WNBJ7hyc": {
+            "id": "-NfehV8yT3W9WNBJ7hyc",
+            "name": "A pack of wild animals disrupts your attempt to set up traps, forcing the Company to retreat temporarily. The diversion leads to a delay in the journey, and the tension from the encounter contributes to increased fatigue."
+        }
+    }
+}

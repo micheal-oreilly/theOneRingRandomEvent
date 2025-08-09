@@ -1,0 +1,83 @@
+{
+    "name": "JETerribleMisfotruneHunter",
+    "showplayers": false,
+    "id": "-NfS-dYe1hjPWfjesYWg",
+    "items": {
+        "-NfaeyiuJ3wF-_OVrazk": {
+            "id": "-NfaeyiuJ3wF-_OVrazk",
+            "name": "As you track a seemingly harmless herd of wild goats for much-needed sustenance, a dark figure emerges from the shadows. The situation quickly escalates into a life-and-death struggle."
+        },
+        "-NfajPYw0vEG1UtXxP6_": {
+            "id": "-NfajPYw0vEG1UtXxP6_",
+            "name": "While stalking a herd of wild boars, you unwittingly step into a hidden pitfall. As you struggle to free yourself, a pack of Wargs drawn by the commotion closes in, forcing the Company into a desperate fight for survival."
+        },
+        "-NfamGh9w0BTRPYzb93h": {
+            "id": "-NfamGh9w0BTRPYzb93h",
+            "name": "A seemingly docile river conceals treacherous currents. As you wade in to catch fish, the water surges unexpectedly, pulling you under. The Company rushes to your aid, battling the strong currents to save you from drowning."
+        },
+        "-NfamPB0ZR--tFGzZPWM": {
+            "id": "-NfamPB0ZR--tFGzZPWM",
+            "name": "A deceptively tranquil meadow harbors a deadly surprise. As you approach a grazing herd of deer, the ground gives way beneath you, revealing a concealed pit of sharp stakes. The Company must rescue you from this perilous trap."
+        },
+        "-NfamVVRNlyn5nLCPjrk": {
+            "id": "-NfamVVRNlyn5nLCPjrk",
+            "name": "While tracking a herd of mountain goats, a sudden rockslide is triggered by a misstep. The cascading rocks injure you and create chaos, forcing the Company to navigate the hazardous aftermath."
+        },
+        "-Nfam_oA9XNzUjsR6K3J": {
+            "id": "-Nfam_oA9XNzUjsR6K3J",
+            "name": " In pursuit of a flock of birds foraging on a cliff edge, the ground crumbles beneath your weight. You find yourself dangling precariously on the cliff's edge, and the Company must act swiftly to prevent a disastrous fall."
+        },
+        "-NfamfoUZtteJjonETpn": {
+            "id": "-NfamfoUZtteJjonETpn",
+            "name": "While setting snares in a dense thicket, you inadvertently disturb a nest of aggressive Giant Spiders. The Company must fend off the arachnid attackers, and you suffer from the venomous bite during the skirmish."
+        },
+        "-NfammSS3QWQfbbfKd86": {
+            "id": "-NfammSS3QWQfbbfKd86",
+            "name": "Tracking a herd of deer into a dense forest, you stumble upon an ancient Elven trap. The triggered mechanism not only injures you but also releases a haunting wail, awakening malevolent spirits that now haunt the Company."
+        },
+        "-Nfan2sZZVgqgpQ3BoML": {
+            "id": "-Nfan2sZZVgqgpQ3BoML",
+            "name": "While stalking a potential meal near a cliff's edge, a sudden gust of wind pushes you perilously close to the abyss. The Company rushes to secure you, narrowly preventing a fatal fall."
+        },
+        "-NfanFWJANokZNELMn5L": {
+            "id": "-NfanFWJANokZNELMn5L",
+            "name": "Hunting in a mist-shrouded valley, you accidentally disturb a nest of crows. The enraged birds attack, leaving you injured."
+        },
+        "-NfanZ0hZ5EkDVRynD4u": {
+            "id": "-NfanZ0hZ5EkDVRynD4u",
+            "name": " A seemingly harmless patch of mushrooms conceals a poisonous variety. After consuming them in desperation, you fall seriously ill, and the Company must scramble to find a cure in the desolate landscape."
+        },
+        "-NfaniTxXv_hgJNuSKrx": {
+            "id": "-NfaniTxXv_hgJNuSKrx",
+            "name": "In pursuit of a herd of elusive deer, you unknowingly trespass into the territory of a territorial Ent. The angered creature, mistaking you for a threat, retaliates, and the Company must navigate a perilous encounter with the ancient guardian."
+        },
+        "-Nfanw-2IB1J3ynvKesf": {
+            "id": "-Nfanw-2IB1J3ynvKesf",
+            "name": "While foraging for edible plants, you accidentally disturb a nest of venomous snakes. The ensuing chaos leaves you bitten and poisoned, and the Company must urgently find an antidote in the Lone-lands."
+        },
+        "-Nfao6w6EbrXmgBbr-a0": {
+            "id": "-Nfao6w6EbrXmgBbr-a0",
+            "name": "While tracking a herd of aurochs in a fog-laden swamp, you inadvertently step into quicksand. The Company races against time to pull you to safety as the treacherous mud threatens to swallow you whole."
+        },
+        "-NfaoCkpSt5Ej6Ud1mDR": {
+            "id": "-NfaoCkpSt5Ej6Ud1mDR",
+            "name": "Pursuing a group of rabbits, you stumble upon an ancient burial ground. Disturbing the resting spirits triggers a curse, and the Company must now contend with vengeful apparitions haunting their journey."
+        },
+        "-NfaoMLEnjCTnNeVa9NA": {
+            "id": "-NfaoMLEnjCTnNeVa9NA",
+            "name": "In pursuit of a magnificent stag, you find yourself in the territory of a territorial forest spirit. The angered entity retaliates, causing a sudden blizzard that leaves the Company disoriented and battling against the elements."
+        },
+        "-NfaoyPcIKLJXz86l0dx": {
+            "id": "-NfaoyPcIKLJXz86l0dx",
+            "name": " As you track a group of wild horses for potential mounts, a sudden thunderstorm descends. Lightning strikes dangerously close, causing a panicked stampede that leaves you injured and the Company struggling to avoid the chaos."
+        },
+        "-Nfap-rNCDuIt4307lSl": {
+            "id": "-Nfap-rNCDuIt4307lSl",
+            "name": "While attempting to catch fish in a seemingly tranquil river, you unknowingly attract the attention of a colossal water serpent. The ensuing battle leaves you wounded, and the Company must find a way to escape the enraged creature's territory."
+        },
+        "-Nfap3ND010v3d-ZQVft": {
+            "id": "-Nfap3ND010v3d-ZQVft",
+            "name": "Following a trail of edible berries, you inadvertently lead the Company into the nesting grounds of aggressive eagles. The protective birds attack, leaving you injured and the Company fending off the aerial assault."
+        }
+    }
+}

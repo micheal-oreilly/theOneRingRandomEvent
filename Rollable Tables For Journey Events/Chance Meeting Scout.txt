@@ -1,0 +1,143 @@
+{
+    "name": "JEChanceMeetingScout",
+    "showplayers": false,
+    "id": "-NfXZWjaWvcujHHYwxoo",
+    "items": {
+        "-Nfk2TzEN7b-40l6JwKd": {
+            "id": "-Nfk2TzEN7b-40l6JwKd",
+            "name": "Exploring the fringes of a forgotten ruin, you stumble upon a lost scholar who, intrigued by your curiosity, offers to share forgotten lore about the history of the Lone-lands, aiding the Company's understanding of the region."
+        },
+        "-Nfk2YJf4oR8h8ihls82": {
+            "id": "-Nfk2YJf4oR8h8ihls82",
+            "name": " During your watch, you notice a flickering light in the distance. Investigating cautiously, you find a friendly campfire of travelling traders who, impressed by your vigilance, offer rare herbs and potions to aid the Company's well-being."
+        },
+        "-Nfk2d7Vt4u6G_BWtL1f": {
+            "id": "-Nfk2d7Vt4u6G_BWtL1f",
+            "name": " While opening new trails through dense woods, you chance upon a group of Hobbit farmers who, grateful for your assistance in finding fertile soil, gift the Company with a supply of hearty vegetables, ensuring a varied and nourishing diet."
+        },
+        "-Nfk2f0RZEYrLIhThwpk": {
+            "id": "-Nfk2f0RZEYrLIhThwpk",
+            "name": " As you navigate a treacherous mountain pass, you encounter a lone Elf who, appreciative of your trailblazing skills, teaches you a calming Elvish meditation technique that proves useful in alleviating the stresses of the journey."
+        },
+        "-Nfk2gg1Ozqx-PcpYU9O": {
+            "id": "-Nfk2gg1Ozqx-PcpYU9O",
+            "name": "While scouting a riverbank, you come across a skilled fisherman who, impressed by your understanding of the land, shares insights into the best fishing spots and gifts the Company with a catch of fresh, delicious fish."
+        },
+        "-Nfk2jNoLBwy55D7Oqwu": {
+            "id": "-Nfk2jNoLBwy55D7Oqwu",
+            "name": "While searching for a secure campsite, you discover a hidden enclave of Rangers who, acknowledging your keen awareness, share information about lurking dangers in the Lone-lands and advise on how to avoid them."
+        },
+        "-Nfk2qjmvjiDRoaAuFkh": {
+            "id": "-Nfk2qjmvjiDRoaAuFkh",
+            "name": "During your scouting, you cross paths with a nomadic group of friendly Men who, appreciative of your expertise in finding shelter, share tales of ancient, hidden trails that can lead the Company safely through otherwise perilous terrain."
+        },
+        "-Nfk2tAjuZ3v3a8g1VLI": {
+            "id": "-Nfk2tAjuZ3v3a8g1VLI",
+            "name": ": While setting up camp near the edge of a forest, you encounter a mysterious herbalist who, recognizing your affinity for the land, provides the Company with a collection of rare herbs that possess potent healing properties."
+        },
+        "-Nfk2y_T1LT5dXLRXswi": {
+            "id": "-Nfk2y_T1LT5dXLRXswi",
+            "name": "While surveying the landscape, you discover a hidden cache left by a group of friendly Dwarven miners. The cache contains sturdy tools and provisions, boosting the Company's resourcefulness and preparedness for the challenges ahead."
+        },
+        "-Nfk300JT0VRHT_35hW2": {
+            "id": "-Nfk300JT0VRHT_35hW2",
+            "name": "As you venture into a mist-covered valley, you encounter a wise Ent who, impressed by your respect for nature, imparts ancient knowledge about the flora and fauna of the Lone-lands, offering insights that aid the Company in navigating the wilderness."
+        },
+        "-Nfk3B0qqsNj1G8thK5r": {
+            "id": "-Nfk3B0qqsNj1G8thK5r",
+            "name": "While exploring the foothills, you chance upon a wounded but noble steed. By tending to its injuries, you gain the trust of a nearby group of Riders of Rohan who, in gratitude, share tales of safe passages through the open plains and the locations of hidden caches."
+        },
+        "-Nfk3DJ_peY4LidfkFnY": {
+            "id": "-Nfk3DJ_peY4LidfkFnY",
+            "name": "Investigating a series of peculiar markings, you encounter a secretive group of Elven pathfinders. Impressed by your ability to decipher the signs, they provide the Company with an enchanted map that reveals hidden shortcuts and safe havens."
+        },
+        "-Nfk3FqnAgwu8IzFQJD6": {
+            "id": "-Nfk3FqnAgwu8IzFQJD6",
+            "name": "While navigating a labyrinthine marshland, you come across a stranded group of friendly Rangers. Your expertise in finding solid ground and safe crossings earns their gratitude, and they share valuable information about local wildlife and potential threats."
+        },
+        "-Nfk3J1Q6k8CcoK57CNA": {
+            "id": "-Nfk3J1Q6k8CcoK57CNA",
+            "name": " In the heart of a dense forest, you discover a hidden glade where a reclusive herbalist resides. By showing respect for the natural order, the herbalist gifts the Company with a collection of rare plants that can be used for both sustenance and medicinal purposes."
+        },
+        "-Nfk3LKUy5MKhKcSs7pJ": {
+            "id": "-Nfk3LKUy5MKhKcSs7pJ",
+            "name": "While surveying a rocky terrain, you encounter a friendly group of Dwarven prospectors who, impressed by your knack for identifying valuable minerals, share insights into hidden caverns and mineral-rich locations, providing the Company with potential resources."
+        },
+        "-Nfk3SGdfg5fmQhqlTJi": {
+            "id": "-Nfk3SGdfg5fmQhqlTJi",
+            "name": "While investigating a cave entrance, you discover a recluse Dúnedain Ranger who, impressed by your stealth and awareness, shares forgotten lore about ancient burial grounds and hidden crypts, potentially unveiling secrets or treasures."
+        },
+        "-Nfk3_l6vp6sifDEosic": {
+            "id": "-Nfk3_l6vp6sifDEosic",
+            "name": "While exploring the outskirts of a haunted forest, you encounter a spectral figure. Rather than posing a threat, the spirit, grateful for your bravery, imparts knowledge about how to appease the restless spirits of the land, ensuring a safer passage for the Company."
+        },
+        "-Nfk3eJn-ax9FTUxGopi": {
+            "id": "-Nfk3eJn-ax9FTUxGopi",
+            "name": "While exploring the ruins of an ancient watchtower, you encounter a helpful Dúnedain ranger who, grateful for your vigilance, entrusts you with a magical lantern that reveals hidden symbols and markings, aiding the Company in deciphering ancient writings."
+        },
+        "-Nfk3l-UVA0opYCuYppw": {
+            "id": "-Nfk3l-UVA0opYCuYppw",
+            "name": "During a night watch, you come across a group of star-gazers, wise in the lore of the night sky. Impressed by your keen observations, they share celestial insights that enable the Company to navigate by the stars with increased accuracy."
+        },
+        "-Nfk3oODXG3eHxwI1UgX": {
+            "id": "-Nfk3oODXG3eHxwI1UgX",
+            "name": "While tracking through a dense forest, you chance upon a playful group of woodland creatures. In gratitude for your gentle presence, they lead you to a hidden glade with a natural spring, providing the Company with a much-needed source of fresh water."
+        },
+        "-Nfk4B4nQzIcnnHMy0kQ": {
+            "id": "-Nfk4B4nQzIcnnHMy0kQ",
+            "name": "While exploring the outskirts of Bree-land, you come across a group of Men from Bree. Impressed by your scouting skills, they share information about a hidden network of safe houses and provide the Company with a Bree-land guide, enhancing your knowledge of local customs and secrets."
+        },
+        "-Nfk4EGRDtUGMWvBu_kj": {
+            "id": "-Nfk4EGRDtUGMWvBu_kj",
+            "name": "In the mountainous regions near Khazad-dûm, you chance upon a group of Dwarves of Durin's Folk. Recognizing your affinity for caverns and subterranean paths, they share insights into secret entrances to ancient mines, providing the Company with potential shortcuts and hidden chambers."
+        },
+        "-Nfk4J7h0NU7g7Bcfz1K": {
+            "id": "-Nfk4J7h0NU7g7Bcfz1K",
+            "name": "While navigating the woodlands of Lindon, you encounter a group of Elves from Lindon. Impressed by your respect for nature, they gift the Company with an Elvish artifact that enhances your ability to discern the intentions of creatures in the wild, proving valuable in avoiding potential dangers."
+        },
+        "-Nfk4LCgxblwujs1vunA": {
+            "id": "-Nfk4LCgxblwujs1vunA",
+            "name": "As you explore the lush landscapes of the Shire, you stumble upon a group of Hobbits. Grateful for your knowledge of the land, they share tales of hidden gatherings and offer the Company a map of secret pathways through the Shire, allowing for swift and discreet travel."
+        },
+        "-Nfk4Nw2iJhtDQ2OBULM": {
+            "id": "-Nfk4Nw2iJhtDQ2OBULM",
+            "name": "hile scouting the ancient paths of the North Kingdom, you come across a group of Rangers of the North. Impressed by your vigilance, they share information about ancient Dúnedain watchtowers and provide the Company with a coded message system, aiding in communication and coordination during the journey."
+        },
+        "-Nfk4T8PxUL5AmJaoOLr": {
+            "id": "-Nfk4T8PxUL5AmJaoOLr",
+            "name": "Venturing through the desolate plains near the River Running, you encounter a group of Bardings. Recognizing your expertise in navigating open landscapes, they share insights into the migratory patterns of herds, providing the Company with knowledge on when and where to find game for sustenance."
+        },
+        "-Nfk4XnaNBwk61AnVCsN": {
+            "id": "-Nfk4XnaNBwk61AnVCsN",
+            "name": "In the ancient woodlands near the Grey Havens, you encounter a group of Elves from Lindon. Grateful for your discretion in the sacred forests, they teach the Company an Elvish chant that, when sung, can harmonize with the natural surroundings, masking your presence from potential threats."
+        },
+        "-Nfk4_n4zFGRY8XhcHiX": {
+            "id": "-Nfk4_n4zFGRY8XhcHiX",
+            "name": "While surveying the borders of the Shire, you chance upon a group of Hobbits. Impressed by your understanding of the land, they gift the Company with a collection of Shire herbs, known for their healing properties and resilience against the hardships of the journey."
+        },
+        "-Nfk4c2ceDu84MSXJcae": {
+            "id": "-Nfk4c2ceDu84MSXJcae",
+            "name": " Navigating the wild paths near the ancient ruins of Fornost, you encounter a group of Rangers of the North. Recognizing your keen awareness, they share insights into ancient Dúnedain markers, guiding the Company to forgotten trails and hidden caches throughout the Lone-lands."
+        },
+        "-Nfk4lunc60F4xjkj4AB": {
+            "id": "-Nfk4lunc60F4xjkj4AB",
+            "name": "While surveying the borders of the Shire, you chance upon a group of Hobbits. Impressed by your stealth in the woodlands, they share the art of silent movement and camouflage, enhancing the Company's ability to move undetected through the dense foliage."
+        },
+        "-Nfk4uR2u2tkmcolwedX": {
+            "id": "-Nfk4uR2u2tkmcolwedX",
+            "name": " While patrolling the borders of the Shire, you chance upon a group of Hobbits. Impressed by your knowledge of the local flora, they gift the Company with a pouch of rare seeds, allowing you to cultivate useful herbs and plants during your journey."
+        },
+        "-Nfk53bgu_wXsl4y5trQ": {
+            "id": "-Nfk53bgu_wXsl4y5trQ",
+            "name": " While traversing the expansive plains of Rohan, you chance upon a group of Bardings. Impressed by your understanding of the open landscapes, they share knowledge about the behavior of local wildlife, helping the Company avoid potential dangers during the journey."
+        },
+        "-Nfk566RIfzzvEhSHrB0": {
+            "id": "-Nfk566RIfzzvEhSHrB0",
+            "name": " Exploring the hidden passages beneath the Misty Mountains, you encounter a party of Dwarves from Durin's Folk. Grateful for your adept navigation skills, they gift the Company with a set of Dwarven runes that can be used to leave subtle markings, aiding in communication and navigation."
+        },
+        "-Nfk5BJm_8_c4-z2yjM-": {
+            "id": "-Nfk5BJm_8_c4-z2yjM-",
+            "name": "Navigating the ancient trails near Amon Sûl, you encounter a group of Rangers of the North. Grateful for your vigilance, they share insights into the ancient lore of the region, providing the Company with knowledge about hidden places and potential dangers."
+        }
+    }
+}

@@ -1,0 +1,267 @@
+{
+    "name": "JEMishapScout",
+    "showplayers": false,
+    "id": "-NfXZ6yOLeePYVXaGUar",
+    "items": {
+        "-NfehoedCaNxc83SUFSK": {
+            "id": "-NfehoedCaNxc83SUFSK",
+            "name": "While setting up camp, you accidentally disturb a nest of aggressive birds. Fending them off takes time, and the delay in the journey, coupled with the stress of the encounter, increases fatigue."
+        },
+        "-NfehwPFsv4SPzoFF5sF": {
+            "id": "-NfehwPFsv4SPzoFF5sF",
+            "name": "While exploring a promising shortcut, you stumble upon a patch of thorny bushes. Untangling yourself and finding a detour consumes precious time, leading to a delay in the journey and an increase in fatigue."
+        },
+        "-Nfehy5OaIDw5bl0z3gm": {
+            "id": "-Nfehy5OaIDw5bl0z3gm",
+            "name": "As you scout ahead, you unknowingly lead the Company into a boggy terrain. Extricating everyone from the muck proves challenging, causing a delay in the journey and heightened fatigue."
+        },
+        "-Nfei-cjLckL2AwrCD9P": {
+            "id": "-Nfei-cjLckL2AwrCD9P",
+            "name": "A misjudgment in choosing a safe path results in the discovery of an occupied wild animal den. Dealing with the defensive creatures causes a delay in the journey, and the added stress contributes to increased fatigue."
+        },
+        "-NfeiI1C1RK96c1mAmRB": {
+            "id": "-NfeiI1C1RK96c1mAmRB",
+            "name": "While blazing a trail through thick vegetation, you come across a nest of venomous snakes. Dealing with the unexpected threat delays the trailblazing process, and the tension results in increased fatigue for you and the Company."
+        },
+        "-NfeiJkTnH9BspSoNfWp": {
+            "id": "-NfeiJkTnH9BspSoNfWp",
+            "name": " In the process of choosing a suitable camping spot, you mistakenly set up near an ant colony. The disturbance leads to a hasty relocation of the camp, causing a delay in the journey and heightened fatigue for all."
+        },
+        "-NfeiMT_c4QMxmMDV_IQ": {
+            "id": "-NfeiMT_c4QMxmMDV_IQ",
+            "name": "While attempting to open a new trail, you encounter an unstable rockslide. Negotiating the treacherous terrain and ensuring a safe passage takes time, leading to a delay in the journey and increased fatigue for the Scout and the Company"
+        },
+        "-NfeiOjLefwwg6-WALQr": {
+            "id": "-NfeiOjLefwwg6-WALQr",
+            "name": "During camp setup, you overlook a subtle change in the wind direction. This attracts the attention of wild predators. Repelling them delays the journey and leaves everyone on edge, contributing to increased fatigue."
+        },
+        "-NfeiQXFn300KkJ7iJ7v": {
+            "id": "-NfeiQXFn300KkJ7iJ7v",
+            "name": "While exploring a potential campsite, you accidentally disturb a swarm of nocturnal insects. Fending off the persistent creatures disrupts camp setup, causing a delay in the journey and an increase in fatigue for the Scout and the Company."
+        },
+        "-NfeiXtqC1Bo1QIoxbDp": {
+            "id": "-NfeiXtqC1Bo1QIoxbDp",
+            "name": "While opening a new trail through a dense forest, you inadvertently stir up a hive of aggressive wasps. Dealing with their stings and ensuring everyone is safe consumes time, causing a delay in the journey and an increase in fatigue."
+        },
+        "-NfeiZfri2a7riEQwF1I": {
+            "id": "-NfeiZfri2a7riEQwF1I",
+            "name": "During the process of setting up camp near a riverbank, you discover that the water source is infested with leeches. Clearing the area and finding an alternative site delays the journey and adds to the fatigue of the Scout and the Company."
+        },
+        "-Nfeia_OQNq-E3sYsNkZ": {
+            "id": "-Nfeia_OQNq-E3sYsNkZ",
+            "name": "While opening a new trail, you accidentally disturb a ground of nesting creatures. The unexpected confrontation results in a delay in the journey and heightened fatigue as everyone navigates through the agitated wildlife."
+        },
+        "-Nfeid0qd7msJNB_wkY0": {
+            "id": "-Nfeid0qd7msJNB_wkY0",
+            "name": "While searching for a suitable campsite, you unwittingly lead the Company into a patch of quicksand. Extricating everyone from the hazardous terrain takes time, causing a delay in the journey and increased fatigue for all."
+        },
+        "-NfeietNWBhpLf_PoHmN": {
+            "id": "-NfeietNWBhpLf_PoHmN",
+            "name": "While setting up camp, you overlook the signs of an impending rockfall. The sudden danger forces a hurried relocation, causing a delay in the journey and an increase in fatigue for the Scout and the Company."
+        },
+        "-NfeiicIq-0V6VuN0lls": {
+            "id": "-NfeiicIq-0V6VuN0lls",
+            "name": "As you open a new trail through rocky terrain, a hidden crevice causes you to lose your footing. Ensuring everyone's safety and finding an alternate path results in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfeik222sVaDPh4e9T_": {
+            "id": "-Nfeik222sVaDPh4e9T_",
+            "name": "While exploring for a campsite, you accidentally step on a hidden wasp nest. Dealing with the angered swarm requires time and caution, leading to a delay in the journey and heightened fatigue for all."
+        },
+        "-NfeilaNi9a-X5_UBI52": {
+            "id": "-NfeilaNi9a-X5_UBI52",
+            "name": "As you scout ahead to find a suitable camping spot, you stumble upon an ancient thicket of thorns. Clearing a path through the thorns consumes time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfein4ZrgtD2b63cLIq": {
+            "id": "-Nfein4ZrgtD2b63cLIq",
+            "name": "While setting up camp, you overlook a small but treacherous stream. Negotiating a safe crossing and ensuring everyone is secure delays the journey and adds to the fatigue of the Scout and the Company."
+        },
+        "-NfeiodkcD3slQOdHdvV": {
+            "id": "-NfeiodkcD3slQOdHdvV",
+            "name": " During trailblazing, you accidentally lead the Company into a marshy area. Navigating the difficult terrain and avoiding sinking into the mud causes a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfeitT2vklcNeEdsPVC": {
+            "id": "-NfeitT2vklcNeEdsPVC",
+            "name": "While scouting for a campsite, you disturb a group of territorial creatures. Fending them off and ensuring the safety of the Company takes time, resulting in a delay in the journey and increased fatigue for the Scout and the rest."
+        },
+        "-NfeiwOPLQpc7-cKoK-P": {
+            "id": "-NfeiwOPLQpc7-cKoK-P",
+            "name": " In the process of opening a new trail, you encounter an unexpected rockslide. Clearing the debris and finding an alternative route causes a delay in the journey and adds to the fatigue of the Scout and the Company."
+        },
+        "-Nfeiy048YZAI3oCm81u": {
+            "id": "-Nfeiy048YZAI3oCm81u",
+            "name": "While searching for a suitable campsite, you accidentally disturb a swarm of aggressive insects. Dealing with their bites and finding a secure location for camp setup leads to a delay in the journey and increased fatigue."
+        },
+        "-NfeizZJt96C8PxfUFoR": {
+            "id": "-NfeizZJt96C8PxfUFoR",
+            "name": "While setting up camp, you realize too late that the chosen spot is infested with stinging ants. Relocating the camp and dealing with the insect menace causes a delay in the journey and heightened fatigue for the Scout and the Company."
+        },
+        "-Nfej03iAcy57zpic6sh": {
+            "id": "-Nfej03iAcy57zpic6sh",
+            "name": "As you blaze a new trail through dense foliage, you unintentionally provoke a large herd of wildlife. Safely guiding the Company around the agitated creatures results in a delay in the journey and increased fatigue for the Scout and the rest."
+        },
+        "-Nfej7hw19XXlL007e8i": {
+            "id": "-Nfej7hw19XXlL007e8i",
+            "name": "While searching for a campsite, you accidentally trigger a hidden trap left by the region's previous inhabitants. Disabling the trap and ensuring a safe area for camp setup causes a delay in the journey and heightened fatigue for the Scout and the Company."
+        },
+        "-Nfej9cEUQmwoMudupCG": {
+            "id": "-Nfej9cEUQmwoMudupCG",
+            "name": "As you open a new trail through dense woods, you stumble upon an ancient, overgrown cemetery. Superstitious unease and the need to cautiously navigate through the eerie surroundings result in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfejB3CFCQ7DG1mgQEi": {
+            "id": "-NfejB3CFCQ7DG1mgQEi",
+            "name": " While scouting ahead, you disturb a nest of territorial creatures, leading to a brief but intense confrontation. Resolving the encounter safely causes a delay in the journey and adds to the fatigue of the Scout and the rest."
+        },
+        "-NfejCqZs7vy8m1efDAu": {
+            "id": "-NfejCqZs7vy8m1efDAu",
+            "name": "During camp setup, you overlook a warning sign of an unstable cliff edge. Discovering the danger at the last moment necessitates a hasty relocation, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfejELf-RXXq6ml32eK": {
+            "id": "-NfejELf-RXXq6ml32eK",
+            "name": " While trailblazing, you encounter a mesmerizing but dangerous natural phenomenon. Ensuring the Company's safety and finding an alternative route takes time, resulting in a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfejHePoVU_pFQUP88W": {
+            "id": "-NfejHePoVU_pFQUP88W",
+            "name": "While exploring a new trail, you accidentally step on a concealed beehive. Dealing with the angered swarm and ensuring everyone is safe leads to a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfejJNo_8nsH-7YQ5HL": {
+            "id": "-NfejJNo_8nsH-7YQ5HL",
+            "name": " In the process of setting up camp, you inadvertently disturb the nest of a large, territorial bird. Defending against its attacks and finding a safer spot for camp result in a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfejLAw96f26GB0Wl0i": {
+            "id": "-NfejLAw96f26GB0Wl0i",
+            "name": " While opening a new trail, you unexpectedly come across the remains of an ancient battlefield. Negotiating through the eerie scene and avoiding disturbed spirits causes a delay in the journey and adds to the fatigue of the Scout and the Company."
+        },
+        "-NfejNcwVVaTYPTHqSri": {
+            "id": "-NfejNcwVVaTYPTHqSri",
+            "name": "During camp setup, you realize the chosen spot is home to a rare but aggressive plant. Safely relocating the camp and avoiding the hazardous flora results in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfejQh9rJn3GwnnhzXl": {
+            "id": "-NfejQh9rJn3GwnnhzXl",
+            "name": "While scouting ahead, you encounter a group of territorial creatures that are fiercely protective of their territory. Navigating around them safely causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfejZsCZSowEmHLrac4": {
+            "id": "-NfejZsCZSowEmHLrac4",
+            "name": "While setting up camp, you accidentally disturb the resting place of ancient spirits. Appeasing the offended entities and finding a more harmonious site for the camp results in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfejaR3GyZf5_aqpcDq": {
+            "id": "-NfejaR3GyZf5_aqpcDq",
+            "name": "While opening a new trail, you stumble upon a hidden entrance to an abandoned Dwarven mine. Navigating the dark tunnels and ensuring the safety of the Company causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfejcDEWssvYU9OaAwc": {
+            "id": "-NfejcDEWssvYU9OaAwc",
+            "name": "During camp setup, you overlook the signs of a concealed Elven ward. Activating the mystical protection and relocating the camp safely leads to a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfejdv7FYsc_LXsim4T": {
+            "id": "-Nfejdv7FYsc_LXsim4T",
+            "name": "While scouting ahead, you disturb a nest of large spiders, descendants of Shelob's kin. Fending off the arachnids and finding an alternative path causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-Nfejfp4r68jdlq3gUoF": {
+            "id": "-Nfejfp4r68jdlq3gUoF",
+            "name": "As you open a new trail, you accidentally cross into the territory of an ancient Ent. Convincing the gentle giant to allow passage and ensuring a peaceful resolution results in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfekcDiIUGTrkniI_NL": {
+            "id": "-NfekcDiIUGTrkniI_NL",
+            "name": "While setting up camp, you realize that the Company's water supply has run low. Searching for a suitable water source and purifying it takes time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfekeBnFO7_37Ue7KBd": {
+            "id": "-NfekeBnFO7_37Ue7KBd",
+            "name": " During trailblazing, you come across a river with no easily fordable crossing. Building a makeshift raft and ensuring everyone crosses safely causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfekgAFC-9lzVXitYNb": {
+            "id": "-NfekgAFC-9lzVXitYNb",
+            "name": " While scouting ahead, you discover that the chosen route is blocked by a massive fallen tree. Clearing the obstacle and finding an alternate path takes time, resulting in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfekhx4WlG7q3laxf3v": {
+            "id": "-Nfekhx4WlG7q3laxf3v",
+            "name": " In the process of setting up camp, you realize that the Company's food supplies are running critically low. Organizing a successful hunting or foraging session to replenish provisions causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-Nfekjz5_eoLHcl9gw7g": {
+            "id": "-Nfekjz5_eoLHcl9gw7g",
+            "name": "While opening a new trail, you accidentally choose a path through a particularly difficult and rugged terrain. Navigating the challenging landscape takes extra time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfekqOl4HZlXSLPUYCo": {
+            "id": "-NfekqOl4HZlXSLPUYCo",
+            "name": "During camp setup, you discover that a critical piece of equipment, such as the Company's cooking supplies or tents, has been damaged. Repairing or improvising replacements takes time, resulting in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfekrnQuWWdKvfteX9z": {
+            "id": "-NfekrnQuWWdKvfteX9z",
+            "name": "While trailblazing, you miscalculate the distance to the next reliable water source. The Company must detour to find water, causing a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfekuMGKLwQ3OypMPKY": {
+            "id": "-NfekuMGKLwQ3OypMPKY",
+            "name": "While scouting ahead, you realize that the chosen path passes through a region prone to rockslides. Ensuring the safety of the Company by navigating carefully through the hazardous area causes a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfekwZorUp5Vggcv452": {
+            "id": "-NfekwZorUp5Vggcv452",
+            "name": "In the process of setting up camp, you notice signs of approaching inclement weather. Strengthening the campsite and preparing for the storm consumes time, resulting in a delay in the journey and heightened fatigue for the Scout and the rest"
+        },
+        "-NfekydS-wcJs9Ymnpav": {
+            "id": "-NfekydS-wcJs9Ymnpav",
+            "name": "While opening a new trail, you encounter an unexpected swampy area. Navigating around the marshy terrain takes extra time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfel0voDZpuw0VJDJsK": {
+            "id": "-Nfel0voDZpuw0VJDJsK",
+            "name": "During camp setup, you discover that some crucial items, like flint for starting fires or essential tools, are missing. Searching the surroundings and improvising replacements causes a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfel2nE6GbKXYSDScob": {
+            "id": "-Nfel2nE6GbKXYSDScob",
+            "name": "While trailblazing, you encounter a region where the terrain is unexpectedly steep and rugged. Navigating through the challenging landscape takes extra time, resulting in a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-Nfel4TmCY-AvnrvNgx5": {
+            "id": "-Nfel4TmCY-AvnrvNgx5",
+            "name": "While scouting ahead, you realize that the chosen route goes through a dense thicket. Clearing a path through the vegetation takes time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfel6RPOJovQU-mky6P": {
+            "id": "-Nfel6RPOJovQU-mky6P",
+            "name": " In the process of setting up camp, you discover that the Company's supply of medicinal herbs is depleted. Searching for replacements or alternative remedies causes a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-Nfel82aniRfCSKhl-jD": {
+            "id": "-Nfel82aniRfCSKhl-jD",
+            "name": " While opening a new trail, you come across a river with no apparent safe crossing. Building a makeshift bridge or finding a suitable fordable point takes time, resulting in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfelEhB8twuzH-YD46T": {
+            "id": "-NfelEhB8twuzH-YD46T",
+            "name": "During camp setup, you realize that the Company's maps or navigation tools are missing. Improvising directions and ensuring the correct path takes time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfelHRrQMUSsdMB1Rw_": {
+            "id": "-NfelHRrQMUSsdMB1Rw_",
+            "name": "While trailblazing, you encounter a patch of quicksand that was not marked on the maps. Navigating around the hazardous area takes extra time, resulting in a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfelJrZ2UCiBd70VTO7": {
+            "id": "-NfelJrZ2UCiBd70VTO7",
+            "name": "While scouting ahead, you realize that the chosen route goes through an area inhabited by aggressive insects. Fending off the creatures and finding an alternative path causes a delay in the journey and increased fatigue for the Scout and the Company"
+        },
+        "-NfelPUTiknVR64Ofupp": {
+            "id": "-NfelPUTiknVR64Ofupp",
+            "name": "While opening a new trail, you inadvertently choose a path that leads to a dead-end or a dangerous precipice. Backtracking and finding a safer route takes extra time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfelXlLYB4EiiYlVV-a": {
+            "id": "-NfelXlLYB4EiiYlVV-a",
+            "name": "While scouting ahead, you encounter a region with thick fog, making it challenging to navigate. Ensuring the Company moves safely through the obscured terrain takes extra time, resulting in a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-NfelZmpL6H8OBrfTKzg": {
+            "id": "-NfelZmpL6H8OBrfTKzg",
+            "name": "In the process of setting up camp, you realize that the Company's tents or shelters are damaged. Repairing or improvising replacements takes time, causing a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfelalicVy4HbGM3ptV": {
+            "id": "-NfelalicVy4HbGM3ptV",
+            "name": "While opening a new trail, you unintentionally disturb the nesting area of a flock of birds. Calming the agitated creatures and finding a way to proceed without causing harm causes a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfelk36JjJdRyajWebo": {
+            "id": "-Nfelk36JjJdRyajWebo",
+            "name": " While trailblazing, you encounter a region where the terrain is covered in slippery moss. Navigating cautiously through the slick area takes extra time, resulting in a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-NfelmbUjiBfy1zs_wpI": {
+            "id": "-NfelmbUjiBfy1zs_wpI",
+            "name": " While scouting ahead, you come across a field of thorny plants. Clearing a safe path through the prickly vegetation takes time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        },
+        "-Nfelp15lVjPK_ItaFGL": {
+            "id": "-Nfelp15lVjPK_ItaFGL",
+            "name": "In the process of setting up camp, you realize that the Company's water containers are leaking. Reparing or improvising replacements takes time, causing a delay in the journey and heightened fatigue for the Scout and the rest."
+        },
+        "-Nfelt-GLHnnbECRT-Pp": {
+            "id": "-Nfelt-GLHnnbECRT-Pp",
+            "name": " While opening a new trail, you inadvertently lead the Company into a swarm of biting insects. Fending off the persistent pests and finding an alternative route takes extra time, causing a delay in the journey and increased fatigue for the Scout and the Company."
+        }
+    }
+}

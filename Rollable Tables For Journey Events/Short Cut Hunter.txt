@@ -1,0 +1,223 @@
+{
+    "name": "JEShortCutHunter",
+    "showplayers": false,
+    "id": "-NfS4DnHiE4s76CzKT6v",
+    "items": {
+        "-NffB6psDcs6Svjq05fT": {
+            "id": "-NffB6psDcs6Svjq05fT",
+            "name": "You identified a game trail that led through a dense thicket, allowing the Company to bypass a longer route."
+        },
+        "-NffBABgvnz4hm8dbC_Y": {
+            "id": "-NffBABgvnz4hm8dbC_Y",
+            "name": "You spotted a group of rabbits and successfully set up snares, providing a quick and abundant source of food without veering off course."
+        },
+        "-NffBDn5P-P_vn3OdOrR": {
+            "id": "-NffBDn5P-P_vn3OdOrR",
+            "name": "You recognized the signs of a nearby stream, leading the Company to a shortcut with a reliable water source, reducing the need for detours."
+        },
+        "-NffBGcq0AL0eNBrdbFE": {
+            "id": "-NffBGcq0AL0eNBrdbFE",
+            "name": "You stumbled upon a cluster of berry bushes along the way, providing a nutritious and efficient snack for the Company, allowing them to press on without a lengthy stop."
+        },
+        "-NffBJGFBqR1W0BCgoen": {
+            "id": "-NffBJGFBqR1W0BCgoen",
+            "name": "You noticed the behavior of birds in the area, indicating a safer and quicker path that avoids potential hazards, helping the Company navigate with ease."
+        },
+        "-NffBMAocf8Wwmv2VUxF": {
+            "id": "-NffBMAocf8Wwmv2VUxF",
+            "name": "You uncovered a hidden game trail that led through a rocky gorge, shortening the journey by avoiding a longer, circuitous route."
+        },
+        "-NffBNqOy2tPotLIGx4y": {
+            "id": "-NffBNqOy2tPotLIGx4y",
+            "name": "You successfully tracked a herd of deer, and by skillfully guiding the Company, you cut through a section of the wilderness, saving valuable time."
+        },
+        "-NffBSptZ0V7lvK3PIkX": {
+            "id": "-NffBSptZ0V7lvK3PIkX",
+            "name": "You identified a set of natural landmarks, allowing the Company to take a more direct route through the landscape, bypassing unnecessary twists and turns."
+        },
+        "-NffBUsMZ7FDrYo7PdI6": {
+            "id": "-NffBUsMZ7FDrYo7PdI6",
+            "name": "You recognized the scent of a nearby salt lick, leading the Company to a quicker path that avoided difficult terrain."
+        },
+        "-NffBWgkzxENN41dhCuG": {
+            "id": "-NffBWgkzxENN41dhCuG",
+            "name": "You observed the behavior of local animals, predicting a change in weather that prompted the Company to take a shortcut, avoiding potential storms and speeding up the journey."
+        },
+        "-NffBa_a1Px3PA2H2Njb": {
+            "id": "-NffBa_a1Px3PA2H2Njb",
+            "name": "You spotted a pack of wolves in the distance and cleverly used their path to navigate through the wilderness, discovering a faster way forward."
+        },
+        "-NffBc5c16cFMQmrXmBa": {
+            "id": "-NffBc5c16cFMQmrXmBa",
+            "name": "You identified a unique bird call that signified an open, clear area ahead, allowing the Company to take a shortcut through a forest."
+        },
+        "-NffBdwiQ7g_2rRvWb4E": {
+            "id": "-NffBdwiQ7g_2rRvWb4E",
+            "name": "You noticed the change in vegetation patterns, leading the Company to a shortcut that avoided marshy ground and sped up the journey."
+        },
+        "-NffBfu6gshTLHilJSRo": {
+            "id": "-NffBfu6gshTLHilJSRo",
+            "name": "You recognized the territorial markings of a predator, guiding the Company along a safer route that cut through the landscape efficiently."
+        },
+        "-NffBlExs0YVpkYMAGqX": {
+            "id": "-NffBlExs0YVpkYMAGqX",
+            "name": "You discovered a naturally sheltered area that allowed the Company to camp briefly without losing time, ensuring a restful break during the journey."
+        },
+        "-NffBohSBwM30rJHKbt2": {
+            "id": "-NffBohSBwM30rJHKbt2",
+            "name": "You identified the migration patterns of local birds, leading the Company to a shortcut that avoided potential obstacles and shortened the journey."
+        },
+        "-NffBq6vEluZhhABgzga": {
+            "id": "-NffBq6vEluZhhABgzga",
+            "name": "You found a natural bridge over a river, saving the Company from a lengthy detour and providing a swift way across the water."
+        },
+        "-NffBrmGYPOhGfBiqTWj": {
+            "id": "-NffBrmGYPOhGfBiqTWj",
+            "name": "You recognized the signs of a well-traveled animal path, guiding the Company through a dense forest more efficiently than the main trail."
+        },
+        "-NffBtGilHhzPJClg-BN": {
+            "id": "-NffBtGilHhzPJClg-BN",
+            "name": "You noticed a change in wind direction, prompting the Company to take a shortcut through a more open area, avoiding dense foliage and obstacles."
+        },
+        "-NffBv59Orj2-D-5MbLM": {
+            "id": "-NffBv59Orj2-D-5MbLM",
+            "name": "You encountered a helpful local guide, perhaps an animal or even a friendly wanderer, who pointed out a hidden route, reducing the length of the journey."
+        },
+        "-NffByrFKPl-iLR7_HrE": {
+            "id": "-NffByrFKPl-iLR7_HrE",
+            "name": "You discerned the sound of distant water, leading the Company to a shortcut alongside a river that provided both a faster route and a water source."
+        },
+        "-NffC-YG1IrTJ3hd9X-7": {
+            "id": "-NffC-YG1IrTJ3hd9X-7",
+            "name": "You detected the scent of a nearby salt flat, signaling a safer and faster way through the landscape, avoiding potential hazards."
+        },
+        "-NffC258gCz8-dmI6EIP": {
+            "id": "-NffC258gCz8-dmI6EIP",
+            "name": " You noticed the behavior of insects, indicating a shortcut through a drier, less boggy area, saving the Company from a longer, waterlogged path."
+        },
+        "-NffC3kUAfKNBDKmULua": {
+            "id": "-NffC3kUAfKNBDKmULua",
+            "name": "You encountered a friendly group of local creatures, like deer or rabbits, that unintentionally guided the Company through a shortcut in the wilderness."
+        },
+        "-NffC5ixUuMLF64JakyO": {
+            "id": "-NffC5ixUuMLF64JakyO",
+            "name": "You recognized the signs of a previous campsite, allowing the Company to follow a forgotten trail and cut through the terrain more efficiently."
+        },
+        "-NffCAGL6zItgkGu9RD9": {
+            "id": "-NffCAGL6zItgkGu9RD9",
+            "name": "You observed the flight patterns of birds, leading the Company through a shortcut that avoided a potential storm, ensuring a dry and quicker journey."
+        },
+        "-NffCKUyQyBYrzH57VDc": {
+            "id": "-NffCKUyQyBYrzH57VDc",
+            "name": "ou noticed a change in the behavior of local insects, guiding the Company to a shortcut that avoided dense vegetation and sped up the journey."
+        },
+        "-NffCMnPxSs5lLBFdReh": {
+            "id": "-NffCMnPxSs5lLBFdReh",
+            "name": " You recognized the distinctive call of a predator, prompting the Company to take a safer shortcut away from potential dangers."
+        },
+        "-NffCP68ajivGWaK_t4X": {
+            "id": "-NffCP68ajivGWaK_t4X",
+            "name": "You uncovered the remains of an ancient trail, leading the Company through a shortcut that had been forgotten by most, reducing the length of the journey."
+        },
+        "-NffC_CpVr7aT7yk56X5": {
+            "id": "-NffC_CpVr7aT7yk56X5",
+            "name": "You noticed the formation of clouds indicating an impending rainstorm, prompting the Company to take a shortcut through a more sheltered area, avoiding the worst of the weather."
+        },
+        "-NffCbmOltLOzjVTkNHN": {
+            "id": "-NffCbmOltLOzjVTkNHN",
+            "name": "You identified a rare flower with medicinal properties, leading the Company to a shortcut through a region with valuable herbs and plants, offering both a faster route and potential healing resources."
+        },
+        "-NffCeHgjCLnQP0Z9r75": {
+            "id": "-NffCeHgjCLnQP0Z9r75",
+            "name": "You recognized the signs of a seasonal animal migration, guiding the Company through a shortcut that avoided crowded trails and sped up their progress."
+        },
+        "-NffCio8K0JGYrKqR5NR": {
+            "id": "-NffCio8K0JGYrKqR5NR",
+            "name": " You discovered the tracks of a friendly creature, like a deer or fox, which inadvertently led the Company through a hidden shortcut in the landscape."
+        },
+        "-NffCkdTFEbEqnuOKNor": {
+            "id": "-NffCkdTFEbEqnuOKNor",
+            "name": " You sensed a change in the air pressure, signaling a shift in weather, and guided the Company through a shortcut that avoided a potential storm, ensuring a smoother journey."
+        },
+        "-NffCocRz-B5jKqE_KTE": {
+            "id": "-NffCocRz-B5jKqE_KTE",
+            "name": "You detected a change in the echo of the surroundings, leading the Company through a shortcut that avoided a rocky, difficult terrain."
+        },
+        "-NffCqUuVdWc5OCOjUzJ": {
+            "id": "-NffCqUuVdWc5OCOjUzJ",
+            "name": "You noticed a gathering of birds in the distance, indicating a clearing ahead that allowed the Company to take a shortcut through a more open and easily navigable area."
+        },
+        "-NffCskLe6mrjUhK0pp_": {
+            "id": "-NffCskLe6mrjUhK0pp_",
+            "name": " You spotted a pattern in the clouds that suggested a shortcut through a valley, avoiding a longer route over a mountainous region."
+        },
+        "-NffCuNuZp7mS5PvOJqR": {
+            "id": "-NffCuNuZp7mS5PvOJqR",
+            "name": "You recognized the distinctive markings of a helpful local animal, like a squirrel or rabbit, guiding the Company through a hidden shortcut in the landscape."
+        },
+        "-NffCwuDkhyljQ4x9bxe": {
+            "id": "-NffCwuDkhyljQ4x9bxe",
+            "name": "You found a cluster of mushrooms that are known to grow near a shortcut, allowing the Company to follow a quicker path through the woods."
+        },
+        "-NffD2PFtcZCZYptIb_V": {
+            "id": "-NffD2PFtcZCZYptIb_V",
+            "name": "You noticed a change in the wind direction, indicating a shortcut through a less dense forest, saving the Company from a longer and more challenging route."
+        },
+        "-NffD3zaw_EX4-7Txp1p": {
+            "id": "-NffD3zaw_EX4-7Txp1p",
+            "name": "You identified a particular type of moss that grows on the side of rocks, leading the Company through a shortcut in the mountains, avoiding treacherous slopes."
+        },
+        "-NffD6TSiEv5GvVGPewd": {
+            "id": "-NffD6TSiEv5GvVGPewd",
+            "name": "You encountered a group of migrating butterflies, following their path to discover a shortcut through a beautiful meadow that sped up the journey."
+        },
+        "-NffD8J428o9__k28N4H": {
+            "id": "-NffD8J428o9__k28N4H",
+            "name": "You spotted a unique arrangement of stones that marked an ancient trail, leading the Company through a shortcut that was once used by the Elves, shortening the journey."
+        },
+        "-NffD9tEKd9Le5zYGHdF": {
+            "id": "-NffD9tEKd9Le5zYGHdF",
+            "name": "You noticed the behavior of small animals that indicated a nearby stream, guiding the Company to a shortcut that offered both water and a quicker route."
+        },
+        "-NffDFw4IZj9zhD8B6sN": {
+            "id": "-NffDFw4IZj9zhD8B6sN",
+            "name": "You recognized the change in bird calls, leading the Company through a shortcut that avoided a marshy area and facilitated a faster, drier journey."
+        },
+        "-NffDHUShe0i6arwMH-g": {
+            "id": "-NffDHUShe0i6arwMH-g",
+            "name": "You identified the scent of a specific flower that grows near open pathways, guiding the Company through a shortcut that allowed for quicker progress."
+        },
+        "-NffDJFtH2eIbmvaN5fw": {
+            "id": "-NffDJFtH2eIbmvaN5fw",
+            "name": "You discerned the sound of distant waves, leading the Company through a shortcut along the shore, avoiding a longer inland route."
+        },
+        "-NffDL7pIveuygfFQv4o": {
+            "id": "-NffDL7pIveuygfFQv4o",
+            "name": " You noticed a peculiar arrangement of stones that marked the entrance to an old, overgrown trail, providing the Company with a hidden shortcut through the forest."
+        },
+        "-NffDfSAr_tgsm07V1gA": {
+            "id": "-NffDfSAr_tgsm07V1gA",
+            "name": " You saw a group of fireflies gathering in a specific direction, leading the Company through a shortcut that avoided dense vegetation and expedited the journey."
+        },
+        "-NffDsmQoGruqMhyhxPs": {
+            "id": "-NffDsmQoGruqMhyhxPs",
+            "name": "You observed a sudden flurry of activity among local insects, guiding the Company through a shortcut that avoided a potential insect swarm, ensuring a smoother journey."
+        },
+        "-NffDuVI_2Vifd2UuyUQ": {
+            "id": "-NffDuVI_2Vifd2UuyUQ",
+            "name": "You recognized the scent of a particular plant that thrives in open spaces, leading the Company through a shortcut that bypassed a dense thicket."
+        },
+        "-NffDy4iiue7BN9j3iyK": {
+            "id": "-NffDy4iiue7BN9j3iyK",
+            "name": " You identified the distinctive sound of rushing water, guiding the Company through a shortcut alongside a stream, offering a quicker and more scenic route."
+        },
+        "-NffE0ADO1G17Q46kk1o": {
+            "id": "-NffE0ADO1G17Q46kk1o",
+            "name": "You noticed the change in the behavior of local birds, leading the Company through a shortcut that avoided an area prone to sudden weather changes, ensuring a more stable journey."
+        },
+        "-NffE2N-iCu2xxV2TeNj": {
+            "id": "-NffE2N-iCu2xxV2TeNj",
+            "name": "You discovered a patch of sunlit ground ahead, leading the Company through a shortcut that avoided shadowy areas and sped up their progress."
+        }
+    }
+}

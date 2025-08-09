@@ -1,0 +1,167 @@
+{
+    "name": "JEShortCutLookout",
+    "showplayers": false,
+    "id": "-NfXZKIwNJMbEO6G7cgB",
+    "items": {
+        "-NffHFgzLFmS11vtYm-f": {
+            "id": "-NffHFgzLFmS11vtYm-f",
+            "name": "While on watch, you spot a faint glow on the horizon, realizing it's the reflection of the moon on a river, signaling a faster route."
+        },
+        "-NffHK9wgam9lopm1_B0": {
+            "id": "-NffHK9wgam9lopm1_B0",
+            "name": "Keeping a keen eye during the night, you notice a break in the dense forest canopy, revealing a shortcut that shortens the journey."
+        },
+        "-NffHMT1pjc8I9jv-NEr": {
+            "id": "-NffHMT1pjc8I9jv-NEr",
+            "name": "While standing guard, you hear the distant rush of a waterfall; recognizing the sound, you guide the Company to a hidden path that avoids a lengthy detour."
+        },
+        "-NffHOGU0wAMQEnT25yg": {
+            "id": "-NffHOGU0wAMQEnT25yg",
+            "name": "Your vigilance pays off as you observe a group of birds taking an unexpected route, leading you to a shortcut through the hills."
+        },
+        "-NffHR6MGoOUBdU-guLC": {
+            "id": "-NffHR6MGoOUBdU-guLC",
+            "name": "During your watch, you sense a change in the wind direction, and following your instincts, the Company discovers a shortcut cutting through a rocky pass."
+        },
+        "-NffHdwCQleZN0g-HndU": {
+            "id": "-NffHdwCQleZN0g-HndU",
+            "name": "As you keep watch, you notice a cluster of fireflies forming a mysterious pattern; interpreting it correctly, you guide the Company through a magical shortcut."
+        },
+        "-NffHgDPJfaOLeWw2iKm": {
+            "id": "-NffHgDPJfaOLeWw2iKm",
+            "name": "While scanning the surroundings, you discern a break in the clouds, revealing a distant mountain pass that offers a quicker route."
+        },
+        "-NffHhvpjKBzlWEQqvVq": {
+            "id": "-NffHhvpjKBzlWEQqvVq",
+            "name": "On your watch, you spot a peculiar rock formation that hints at an ancient, overgrown trail, providing a shortcut through the wilderness."
+        },
+        "-NffHk8rUtt_NbLpaCCZ": {
+            "id": "-NffHk8rUtt_NbLpaCCZ",
+            "name": "Vigilant during the night, you witness the northern lights illuminating a hidden path, allowing the Company to take a shortcut through the enchanted landscape."
+        },
+        "-NffHlxx6i4J5kZpTA1Y": {
+            "id": "-NffHlxx6i4J5kZpTA1Y",
+            "name": "Keeping watch, you notice the moon casting an unusual shadow on a specific rock; investigating, you find it marks the entrance to a hidden shortcut, saving precious time on the journey."
+        },
+        "-NffHuh85UoVzxe7LQpu": {
+            "id": "-NffHuh85UoVzxe7LQpu",
+            "name": "Your watchful eyes catch the reflection of the setting sun on a distant mountain, leading you to a shortcut that descends into a sheltered valley."
+        },
+        "-NffHxHNmL5SBTo6CqGy": {
+            "id": "-NffHxHNmL5SBTo6CqGy",
+            "name": "While keeping watch, you detect a faint, rhythmic sound that turns out to be a hidden waterfall, unveiling a shortcut through a gorge."
+        },
+        "-NffHzUmEkywNu5XY1vg": {
+            "id": "-NffHzUmEkywNu5XY1vg",
+            "name": "Examining the starry sky, you notice a constellation aligning with an old folklore map, revealing a shortcut believed to be mythical."
+        },
+        "-NffI1E2crRFi_H2Jh_L": {
+            "id": "-NffI1E2crRFi_H2Jh_L",
+            "name": " During your watch, you discern a change in the echo of the wind, guiding the Company through a shortcut in the hills that was otherwise imperceptible."
+        },
+        "-NffI37-pcYjRHrpSkqI": {
+            "id": "-NffI37-pcYjRHrpSkqI",
+            "name": "As you keep watch over the camp, you witness the moonlight creating shadows that point towards an ancient, overgrown path—a shortcut through forgotten ruins."
+        },
+        "-NffIAzsJiqnzVDy2jKl": {
+            "id": "-NffIAzsJiqnzVDy2jKl",
+            "name": "While scanning the horizon, you spot a peculiar rock formation resembling a hidden door, which leads to a shortcut through the ancient Dúnedain ruins."
+        },
+        "-NffIDl6jh6cXJacniUU": {
+            "id": "-NffIDl6jh6cXJacniUU",
+            "name": "Your sharp eyes catch the glint of a long-forgotten, enchanted mirror hidden in the foliage, revealing a mystical shortcut to the Company."
+        },
+        "-NffIGHRrzY_1EB6WSCR": {
+            "id": "-NffIGHRrzY_1EB6WSCR",
+            "name": "As you keep watch, you notice a unique arrangement of stones forming an arrow, pointing to an obscured passage—a shortcut through the rugged landscape."
+        },
+        "-NffIIYu05Fgw7dNnqwK": {
+            "id": "-NffIIYu05Fgw7dNnqwK",
+            "name": "During your vigilant watch, you discern the rhythmic pattern of firefly movements, unveiling a shortcut through the dense forest."
+        },
+        "-NffIKR49EoPJ4pQdZZF": {
+            "id": "-NffIKR49EoPJ4pQdZZF",
+            "name": "Guided by the sounds of the night, you discover an ancient path illuminated by the bioluminescence of enchanted mushrooms—a magical shortcut for the Company."
+        },
+        "-NffIQHmq-s3ESIidNrY": {
+            "id": "-NffIQHmq-s3ESIidNrY",
+            "name": "Your watchful eyes catch the glimmer of an abandoned campfire, leading you to a shortcut that bypasses a treacherous swamp."
+        },
+        "-NffIRpfxTzu6Np9JJQi": {
+            "id": "-NffIRpfxTzu6Np9JJQi",
+            "name": "While on watch, you notice a peculiar arrangement of stones that marks the entrance to a hidden cavern—a shortcut through the looming mountains."
+        },
+        "-NffIU7oPsnGHrvQFf1d": {
+            "id": "-NffIU7oPsnGHrvQFf1d",
+            "name": "Vigilant during the night, you hear the distant howl of a wolf, guiding the Company through a shortcut that avoids a pack of prowling wargs."
+        },
+        "-NffIW77_hDoE3T5thpQ": {
+            "id": "-NffIW77_hDoE3T5thpQ",
+            "name": " Examining the night sky, you recognize a constellation mirrored in an old Dwarven map, revealing a shortcut through the ancient tunnels."
+        },
+        "-NffIXwMvun8UoGS2RJW": {
+            "id": "-NffIXwMvun8UoGS2RJW",
+            "name": "Your watch reveals the subtle glow of Elvish runes on a forgotten stone, indicating a shortcut through the mystical woods."
+        },
+        "-NffIdGNmQ3as8aXDV5B": {
+            "id": "-NffIdGNmQ3as8aXDV5B",
+            "name": "While keeping watch, you notice a peculiar arrangement of tree branches forming a natural arch, marking a shortcut through the dense forest."
+        },
+        "-NffIfa-1o-IZIyZeJUE": {
+            "id": "-NffIfa-1o-IZIyZeJUE",
+            "name": "Your sharp eyes discern the pattern of the stars reflecting in a tranquil pond, revealing a shortcut through the mirrored landscape."
+        },
+        "-NffIhG5WNvCZ3zKvORP": {
+            "id": "-NffIhG5WNvCZ3zKvORP",
+            "name": " On watch, you catch the scent of a rare herb carried by the wind, guiding the Company through a shortcut known only to seasoned herbalists."
+        },
+        "-NffIigrF9j_gOxu9PJy": {
+            "id": "-NffIigrF9j_gOxu9PJy",
+            "name": "During your vigilant watch, you hear the distant call of a bird that leads the Company to a hidden shortcut across a high ridge."
+        },
+        "-NffIkmPbpUs0oGPGoXQ": {
+            "id": "-NffIkmPbpUs0oGPGoXQ",
+            "name": "While on watch, you notice the rhythmic rustling of leaves forming a natural map, unveiling a shortcut through the heart of an ancient forest."
+        },
+        "-NffIo8qz_zqBwWg3niE": {
+            "id": "-NffIo8qz_zqBwWg3niE",
+            "name": "Your watchful gaze spots a peculiar rock with a hidden engraving, indicating a shortcut through the haunted ruins—a path few dare to take."
+        },
+        "-NffIpjAJYyCaKT3jM2b": {
+            "id": "-NffIpjAJYyCaKT3jM2b",
+            "name": "During your night watch, you see the faint glow of an Elvish light guiding the Company to a shortcut through the mystical glade."
+        },
+        "-NffIrCuGjvOVtQyXI3G": {
+            "id": "-NffIrCuGjvOVtQyXI3G",
+            "name": "While keeping watch, you observe the pattern of the Northern Lights, revealing a shortcut through the icy tundra."
+        },
+        "-NffIsmdm2spqOIYIhgo": {
+            "id": "-NffIsmdm2spqOIYIhgo",
+            "name": "igilant during the night, you notice a break in the clouds unveiling a shortcut, guiding the Company beneath the starlit sky."
+        },
+        "-NffIuRy41v80PM49BKz": {
+            "id": "-NffIuRy41v80PM49BKz",
+            "name": "Your watch reveals the shimmering reflection of a hidden lake, marking the entrance to a shortcut through the treacherous marshlands."
+        },
+        "-NffJ1-oSyn0EjEAgyc7": {
+            "id": "-NffJ1-oSyn0EjEAgyc7",
+            "name": "Your watchful eyes catch the flicker of distant torchlight on a hill, signaling a shortcut through the ancient burial mounds."
+        },
+        "-NffJ3ahan1-JL93Vo8o": {
+            "id": "-NffJ3ahan1-JL93Vo8o",
+            "name": "While keeping watch, you see the silhouette of a lone figure atop a hill; investigating, you discover a shortcut marked by an old wayfarer."
+        },
+        "-NffJ5MtH5HcM8kWAH4l": {
+            "id": "-NffJ5MtH5HcM8kWAH4l",
+            "name": "During your night watch, you hear the rhythmic chanting of forest spirits, leading the Company to a shortcut through the enchanted woods."
+        },
+        "-NffJ7EygomsdWPOhvfl": {
+            "id": "-NffJ7EygomsdWPOhvfl",
+            "name": "Vigilant in the darkness, you notice the reflection of the moon on a crystal-clear stream, revealing a shortcut through the moonlit vale."
+        },
+        "-NffJ8zv_sSUKXLcnNse": {
+            "id": "-NffJ8zv_sSUKXLcnNse",
+            "name": "Your keen eyes catch the subtle glow of ancient runes on a moss-covered stone, guiding the Company through a hidden Elvish shortcut."
+        }
+    }
+}

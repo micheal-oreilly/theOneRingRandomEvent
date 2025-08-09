@@ -1,0 +1,199 @@
+{
+    "name": "JEShortCutScout",
+    "showplayers": false,
+    "id": "-NfXZK9t8ZUt4cqiLRtp",
+    "items": {
+        "-NfacPK2l0W7EkDBmdMp": {
+            "id": "-NfacPK2l0W7EkDBmdMp",
+            "name": "You, blessed with keen instincts, discover a hidden shortcut that bypasses a treacherous part of the terrain. The Company, grateful for your foresight, moves swiftly, saving time and energy."
+        },
+        "-NffCHfAqQRIK3ZhQ81l": {
+            "id": "-NffCHfAqQRIK3ZhQ81l",
+            "name": "You identified a series of natural rock formations, providing a hidden passage through the hills that saved the Company from a longer ascent."
+        },
+        "-NffCRKL-L2a8uJepLYf": {
+            "id": "-NffCRKL-L2a8uJepLYf",
+            "name": "You uncovered the remains of an ancient trail, leading the Company through a shortcut that had been forgotten by most, reducing the length of the journey."
+        },
+        "-NffEKiz-aFZUoL2-cLk": {
+            "id": "-NffEKiz-aFZUoL2-cLk",
+            "name": "As you navigate the dense thicket, you spot a hidden trail that promises a quicker route, cutting through the wilderness and saving valuable travel time."
+        },
+        "-NffEOMHLiC8ZaF7pjzu": {
+            "id": "-NffEOMHLiC8ZaF7pjzu",
+            "name": "Your keen eyes identify a natural ford in the river ahead, allowing the Company to cross swiftly without the need for time-consuming detours or makeshift bridges."
+        },
+        "-NffEPnbgnwA5RfK-AiC": {
+            "id": "-NffEPnbgnwA5RfK-AiC",
+            "name": "Climbing a rocky ridge for a better vantage point, you discover a series of game trails that lead in the direction you're headed, offering a faster and less obstructed path for the Company."
+        },
+        "-NffERJWI_CrC-y9TOT7": {
+            "id": "-NffERJWI_CrC-y9TOT7",
+            "name": "While scouting the terrain, you find a forgotten road that, though overgrown, proves to be a direct and untouched route, bypassing potential hazards and reducing the journey time."
+        },
+        "-NffESlOVYFSd6EFf3eg": {
+            "id": "-NffESlOVYFSd6EFf3eg",
+            "name": "Your sharp instincts lead you to a natural tunnel through the hills, providing a shortcut that not only shaves off travel time but also offers a sheltered passage for the Company."
+        },
+        "-NffEZMOQ0mPS-xfrCYx": {
+            "id": "-NffEZMOQ0mPS-xfrCYx",
+            "name": "Surveying the landscape, you discern the presence of a hidden valley that, when traversed, significantly shortens the journey, shielding the Company from the harsh elements and potential threats."
+        },
+        "-NffEa1RMrkpWLL-uTOb": {
+            "id": "-NffEa1RMrkpWLL-uTOb",
+            "name": "Your careful observation reveals a series of interconnected caves that cut through a looming mountain, providing a safe and efficient passage for the Company, reducing the overall travel time."
+        },
+        "-NffEbSOCaV6BI237cyQ": {
+            "id": "-NffEbSOCaV6BI237cyQ",
+            "name": " Amidst the dense forest, you uncover an ancient Elven path, well-concealed but remarkably preserved, allowing the Company to follow a route that bypasses obstacles and speeds up their progress."
+        },
+        "-NffEdFKtarJXiRc3IbT": {
+            "id": "-NffEdFKtarJXiRc3IbT",
+            "name": " Scaling a hill for a better view, you spot a network of abandoned, but still serviceable, Dwarven tunnels that lead in the direction you're headed, presenting a shortcut through the rugged terrain."
+        },
+        "-NffEet2k07qWu2cLzRt": {
+            "id": "-NffEet2k07qWu2cLzRt",
+            "name": "Your expertise in navigating rough terrain enables you to locate a series of natural steps in a steep incline, turning a potentially arduous climb into a swift ascent, saving the Company valuable time on the journey."
+        },
+        "-NffEiZe_yqmeMl620Ac": {
+            "id": "-NffEiZe_yqmeMl620Ac",
+            "name": "While exploring a dense forest, you uncover an ancient magical pathway known only to the woodland creatures, guiding the Company through a mystical shortcut that shortens their journey."
+        },
+        "-NffEk2L34LT58fBbzX9": {
+            "id": "-NffEk2L34LT58fBbzX9",
+            "name": "Your knowledge of the stars allows you to identify a celestial phenomenon that marks a quicker route. Guided by the night sky, the Company moves swiftly, cutting through the landscape with newfound confidence."
+        },
+        "-NffEs7Ewg9jNy37PcGb": {
+            "id": "-NffEs7Ewg9jNy37PcGb",
+            "name": "Examining the rocky terrain, you stumble upon a hidden entrance to a cave system. These caverns not only offer a shortcut but also shelter the Company from adverse weather, proving a boon for the journey."
+        },
+        "-NffEtllt2mEqAFQS1VE": {
+            "id": "-NffEtllt2mEqAFQS1VE",
+            "name": "As you climb a hill to scout the surroundings, you discover a forgotten rope bridge spanning a chasm. Expertly determining its stability, you lead the Company across, saving them hours of travel time."
+        },
+        "-NffEvMdcUknYBDzJNgY": {
+            "id": "-NffEvMdcUknYBDzJNgY",
+            "name": "Your acute senses detect a change in the wind, revealing a concealed path through tall grasses. Following this natural corridor, the Company moves swiftly, avoiding potential hazards and reducing the length of the journey."
+        },
+        "-NffEz_mo52qMlu6OT8P": {
+            "id": "-NffEz_mo52qMlu6OT8P",
+            "name": " While exploring a rocky plateau, you uncover a series of hidden tunnels created by burrowing creatures. These tunnels offer a shortcut, allowing the Company to descend rapidly and continue their journey with newfound speed."
+        },
+        "-NffF1hXfSdRDLercIA6": {
+            "id": "-NffF1hXfSdRDLercIA6",
+            "name": " Your familiarity with the local flora pays off as you identify a patch of swift-growing vines. Using them as makeshift ropes, the Company descends a steep slope, turning what could have been a time-consuming descent into a quick and efficient shortcut."
+        },
+        "-NffF4860b_J7DdedDeU": {
+            "id": "-NffF4860b_J7DdedDeU",
+            "name": "Surveying a vast marshland, you discover a sequence of stable islands interconnected by shallow waters. Navigating this natural causeway, the Company moves swiftly, avoiding the need for a circuitous route around the swamp."
+        },
+        "-NffF5mRpKtWCQiarwZL": {
+            "id": "-NffF5mRpKtWCQiarwZL",
+            "name": "Your keen eyes spot a series of rock formations that, when traversed, form a natural staircase leading down a cliff. The Company descends with ease, benefitting from the shortcut and avoiding a potentially treacherous descent."
+        },
+        "-NffF7XwA97m39kpV2_c": {
+            "id": "-NffF7XwA97m39kpV2_c",
+            "name": "Scaling a hill for a panoramic view, you notice a long-forgotten rope ladder hanging from a cliff. The Company descends quickly, utilizing the ancient but sturdy ladder to cut down their journey time significantly."
+        },
+        "-NffFCajOAQ_R5dLM0Px": {
+            "id": "-NffFCajOAQ_R5dLM0Px",
+            "name": "Your tracking skills lead you to the remnants of an old Dwarven road, hidden beneath thick foliage. Following this forgotten path allows the Company to make swift progress, reclaiming a piece of history and time on their journey."
+        },
+        "-NffFITUc2kfEKCMQvcn": {
+            "id": "-NffFITUc2kfEKCMQvcn",
+            "name": "Navigating through a dense fog, you discover a natural stone causeway just beneath the water's surface. The Company wades through, finding a submerged path that drastically reduces their journey time."
+        },
+        "-NffFKFZoh3jwkhtG1lM": {
+            "id": "-NffFKFZoh3jwkhtG1lM",
+            "name": "Your attention to detail reveals a massive tree with broad branches forming a natural bridge over a deep gorge. The Company crosses with ease, benefitting from a shortcut that bypasses difficult terrain."
+        },
+        "-NffFMunC_UCU0LZWOTB": {
+            "id": "-NffFMunC_UCU0LZWOTB",
+            "name": " Investigating an ancient burial ground, you notice a hidden door that leads to a series of catacombs. The Company traverses these underground passages, emerging on the other side and saving considerable time on their journey."
+        },
+        "-NffFPNLIqC_pezG3XoW": {
+            "id": "-NffFPNLIqC_pezG3XoW",
+            "name": "Your keen senses detect a series of thermal updrafts in a mountainous region. Taking advantage of these air currents, the Company ascends with surprising speed, reducing the effort and time required to traverse the challenging landscape."
+        },
+        "-NffFW-sneTI_DFkcCXz": {
+            "id": "-NffFW-sneTI_DFkcCXz",
+            "name": "As you explore a dense forest, you discover a trodden path made by migratory animals. Following this wildlife trail, the Company moves swiftly, benefitting from a natural shortcut through the woods."
+        },
+        "-NffFY_3tIot9JMkmcUa": {
+            "id": "-NffFY_3tIot9JMkmcUa",
+            "name": "During a storm, you find a sheltered canyon that not only provides safety from the weather but also offers a shortcut through the otherwise difficult terrain. The Company makes use of this discovery, avoiding delays."
+        },
+        "-NffFjQIJ86EBNYuyzYe": {
+            "id": "-NffFjQIJ86EBNYuyzYe",
+            "name": "Your knowledge of local folklore guides you to an ancient stone circle. By passing through the center, the Company finds a magical shortcut that trims down their travel time significantly."
+        },
+        "-NffFl7qnGxVPrMQGcK1": {
+            "id": "-NffFl7qnGxVPrMQGcK1",
+            "name": "Exploring a high plateau, you locate a hidden cave entrance. Venturing inside, the Company discovers a network of tunnels that bypasses the plateau, allowing for a quicker descent."
+        },
+        "-NffFnjEjPvClW3VreS6": {
+            "id": "-NffFnjEjPvClW3VreS6",
+            "name": "While scouting, you come across a nomadic tribe that shares a secret mountain pass. Grateful for your assistance, they allow the Company to take the shortcut, avoiding a longer and more hazardous route."
+        },
+        "-NffFzX846PFoBpf28mk": {
+            "id": "-NffFzX846PFoBpf28mk",
+            "name": "Scaling a hill, you notice a series of natural stone steps formed by erosion. Guiding the Company down this geological staircase, you lead them through a shortcut that eases the descent."
+        },
+        "-NffG0XVhedi-R3h4i2x": {
+            "id": "-NffG0XVhedi-R3h4i2x",
+            "name": "In a dense forest, you identify a thicket of thorn bushes concealing a hidden path. The Company follows you through this concealed route, cutting through the vegetation and saving valuable time."
+        },
+        "-NffG24c_oj8z3jnotUE": {
+            "id": "-NffG24c_oj8z3jnotUE",
+            "name": "Your familiarity with the local fauna allows you to recognize the migratory patterns of birds. Following these avian guides, the Company takes a shortcut, bypassing difficult terrain and obstacles."
+        },
+        "-NffG48yk3U6dvvTMvan": {
+            "id": "-NffG48yk3U6dvvTMvan",
+            "name": "While traversing a rocky terrain, you uncover a narrow gorge with a river at the bottom. Strategically descending, the Company finds a natural passageway that shortens their journey."
+        },
+        "-NffG6_fLnjnUS7kGjA6": {
+            "id": "-NffG6_fLnjnUS7kGjA6",
+            "name": "Investigating a seemingly impassable swamp, you discover a hidden path of floating vegetation. The Company follows you as you navigate this natural raft, turning what seemed an obstacle into a shortcut."
+        },
+        "-NffGCLJwX6cFZpKUjmT": {
+            "id": "-NffGCLJwX6cFZpKUjmT",
+            "name": "As you explore a vast plain, you discern the markings of ancient ley lines. Following these mystical paths, the Company benefits from a magical shortcut that expedites their journey through the open landscape."
+        },
+        "-NffGGl4Vbm-lOI8pftb": {
+            "id": "-NffGGl4Vbm-lOI8pftb",
+            "name": "Your tracking skills reveal the presence of a pack of wolves. Realizing they are headed in the same direction, the Company follows the wolves, who lead them on a quicker path through the wilderness."
+        },
+        "-NffGIu2Ub9KFVM9bg6K": {
+            "id": "-NffGIu2Ub9KFVM9bg6K",
+            "name": "While crossing a river, you find a submerged natural bridge made of interwoven aquatic plants. The Company walks across this hidden structure, saving time and effort on what would have been a challenging river crossing."
+        },
+        "-NffGKPh42PD68MVF6mt": {
+            "id": "-NffGKPh42PD68MVF6mt",
+            "name": "Climbing a tree for a better view, you spot a series of large, flat stones forming a hidden path across a treacherous bog. Guiding the Company along this unexpected route, you help them avoid a swampy detour."
+        },
+        "-NffGMqpbfiUjUjGJUOH": {
+            "id": "-NffGMqpbfiUjUjGJUOH",
+            "name": "Your sharp ears detect the distant sound of a waterfall. Investigating, you find a waterfall that conceals a cave entrance. Leading the Company through this secret passage, you cut down the journey time considerably."
+        },
+        "-NffGQmBJhoFyKnKvwDL": {
+            "id": "-NffGQmBJhoFyKnKvwDL",
+            "name": "While exploring a mountainous region, you discover a series of ancient switchbacks that were once used by traders. Leading the Company along this forgotten path, you shorten the journey by avoiding a more challenging ascent."
+        },
+        "-NffGT5Zp65Kkc6tJ6vw": {
+            "id": "-NffGT5Zp65Kkc6tJ6vw",
+            "name": "Your keen sense of smell alerts you to a field of aromatic herbs. Recognizing the significance, you guide the Company through the herb-laden fields, avoiding potential hazards and reducing travel time."
+        },
+        "-NffGVLfZRhVCaIGOx0R": {
+            "id": "-NffGVLfZRhVCaIGOx0R",
+            "name": "Investigating a series of standing stones, you find an ancient portal to an alternate dimension. Stepping through briefly, you discover the path on the other side is a shortcut back to your world, saving the Company valuable time."
+        },
+        "-NffGXGGXkrKm0iZnE4w": {
+            "id": "-NffGXGGXkrKm0iZnE4w",
+            "name": "Scaling a high vantage point, you spot a convergence of animal trails that lead in the desired direction. Leading the Company along these well-trodden paths, you ensure a faster journey through the wilderness."
+        },
+        "-NffGiMKHj4Nk05NtCXq": {
+            "id": "-NffGiMKHj4Nk05NtCXq",
+            "name": "While navigating a dense fog, you discern the faint glow of bioluminescent plants marking a hidden path. Guiding the Company through this luminous route, you shorten the journey and avoid potential hazards in the mist."
+        }
+    }
+}

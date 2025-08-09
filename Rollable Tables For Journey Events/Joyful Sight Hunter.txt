@@ -1,0 +1,87 @@
+{
+    "name": "JEJoyfulSightHunter",
+    "showplayers": false,
+    "id": "-NfS5nlvucIUIf31_MBL",
+    "items": {
+        "-NfS5tqMe_euEasWuhEe": {
+            "id": "-NfS5tqMe_euEasWuhEe",
+            "name": "You are witnessing the passage of a company of Wandering Elves"
+        },
+        "-NfS66MSgP82Mv0wRYrZ": {
+            "id": "-NfS66MSgP82Mv0wRYrZ",
+            "name": "You are seeing a congregation of Great Eagles flying high above"
+        },
+        "-NfS6DYdhYAxodg2QrU1": {
+            "id": "-NfS6DYdhYAxodg2QrU1",
+            "name": "You are feeling the presence of a benevolent spirit in a glade or waterfall"
+        },
+        "-NfS6KzlNLO2dP_uC3ZI": {
+            "id": "-NfS6KzlNLO2dP_uC3ZI",
+            "name": "You are encountering by chance one of the Wise and Powerful"
+        },
+        "-NfSGtlMgWqzmUVA5sOH": {
+            "id": "-NfSGtlMgWqzmUVA5sOH",
+            "name": "You came accross a majestic creature and you try to observe without startling them"
+        },
+        "-NfSHXbrygjUKzVfgh5H": {
+            "id": "-NfSHXbrygjUKzVfgh5H",
+            "name": "You had an abundant foraging and you try to replenish your rations"
+        },
+        "-NfSHqFz-nMrubc3-4or": {
+            "id": "-NfSHqFz-nMrubc3-4or",
+            "name": "You found an ancient monument and you try to recognize its significance"
+        },
+        "-NfSI38i0gaC4QpsUWX0": {
+            "id": "-NfSI38i0gaC4QpsUWX0",
+            "name": "You found a peaceful sanctuary and you are going to have a Noteworthy Encounter"
+        },
+        "-NfkB1o41EGVRLWtf_MP": {
+            "id": "-NfkB1o41EGVRLWtf_MP",
+            "name": "As you forage for food in the twilight hours, you chance upon a field of luminescent mushrooms that softly illuminate the darkened forest. Their magical glow guides you to discover a pristine, untouched spring surrounded by vibrant wildflowers, instilling a renewed sense of hope in your quest."
+        },
+        "-NfkB4HnI9mfduPXrA_Q": {
+            "id": "-NfkB4HnI9mfduPXrA_Q",
+            "name": "While tracking game through the dense underbrush, you come across a serene glade where a family of playful woodland creatures, including rabbits and squirrels, frolic harmoniously. Their carefree antics and the gentle rustle of leaves create a heartwarming scene, bringing a comforting sense of hope to the journey."
+        },
+        "-NfkB6J4CvPkZrc5VcnY": {
+            "id": "-NfkB6J4CvPkZrc5VcnY",
+            "name": "You pause in your search for sustenance as you stumble upon a hidden waterfall that cascades gracefully down a moss-covered cliff. Rainbows dance in the mist, and the air is filled with the soothing sounds of falling water. This enchanting discovery rejuvenates your spirits, infusing your journey with a tranquil sense of hope."
+        },
+        "-NfkB8y3kEA-6ads0ISL": {
+            "id": "-NfkB8y3kEA-6ads0ISL",
+            "name": "While tracking game, you unexpectedly witness a group of rare and majestic swans taking flight above a serene lake. Their synchronized dance in the sky, reflecting the soft hues of the setting sun, fills you with awe and inspiration. The ethereal beauty of this sight leaves you with a profound sense of hope for the challenges that lie ahead."
+        },
+        "-NfkBBgmqcly5rEWOXzC": {
+            "id": "-NfkBBgmqcly5rEWOXzC",
+            "name": "Amidst your search for sustenance, you stumble upon an ancient, sacred grove where the trees seem to whisper ancient secrets. As you watch, a small group of luminescent butterflies flits through the air, creating a mesmerizing display of light. This magical encounter imparts a sense of hope, as if the very land itself is offering its blessings to your company."
+        },
+        "-NfkBJTMmJ2IszRT4fEG": {
+            "id": "-NfkBJTMmJ2IszRT4fEG",
+            "name": " In the midst of your search for sustenance, you come across a hidden glade where a group of ancient trees stands tall. Their leaves seem to sing in the wind, creating a harmonious melody that resonates with the heartbeat of the land. The sheer beauty of this natural symphony leaves you with a deep sense of hope, as if the very earth is offering its support to your journey."
+        },
+        "-NfkBNB-ofiDmy2BYAyO": {
+            "id": "-NfkBNB-ofiDmy2BYAyO",
+            "name": "While tracking game through a dense forest, you stumble upon a serene pond surrounded by mystical willow trees. Their branches sway gracefully, and the reflections in the still water create a mesmerizing tableau. This idyllic scene instills a sense of hope, as if the very heart of the wilderness is revealing its secrets to those who approach with respect and reverence."
+        },
+        "-NfkBSUCLBu1eMj-ODm5": {
+            "id": "-NfkBSUCLBu1eMj-ODm5",
+            "name": " During your search for food, you discover a hidden waterfall that descends into a crystal-clear pool. The air is filled with the delicate mist, and a rare albino stag stands at the water's edge, drinking from the pristine pool. This ethereal sight fills you with a deep sense of hope, as if the purity of nature is a guiding force on your journey."
+        },
+        "-NfkBb5CgaxDQ-PVsmib": {
+            "id": "-NfkBb5CgaxDQ-PVsmib",
+            "name": "While tracking game through the dense woods, you stumble upon the remnants of an ancient stone circle, bathed in the light of the crescent moon. The air is charged with a mystical energy, and the stones seem to whisper tales of the past. This encounter with the ancient ruins imparts a sense of hope, as if the spirits of the long-forgotten era are silently cheering on your Company."
+        },
+        "-NfkBdKOYA899pcOYAnW": {
+            "id": "-NfkBdKOYA899pcOYAnW",
+            "name": " As you explore the wilderness, you come across the crumbling remains of an ancient watchtower perched on a hill. From its vantage point, you witness a breathtaking sunset over the vast landscape, casting hues of gold and crimson across the sky. The juxtaposition of the ancient ruins and the celestial display fills you with a profound sense of hope, as if time itself is conspiring to guide your journey."
+        },
+        "-NfkBghaKLh_fp5CSGJO": {
+            "id": "-NfkBghaKLh_fp5CSGJO",
+            "name": "Exploring the desolate landscape, you stumble upon the ruins of an old fortress, its walls weathered by time. Inside, a field of wildflowers has taken root, transforming the once-mighty stronghold into a peaceful haven. This juxtaposition of decay and rebirth fills you with a sense of hope, as if even in the face of ruin, there is the potential for beauty and new beginnings."
+        },
+        "-NfkBi95VMmtUjh_yawQ": {
+            "id": "-NfkBi95VMmtUjh_yawQ",
+            "name": " While in search of game, you discover an ancient stone bridge spanning a tranquil river. The moss-covered stones and intricate carvings tell tales of a time long past. As you cross the bridge, you notice the distant silhouette of majestic mountains, and a sense of awe and hope washes over you. It's as if the bridge itself is a testament to endurance and the promise of a brighter future."
+        }
+    }
+}

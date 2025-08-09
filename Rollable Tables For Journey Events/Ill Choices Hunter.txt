@@ -1,0 +1,227 @@
+{
+    "name": "JEIllChoicesHunter",
+    "showplayers": false,
+    "id": "-NfS2v3fJ_fGnO1izQOu",
+    "items": {
+        "-NfabVlCGwNdP60gSX6K": {
+            "id": "-NfabVlCGwNdP60gSX6K",
+            "name": "Doubting the reliability of your hunting instincts, you changed hunting grounds multiple times, leaving the Company with meager provisions and everyone hungry and irritable."
+        },
+        "-Nff267dhSHI7vKCa1_3": {
+            "id": "-Nff267dhSHI7vKCa1_3",
+            "name": "Succumbing to anxiety about the scarcity of game, you pushed the Company to travel longer distances in search of food, resulting in exhausted and demoralized companions."
+        },
+        "-Nff2BvF75-0fuPJKz6S": {
+            "id": "-Nff2BvF75-0fuPJKz6S",
+            "name": "Worrying excessively about potential food shortages, you insisted on rationing supplies too tightly, causing grumbling and discontent among the hungry members of the Company"
+        },
+        "-Nff2Dx2nk6mjUkS_PfL": {
+            "id": "-Nff2Dx2nk6mjUkS_PfL",
+            "name": "Constantly fretting over the security of the camp, you spent sleepless nights patrolling instead of resting. Now, fatigue plagues the Company, making everyone more susceptible to further challenges on the journey."
+        },
+        "-Nff2KvB3j-B2pir4CHM": {
+            "id": "-Nff2KvB3j-B2pir4CHM",
+            "name": "Becoming overly fixated on the idea of bringing back a grand feast, you neglected the practicality of sustaining the Company, leading to frustration and hunger among the members."
+        },
+        "-Nff2Q-aGgbqQzwnIck-": {
+            "id": "-Nff2Q-aGgbqQzwnIck-",
+            "name": "Concerned about the potential dangers of larger game, you focused solely on smaller prey, resulting in a lack of substantial food for the Company and dissatisfaction among the members."
+        },
+        "-Nff2Rj7mUS27OymxGI2": {
+            "id": "-Nff2Rj7mUS27OymxGI2",
+            "name": " Fearing an ambush from predators, you insisted on taking a longer, more circuitous route, causing the Company to lose valuable time and adding unnecessary strain to the journey."
+        },
+        "-Nff2UB3ryScehmkgGa0": {
+            "id": "-Nff2UB3ryScehmkgGa0",
+            "name": "Anxious about the freshness of provisions, you rushed the hunting process, leading to poorly prepared and unappetizing meals that dampened the morale of the Company."
+        },
+        "-Nff2WlEqz7cyKkXIORp": {
+            "id": "-Nff2WlEqz7cyKkXIORp",
+            "name": "Obsessed with proving your worth to the group, you took unnecessary risks during the hunt, resulting in the loss of valuable equipment and the frustration of your companions."
+        },
+        "-Nff2_JOGaXC7_ct0wsI": {
+            "id": "-Nff2_JOGaXC7_ct0wsI",
+            "name": "Paralyzed by the fear of running out of arrows, you hesitated to take shots during the hunt, causing the Company to return with less food than needed and heightened tensions among the members."
+        },
+        "-Nff2ch048mZiSRbmrtf": {
+            "id": "-Nff2ch048mZiSRbmrtf",
+            "name": "Overthinking the potential dangers of local flora, you refused to forage for edible plants, leaving the Company overly reliant on a diminishing supply of hunted game."
+        },
+        "-Nff2dzO2y4bVKUFD-gp": {
+            "id": "-Nff2dzO2y4bVKUFD-gp",
+            "name": "Consumed by worry about attracting attention from hostile forces, you insisted on cooking meals in secrecy, creating an atmosphere of suspicion and tension within the Company."
+        },
+        "-Nff2fX7odhimsxuaZ0U": {
+            "id": "-Nff2fX7odhimsxuaZ0U",
+            "name": " Fearful of encountering supernatural entities, you avoided certain hunting grounds, limiting the Company's access to crucial resources and causing frustration among its members."
+        },
+        "-Nff2hJuabwvFJJwow6N": {
+            "id": "-Nff2hJuabwvFJJwow6N",
+            "name": "Stricken with anxiety about the scarcity of game, you neglected proper storage of the hunted food, leading to spoilage and a significant loss of provisions for the Company."
+        },
+        "-Nff2jGiO2ZeDhWjREAb": {
+            "id": "-Nff2jGiO2ZeDhWjREAb",
+            "name": "Driven by a fear of the unknown, you refused to explore new hunting territories, resulting in the Company staying in an area with increasingly depleted resources, much to the discontent of its members."
+        },
+        "-Nff2oQULMtM9NFtJ31Y": {
+            "id": "-Nff2oQULMtM9NFtJ31Y",
+            "name": "Fearing the consequences of a possible ambush, you insisted on a time-consuming detour during the hunt, causing frustration as the Company faced unnecessary delays."
+        },
+        "-Nff2t0DkrByBYBK3Ajl": {
+            "id": "-Nff2t0DkrByBYBK3Ajl",
+            "name": "Anxious about the potential for poisonous plants, you avoided areas with diverse flora, limiting the Company's access to valuable herbs and natural remedies."
+        },
+        "-Nff2ukBmd0xMe25P_wv": {
+            "id": "-Nff2ukBmd0xMe25P_wv",
+            "name": "Paralyzed by concerns over the accuracy of your tracking, you hesitated and changed directions frequently, leading to a disjointed hunt and a decrease in overall efficiency."
+        },
+        "-Nff2yKSlEpkZgh1tGPM": {
+            "id": "-Nff2yKSlEpkZgh1tGPM",
+            "name": "Consumed by worries about potential predators, you opted for a path that seemed safer but resulted in a shortage of game, leaving the Company hungry and disheartened."
+        },
+        "-Nff3-omROVE_guZQzHv": {
+            "id": "-Nff3-omROVE_guZQzHv",
+            "name": " Overwhelmed by the responsibility of providing for the Company, you made impulsive decisions during the hunt, causing chaos and frustration among your companions."
+        },
+        "-Nff3626C10DlCZtwmom": {
+            "id": "-Nff3626C10DlCZtwmom",
+            "name": "Anxious about the potential for hostile encounters, you insisted on hunting in close proximity to the Company, scaring away game and leaving everyone hungry and dissatisfied"
+        },
+        "-Nff37k9ibGsUYySlcQE": {
+            "id": "-Nff37k9ibGsUYySlcQE",
+            "name": "Fearful of attracting attention, you avoided using your skills to their full potential, resulting in a meager catch that left the Company hungry and disappointed."
+        },
+        "-Nff39PdvjyUYnJBWI3M": {
+            "id": "-Nff39PdvjyUYnJBWI3M",
+            "name": "Overestimating the dangers of the wilderness, you hesitated to explore promising hunting grounds, causing the Company to miss out on valuable resources and heightening frustration."
+        },
+        "-Nff3Au6OR9TlXlAoUp6": {
+            "id": "-Nff3Au6OR9TlXlAoUp6",
+            "name": "Preoccupied with concerns about the upcoming journey, you neglected to properly preserve the hunted food, leading to spoilage and a significant loss for the Company."
+        },
+        "-Nff3E7fyxjOt4NLw_cn": {
+            "id": "-Nff3E7fyxjOt4NLw_cn",
+            "name": "Driven by a fear of being ambushed, you insisted on constant movement during the hunt, preventing the Company from establishing a reliable camp and causing exhaustion among its members."
+        },
+        "-Nff3JIuE9ft4xOjttcC": {
+            "id": "-Nff3JIuE9ft4xOjttcC",
+            "name": "Consumed by worry about the scarcity of game, you insisted on unnecessary diversions during the hunt, wasting time and leading to frustration among the hungry members of the Company."
+        },
+        "-Nff3KpMC1obdYLe3zrJ": {
+            "id": "-Nff3KpMC1obdYLe3zrJ",
+            "name": " Overwhelmed by the responsibility of providing sustenance, you became fixated on a particular type of game, neglecting other potential sources and leaving the Company with limited food options."
+        },
+        "-Nff3MJo2D7yOwIElYJQ": {
+            "id": "-Nff3MJo2D7yOwIElYJQ",
+            "name": "Fearing potential threats, you avoided prime hunting grounds in favor of safer but less fruitful areas, resulting in a shortage of food and discontent among the Company."
+        },
+        "-Nff3NzekYkd6bNoxoAj": {
+            "id": "-Nff3NzekYkd6bNoxoAj",
+            "name": "Stricken by concerns about the safety of the campsite, you spent excessive time setting up elaborate traps, diverting attention from actual hunting and causing frustration among your companions."
+        },
+        "-Nff3RPPth3v_K-3rOnA": {
+            "id": "-Nff3RPPth3v_K-3rOnA",
+            "name": "Driven by anxiety about the journey ahead, you rushed the hunting process, resulting in a noisy and disorderly hunt that scared away potential game, leaving the Company hungry and irritated."
+        },
+        "-Nff3Ut9NgvcSjoDohQb": {
+            "id": "-Nff3Ut9NgvcSjoDohQb",
+            "name": "Driven by anxiety about the journey ahead, you rushed the hunting process, resulting in a noisy and disorderly hunt that scared away potential game, leaving the Company hungry and irritated."
+        },
+        "-Nff3WPyDYIMRHTBNkNl": {
+            "id": "-Nff3WPyDYIMRHTBNkNl",
+            "name": "Fearing the consequences of getting lost, you stuck to well-known hunting grounds, depleting resources and leaving the Company discontented with the lack of variety in their meals."
+        },
+        "-Nff3aCt-3kKy6SDGR20": {
+            "id": "-Nff3aCt-3kKy6SDGR20",
+            "name": "Overwhelmed by concerns about the safety of the Company, you neglected to secure the campsite properly, attracting wildlife that consumed or spoiled the stored provisions."
+        },
+        "-Nff3cemfIIaX2uEeya_": {
+            "id": "-Nff3cemfIIaX2uEeya_",
+            "name": "Paralyzed by fear of accidentally leading the Company into danger, you hesitated to explore new territories, resulting in missed opportunities for abundant game and resources."
+        },
+        "-Nff3ekqUh29TADbkYcV": {
+            "id": "-Nff3ekqUh29TADbkYcV",
+            "name": "Consumed by anxiety about potential confrontations, you insisted on a hasty retreat during the hunt, leaving the Company with minimal provisions and disappointment."
+        },
+        "-Nff3pPOH7TzflIjxOkx": {
+            "id": "-Nff3pPOH7TzflIjxOkx",
+            "name": "Worrying about potential dangers in the dark, you refrained from night hunting, limiting the Company's food supply and causing frustration among those hoping for a more varied diet."
+        },
+        "-Nff3rP_feKJwR1JpSOa": {
+            "id": "-Nff3rP_feKJwR1JpSOa",
+            "name": "Driven by fear of unseen threats, you insisted on avoiding certain terrain, depriving the Company of valuable resources and triggering discontent among its members."
+        },
+        "-Nff3syt_lIXdAtu9mro": {
+            "id": "-Nff3syt_lIXdAtu9mro",
+            "name": "nxious about the possibility of being followed, you took convoluted paths during the hunt, resulting in a longer and more exhausting journey for the Company."
+        },
+        "-Nff3vV-l6lnkbVnuuyM": {
+            "id": "-Nff3vV-l6lnkbVnuuyM",
+            "name": "Overestimating the potential for danger, you opted for a route with minimal wildlife, leading to a scarcity of provisions and growing frustration within the Company."
+        },
+        "-Nff3xWjapIU-FdDHcFC": {
+            "id": "-Nff3xWjapIU-FdDHcFC",
+            "name": " Paralyzed by worry about the safety of the Company, you hesitated to engage with potentially hostile creatures, resulting in a lack of game and resources for the journey ahead."
+        },
+        "-Nff41gnaEKrLhY-U1kF": {
+            "id": "-Nff41gnaEKrLhY-U1kF",
+            "name": "Consumed by concerns about potential traps, you avoided certain hunting areas, leaving the Company with limited options and causing dissatisfaction among its members."
+        },
+        "-Nff43JjHKNG1xeFq88-": {
+            "id": "-Nff43JjHKNG1xeFq88-",
+            "name": "Driven by fear of being overheard, you insisted on absolute silence during the hunt, making communication difficult and contributing to a sense of isolation and frustration."
+        },
+        "-Nff44rndC9MmQ14aVmD": {
+            "id": "-Nff44rndC9MmQ14aVmD",
+            "name": " Anxious about the possibility of getting lost, you refrained from exploring promising territories, resulting in missed opportunities for abundant game and resources."
+        },
+        "-Nff46Q-jH7zP-qipj-_": {
+            "id": "-Nff46Q-jH7zP-qipj-_",
+            "name": "Overwhelmed by the responsibility of providing for the Company, you made impulsive decisions during the hunt, causing chaos and frustration among your companions."
+        },
+        "-Nff49VNp5bqZQ2rdex8": {
+            "id": "-Nff49VNp5bqZQ2rdex8",
+            "name": "Fearful of potential ambushes, you insisted on taking a less direct route during the hunt, causing delays and increasing frustration among the members of the Company."
+        },
+        "-Nff4Gyp8WGV6gbD1stt": {
+            "id": "-Nff4Gyp8WGV6gbD1stt",
+            "name": " Consumed by anxiety about the safety of the camp, you spent excessive time setting up traps, diverting focus from essential hunting tasks and leaving the Company hungry."
+        },
+        "-Nff4JhyAI8cm-XtdlHh": {
+            "id": "-Nff4JhyAI8cm-XtdlHh",
+            "name": "Fearing the unknown, you avoided exploring promising hunting grounds, causing the Company to miss out on opportunities for abundant game and resources."
+        },
+        "-Nff4LQWRUJoIYyDKRe2": {
+            "id": "-Nff4LQWRUJoIYyDKRe2",
+            "name": " Overestimating the threat of nocturnal creatures, you insisted on avoiding night hunting, depleting the Company's food supply and frustrating those hoping for a diverse menu."
+        },
+        "-Nff4NFKnFCvc0IcRjKw": {
+            "id": "-Nff4NFKnFCvc0IcRjKw",
+            "name": "Driven by fear of being tracked, you took convoluted paths during the hunt, resulting in a longer and more exhausting journey for the Company."
+        },
+        "-Nff4OlrSUPmfqBMJWCP": {
+            "id": "-Nff4OlrSUPmfqBMJWCP",
+            "name": "Anxious about potential dangers in unfamiliar territories, you insisted on hunting in well-known areas, depleting resources and leaving the Company discontented with the lack of variety in their meals."
+        },
+        "-Nff4RAFdtu-A5jYGhq6": {
+            "id": "-Nff4RAFdtu-A5jYGhq6",
+            "name": "Preoccupied with the safety of the Company, you avoided crossing a river to reach prime hunting grounds, resulting in a shortage of game and growing discontent among the members."
+        },
+        "-Nff4SjBFE1K390Xi6WL": {
+            "id": "-Nff4SjBFE1K390Xi6WL",
+            "name": "Consumed by worry about potential predators, you insisted on staying close to the camp during the hunt, leading to a scarcity of resources and increased frustration within the Company."
+        },
+        "-Nff4VQYhA3cTljylIfc": {
+            "id": "-Nff4VQYhA3cTljylIfc",
+            "name": "Anxious about the potential for danger, you opted for a longer route during the hunt, causing fatigue and frustration among the Company members who were eager to reach their destination."
+        },
+        "-Nff4X5wVPhXvB1Asf1f": {
+            "id": "-Nff4X5wVPhXvB1Asf1f",
+            "name": "Overthinking the possibility of scarce resources, you hesitated to use available tools during the hunt, resulting in a less productive expedition and growing dissatisfaction among the Company."
+        },
+        "-Nff4YgzE5rHP9FODKGV": {
+            "id": "-Nff4YgzE5rHP9FODKGV",
+            "name": "Fearing the unknown, you refrained from exploring a mysterious-looking grove during the hunt, missing out on potential sources of game and causing frustration among the Company members."
+        }
+    }
+}

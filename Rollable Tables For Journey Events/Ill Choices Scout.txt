@@ -1,0 +1,211 @@
+{
+    "name": "JEIllChoicesScout",
+    "showplayers": false,
+    "id": "-NfXYy2-AblgHuf1MP6b",
+    "items": {
+        "-Nff55kJuesY4BjY-9MD": {
+            "id": "-Nff55kJuesY4BjY-9MD",
+            "name": "You struggled to find a suitable trail to open, and your indecision led the Company into a dense thicket. Untangling from the undergrowth wasted precious time, leaving the others frustrated and fatigued."
+        },
+        "-Nff5BZW6yMaCsPVtyxq": {
+            "id": "-Nff5BZW6yMaCsPVtyxq",
+            "name": "You hesitated at a crucial crossroads, and the chosen path turned out to be a dead end. The Company had to backtrack through difficult terrain, testing their patience and wasting valuable resources."
+        },
+        "-Nff5E4uw7t_P9EFF94e": {
+            "id": "-Nff5E4uw7t_P9EFF94e",
+            "name": "You underestimated the river's current, leading the Company to attempt a risky ford. Midway, the water proved too swift, forcing everyone to scramble back, soaked and demoralized."
+        },
+        "-Nff5GRgSQCiayHQV2Zj": {
+            "id": "-Nff5GRgSQCiayHQV2Zj",
+            "name": " You misjudged the weather, setting up camp in a lowland prone to flooding. A sudden downpour left the Company drenched, their supplies waterlogged, and spirits dampened."
+        },
+        "-Nff5ImZGv3O5IIWQYU-": {
+            "id": "-Nff5ImZGv3O5IIWQYU-",
+            "name": "You overlooked signs of a nearby predator, and the Company stumbled into the territory of a territorial beast. The ensuing encounter left everyone on edge, and some resources were lost in the chaos."
+        },
+        "-Nff5KRNmbTgDFmNU8OK": {
+            "id": "-Nff5KRNmbTgDFmNU8OK",
+            "name": "You failed to secure a suitable campsite, and the Company spent a restless night on uneven ground. Fatigue and discomfort now linger, affecting everyone's readiness for the journey ahead."
+        },
+        "-Nff5M2rbW2di-uBTgw6": {
+            "id": "-Nff5M2rbW2di-uBTgw6",
+            "name": "You miscalculated the distance to the next water source, leaving the Company parched. Thirst and frustration set in as everyone struggled with the consequences of your oversight."
+        },
+        "-Nff5NbundlO_0UrX3_R": {
+            "id": "-Nff5NbundlO_0UrX3_R",
+            "name": "You took a shortcut that promised efficiency but led the Company into a treacherous bog. Extracting themselves from the mud consumed valuable time, leaving the group behind schedule and disheartened."
+        },
+        "-Nff5OyderyiacTF18Af": {
+            "id": "-Nff5OyderyiacTF18Af",
+            "name": " You misjudged the terrain and led the Company through a rocky pass, resulting in a few minor injuries. The frustration of slowed progress and the need for extra caution permeates the group."
+        },
+        "-Nff5QZGU12RF7Tyq4hX": {
+            "id": "-Nff5QZGU12RF7Tyq4hX",
+            "name": "You overlooked signs of an impending storm, and the Company had to endure a night of heavy rain without adequate shelter. The discomfort and fatigue weigh heavily on everyone's mood."
+        },
+        "-Nff5TlD__aYjY8t63Bs": {
+            "id": "-Nff5TlD__aYjY8t63Bs",
+            "name": " You failed to notice the signs of an impending ambush, and the Company walked into an ambush by hostile creatures. The ensuing struggle left the group battered and on edge, with some supplies pilfered by the attackers."
+        },
+        "-Nff5Yb_6-wo17LSajIE": {
+            "id": "-Nff5Yb_6-wo17LSajIE",
+            "name": "You underestimated the difficulty of navigating dense woods, causing the Company to become entangled in thorns and thickets. The frustrating delays left everyone irritated and in need of first aid for scratches and cuts."
+        },
+        "-Nff5_8ISvhSnAt0ItZQ": {
+            "id": "-Nff5_8ISvhSnAt0ItZQ",
+            "name": "You ignored warnings of a shortcut's instability, and a landslide occurred, blocking the Company's path. Now, they must find a detour, facing additional challenges and a growing sense of impatience."
+        },
+        "-Nff5bgpPwLpkSzNZwa3": {
+            "id": "-Nff5bgpPwLpkSzNZwa3",
+            "name": " You misjudged the stamina of the Company, pushing for an overly ambitious pace. Exhaustion now plagues the group, impacting morale as tiredness takes its toll on everyone."
+        },
+        "-Nff5dDw71sqrNzjSsmT": {
+            "id": "-Nff5dDw71sqrNzjSsmT",
+            "name": "You failed to recognize the signs of a territorial dispute among local wildlife, leading the Company into the midst of a dangerous confrontation. The ensuing chaos left the group shaken and cautious."
+        },
+        "-Nff5ed9DRlqCG9op9W6": {
+            "id": "-Nff5ed9DRlqCG9op9W6",
+            "name": "You overlooked the proper precautions for setting up a secure camp, and the Company had a sleepless night fending off nocturnal predators. The tense atmosphere now lingers as fatigue settles in."
+        },
+        "-Nff5gWgtnEMLu4QvUbb": {
+            "id": "-Nff5gWgtnEMLu4QvUbb",
+            "name": "You underestimated the significance of local superstitions, unwittingly camping near a site considered cursed. Unpleasant dreams and a sense of unease now afflict the Company."
+        },
+        "-Nff5i4qmIYyqf814d0C": {
+            "id": "-Nff5i4qmIYyqf814d0C",
+            "name": "You disregarded signs of an impending snowstorm, and the Company had to endure a freezing night without adequate shelter. The lingering chill and discomfort breed discontent among the group."
+        },
+        "-Nff5jZtNZPQd8uWTX3t": {
+            "id": "-Nff5jZtNZPQd8uWTX3t",
+            "name": " You failed to notice the subtle warnings of an approaching hostile tribe, and the Company stumbled into their territory. The ensuing confrontation left everyone on edge, and valuable resources were confiscated."
+        },
+        "-Nff5lxKaQo48t9Vp0wp": {
+            "id": "-Nff5lxKaQo48t9Vp0wp",
+            "name": " You underestimated the importance of choosing a secure resting place, and the Company endured a night plagued by thieves who made off with some supplies. The frustration of the theft now adds to the challenges of the journey."
+        },
+        "-Nff5nToGVKcwJsxzlSo": {
+            "id": "-Nff5nToGVKcwJsxzlSo",
+            "name": "You misjudged the rarity of edible plants in the area, leading to a shortage of provisions. Hunger and frustration now permeate the group as they face the consequences of your oversight."
+        },
+        "-Nff5qt2Afgv9gkpYmFL": {
+            "id": "-Nff5qt2Afgv9gkpYmFL",
+            "name": "You failed to identify the signs of an imminent sandstorm, and the Company got caught in a swirling tempest. The stinging grains of sand and reduced visibility added strain to an already challenging journey."
+        },
+        "-Nff5ssXhu2ckufwCrQZ": {
+            "id": "-Nff5ssXhu2ckufwCrQZ",
+            "name": "You underestimated the significance of local taboos, and the Company unintentionally trespassed on sacred ground. The ensuing conflict with locals has left the group on edge, with strained relations and heightened tension."
+        },
+        "-Nff5vkXUV8zhaD05gGB": {
+            "id": "-Nff5vkXUV8zhaD05gGB",
+            "name": "You overlooked the warning calls of local wildlife, and the Company walked into the hunting grounds of a territorial predator. The encounter left the group shaken, and some equipment was lost in the escape."
+        },
+        "-Nff5xO2VV9251Go0cuS": {
+            "id": "-Nff5xO2VV9251Go0cuS",
+            "name": " You underestimated the difficulty of navigating marshlands, leading the Company into a bog with hidden pitfalls. Extracting themselves from the muck tested everyone's patience and added a layer of frustration to the journey."
+        },
+        "-Nff5zewjVHs3KdFw6fw": {
+            "id": "-Nff5zewjVHs3KdFw6fw",
+            "name": " You disregarded the advice of locals about the optimal travel times, and the Company found themselves navigating through dangerous terrain in the dark. The resulting stumbles and falls left the group fatigued and annoyed."
+        },
+        "-Nff61sl61VVLLIqY04s": {
+            "id": "-Nff61sl61VVLLIqY04s",
+            "name": "You ignored warnings about the territorial disputes among local tribes, and the Company stumbled into the midst of a conflict. The tension from the encounter lingers, and the group must now navigate diplomatically to avoid further trouble."
+        },
+        "-Nff64EC1mQDmJebVAfy": {
+            "id": "-Nff64EC1mQDmJebVAfy",
+            "name": " You underestimated the importance of securing provisions before nightfall, and the Company faced a hungry night. The grumbling stomachs and fatigue now accompany the group as a reminder of the oversight."
+        },
+        "-Nff65mEWOD3ua5XlHZW": {
+            "id": "-Nff65mEWOD3ua5XlHZW",
+            "name": "You failed to notice signs of an upcoming blizzard, and the Company had to endure a night of biting cold without adequate insulation. The lingering chill and discomfort test everyone's resilience."
+        },
+        "-Nff67c_ahywauwB_cH_": {
+            "id": "-Nff67c_ahywauwB_cH_",
+            "name": "You misjudged the stability of a rocky path, causing a minor landslide that blocked the Company's progress. The frustration of clearing the debris and finding an alternative route adds to the challenges of the journey."
+        },
+        "-Nff6A8bfGyi6fei8cAq": {
+            "id": "-Nff6A8bfGyi6fei8cAq",
+            "name": "You overlooked the proper precautions for setting up a secure camp, and the Company had a restless night fending off swarms of insects. The itchy bites and lack of sleep now contribute to a general sense of irritability among the group."
+        },
+        "-Nff6FJ4HtGKupish8t5": {
+            "id": "-Nff6FJ4HtGKupish8t5",
+            "name": "You underestimated the rarity of reliable water sources, and the Company faced dehydration during a critical stretch of the journey. Thirst and frustration now linger as the group grapples with the consequences of your oversight."
+        },
+        "-Nff6Gl5qxgGgHXc6Ov2": {
+            "id": "-Nff6Gl5qxgGgHXc6Ov2",
+            "name": " You disregarded warnings about the peculiar behavior of local fauna, and the Company walked into the territory of creatures in the midst of a mating season. The ensuing chaos left the group both bemused and irritated."
+        },
+        "-Nff6IR__IkIw3uAAMQ8": {
+            "id": "-Nff6IR__IkIw3uAAMQ8",
+            "name": "You failed to notice signs of an impending sandstorm, and the Company got caught in a swirling tempest. The stinging grains of sand and reduced visibility added strain to an already challenging journey."
+        },
+        "-Nff6K55PVYDW4EbV0Pd": {
+            "id": "-Nff6K55PVYDW4EbV0Pd",
+            "name": " You miscalculated the time required to cross a treacherous terrain, and night fell before the Company could find suitable shelter. The anxiety of navigating in the dark now adds to the fatigue of the journey."
+        },
+        "-Nff6M7SRDsb6GcB5Suk": {
+            "id": "-Nff6M7SRDsb6GcB5Suk",
+            "name": "You overlooked the indications of a nearby mystical phenomenon, and the Company unwittingly entered a region of strange enchantments. The disorienting effects have left everyone frustrated and uncertain of their direction."
+        },
+        "-Nff6Nl9AaYol7G4oyF9": {
+            "id": "-Nff6Nl9AaYol7G4oyF9",
+            "name": "You underestimated the impact of a recent storm, leading the Company into a swampy area with flooded trails. Navigating through the mud and water tested the patience of everyone in the group."
+        },
+        "-Nff6PSqArP_LeD40TgD": {
+            "id": "-Nff6PSqArP_LeD40TgD",
+            "name": "You ignored signs of an impending rockslide, and the Company had to hastily retreat from a perilous situation. The close call has left everyone on edge, and the delay adds to the mounting frustrations of the journey."
+        },
+        "-Nff6R3k3xQix-Nyv7T-": {
+            "id": "-Nff6R3k3xQix-Nyv7T-",
+            "name": " You misjudged the aggression of local wildlife, and the Company stumbled into the territory of a territorial predator. The encounter left the group shaken, and some supplies were lost in the scramble to escape."
+        },
+        "-Nff6Sm0WDgdUhWDReXh": {
+            "id": "-Nff6Sm0WDgdUhWDReXh",
+            "name": "You failed to identify the signs of an approaching swarm of insects, and the Company endured a night of relentless buzzing and itching. The discomfort now adds to the general discontent within the group."
+        },
+        "-Nff6V9L-FIEmXek8WUW": {
+            "id": "-Nff6V9L-FIEmXek8WUW",
+            "name": "You underestimated the importance of avoiding certain landmarks, and the Company unwittingly entered an area with a dark reputation. The unsettling atmosphere now contributes to a growing sense of unease among the group."
+        },
+        "-Nff6_6JFvgzYcVbn32v": {
+            "id": "-Nff6_6JFvgzYcVbn32v",
+            "name": "You misjudged the local flora, leading the Company through a thicket of poisonous plants. The resulting sickness and discomfort have left the group weakened and frustrated."
+        },
+        "-Nff6aSeWWC2aWfJ8lmQ": {
+            "id": "-Nff6aSeWWC2aWfJ8lmQ",
+            "name": " You ignored the warning signs of a shifting sand dune, and the Company became temporarily disoriented in the vast desert. The anxiety and confusion now permeate the group."
+        },
+        "-Nff6dtG7Gw_5-ii8wNN": {
+            "id": "-Nff6dtG7Gw_5-ii8wNN",
+            "name": "You underestimated the sensitivity of the local wildlife, inadvertently disturbing a nest of aggressive creatures. The ensuing skirmish left the group with minor injuries and heightened nerves."
+        },
+        "-Nff6iXURQqQv62ptlFS": {
+            "id": "-Nff6iXURQqQv62ptlFS",
+            "name": "You failed to notice signs of an impending earthquake, and the Company found themselves navigating through the aftermath of tremors. The unstable ground and aftershocks have everyone on edge."
+        },
+        "-Nff6k1JWC_ZAQQLoilh": {
+            "id": "-Nff6k1JWC_ZAQQLoilh",
+            "name": "You disregarded advice about the sacred nature of a local landmark, unintentionally offending the inhabitants. The resulting tension now complicates the Company's interactions in the area."
+        },
+        "-Nff6lVThXsM_LCPps_S": {
+            "id": "-Nff6lVThXsM_LCPps_S",
+            "name": "You underestimated the fragility of a makeshift bridge, leading to a collapse that delayed the Company's progress. The frustration of the setback adds to the challenges of the journey."
+        },
+        "-Nff6n9H1RwjrHM1_A52": {
+            "id": "-Nff6n9H1RwjrHM1_A52",
+            "name": "You overlooked the subtle signs of an approaching sandstorm, and the Company had to weather the abrasive winds without proper protection. The discomfort and grit now linger as reminders of the oversight."
+        },
+        "-Nff6sharxDYZZ_whlZl": {
+            "id": "-Nff6sharxDYZZ_whlZl",
+            "name": "You misjudged the aggression of local insects, and the Company faced a night of relentless swarms. The itchy bites and sleepless night have left everyone irritable and fatigued."
+        },
+        "-Nff6uE5ZpR-D3tak8Ls": {
+            "id": "-Nff6uE5ZpR-D3tak8Ls",
+            "name": "You ignored warnings about the mystical properties of a local forest, and the Company experienced disorienting illusions. The lingering effects of the enchantment now contribute to a sense of unease."
+        },
+        "-Nff6vsxxQ5kr_vUTl7M": {
+            "id": "-Nff6vsxxQ5kr_vUTl7M",
+            "name": "You failed to notice signs of a hidden sinkhole, and the Company stumbled into a dangerous depression in the terrain. The close call has everyone on edge, and extra caution is now the order of the day."
+        }
+    }
+}

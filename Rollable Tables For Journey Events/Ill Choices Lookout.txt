@@ -1,0 +1,195 @@
+{
+    "name": "JEIllChoicesLookout",
+    "showplayers": false,
+    "id": "-NfXYyCPH38WFAXSLgZ3",
+    "items": {
+        "-Nff7ajuHPOVP3SQVNtl": {
+            "id": "-Nff7ajuHPOVP3SQVNtl",
+            "name": " Ignoring a distant but ominous howl, you led the Company into the territory of a pack of wolves, causing anxiety and sleepless nights as they circled the camp."
+        },
+        "-Nff7d6W7HnUl6CHoYQu": {
+            "id": "-Nff7d6W7HnUl6CHoYQu",
+            "name": "Overlooking the subtle rustling in the bushes, you camped near an aggressive beehive, leading to a chaotic night of stings and irritated companions."
+        },
+        "-Nff7erSEhD50wB_azz1": {
+            "id": "-Nff7erSEhD50wB_azz1",
+            "name": "Dismissing a faint smell in the air, you set up camp near poisonous plants, causing discomfort and sickness among the Company."
+        },
+        "-Nff7gv65kbuAd4Mq2dH": {
+            "id": "-Nff7gv65kbuAd4Mq2dH",
+            "name": " Neglecting to notice the changing wind patterns, you unwittingly positioned the camp directly downwind of a noxious swamp, resulting in a night of unpleasant smells and disturbed sleep."
+        },
+        "-Nff7jBx40PYpAWbixRH": {
+            "id": "-Nff7jBx40PYpAWbixRH",
+            "name": "Failing to recognize the signs of an impending storm, you guided the Company to camp in a low-lying area, leading to soaked gear and grumbling companions."
+        },
+        "-Nff7kwQUj5zZVyGHHoQ": {
+            "id": "-Nff7kwQUj5zZVyGHHoQ",
+            "name": "Underestimating the importance of a secure location, you chose a campsite near an abandoned orc encampment, causing distress and unease as the night progressed."
+        },
+        "-Nff7mrGVLIrYcLr05lZ": {
+            "id": "-Nff7mrGVLIrYcLr05lZ",
+            "name": "Misjudging the fading light, you set up camp in the midst of spider-infested woods, resulting in a night of panicked swatting and disturbed rest for the Company."
+        },
+        "-Nff7p1P_z9aVIEq_vNS": {
+            "id": "-Nff7p1P_z9aVIEq_vNS",
+            "name": "Disregarding the significance of tracks, you camped in the hunting grounds of territorial creatures, leading to a restless night of distant growls and ner"
+        },
+        "-Nff7tTEl1Q4vUKfGivy": {
+            "id": "-Nff7tTEl1Q4vUKfGivy",
+            "name": "Overlooking subtle signs of a nearby orc patrol, you inadvertently guided the Company into a potential conflict, causing heightened tension and sharpened weapons throughout the night."
+        },
+        "-Nff7vh5CUK5lRqECvz_": {
+            "id": "-Nff7vh5CUK5lRqECvz_",
+            "name": "Ignoring the faint flicker of distant torchlights, you led the Company into the vicinity of a lurking band of brigands, resulting in uneasy dreams and restless watch"
+        },
+        "-Nff7xymcTnnl8LxrR1r": {
+            "id": "-Nff7xymcTnnl8LxrR1r",
+            "name": "Underestimating the significance of bird calls, you camped beneath a nesting ground of aggressive birds, leading to a chaotic morning of squawking, flapping, and irritated adventurers."
+        },
+        "-Nff80YxqvQh4x1cP_Bi": {
+            "id": "-Nff80YxqvQh4x1cP_Bi",
+            "name": "Dismissing the warning growls of a distant bear, you unwittingly chose a campsite near its territory, causing a night of anxious listening and exaggerated shado"
+        },
+        "-Nff83EvO_K2Vr3rpddB": {
+            "id": "-Nff83EvO_K2Vr3rpddB",
+            "name": "Failing to notice the shifting shadows, you camped in the path of a nocturnal predator, resulting in a night of fear and hurriedly reinforced campfires."
+        },
+        "-Nff85ETcL7Un6E1UOi3": {
+            "id": "-Nff85ETcL7Un6E1UOi3",
+            "name": "Neglecting the significance of certain flowers, you set up camp near a patch of noxious blooms, causing allergic reactions and discomfort for the Company."
+        },
+        "-Nff877XY8iYvUE0LnUv": {
+            "id": "-Nff877XY8iYvUE0LnUv",
+            "name": "Misjudging the distance of an ominous silhouette, you camped too close to a crumbling ruin, leading to an eerie night of unexplained noises and uneasy whispers."
+        },
+        "-Nff88pvC7Xy0vXwtxGr": {
+            "id": "-Nff88pvC7Xy0vXwtxGr",
+            "name": "Overestimating the safety of an isolated glade, you camped near a hive of aggressive insects, resulting in a night of swarming annoyance and bitten adventurers."
+        },
+        "-Nff8E88Myo19j1l7l1M": {
+            "id": "-Nff8E88Myo19j1l7l1M",
+            "name": "Ignoring the faint hum in the air, you inadvertently guided the Company to camp near a swarm of biting midges, leading to a night of incessant itching and sleepless discomfort."
+        },
+        "-Nff8HbhxTgSraaRxDIL": {
+            "id": "-Nff8HbhxTgSraaRxDIL",
+            "name": "Underestimating the significance of distant howls, you camped in the territory of territorial wargs, causing an anxious night filled with the echoing sounds of circling predators."
+        },
+        "-Nff8JpFKUIP-E1hhN3Y": {
+            "id": "-Nff8JpFKUIP-E1hhN3Y",
+            "name": "Dismissing the distant rumbles, you led the Company into a low-lying area prone to sudden floods, resulting in a night of hurriedly relocated and soaked camps."
+        },
+        "-Nff8LbK-r2a3nJHyADI": {
+            "id": "-Nff8LbK-r2a3nJHyADI",
+            "name": "Neglecting the warning signs of a darkening sky, you camped in the midst of a sudden hailstorm, leading to a night of bruised bodies and battered equipment."
+        },
+        "-Nff8NcilpJ1AmQXi-gk": {
+            "id": "-Nff8NcilpJ1AmQXi-gk",
+            "name": "Misjudging the shifting winds, you unwittingly guided the Company into an area thick with irritating pollen, causing allergic reactions and sneezing fits."
+        },
+        "-Nff8Q-HW4lhWsImEfdg": {
+            "id": "-Nff8Q-HW4lhWsImEfdg",
+            "name": "verlooking the significance of disturbed animal tracks, you camped near a lurking predator, leading to a night of furtive growls and nervous glances into the darkness."
+        },
+        "-Nff8S9Ob-cNoibKxQAT": {
+            "id": "-Nff8S9Ob-cNoibKxQAT",
+            "name": "Ignoring the distant glow, you camped near a phosphorescent fungus, causing an eerie and unsettling night for the Company."
+        },
+        "-Nff8UorBMiZGdj6aU4Y": {
+            "id": "-Nff8UorBMiZGdj6aU4Y",
+            "name": "Failing to notice the subtle vibrations, you camped near a nest of burrowing creatures, leading to a night of disturbed sleep as the ground shifted beneath the Company."
+        },
+        "-Nff8dFE6Ap8c75jUEbW": {
+            "id": "-Nff8dFE6Ap8c75jUEbW",
+            "name": "Underestimating the importance of clear skies, you camped beneath a nesting ground of nocturnal birds, resulting in a night filled with screeches, flapping wings, and sleepless frustration."
+        },
+        "-Nff8fAEBHmM1T9iKHS6": {
+            "id": "-Nff8fAEBHmM1T9iKHS6",
+            "name": "Dismissing the significance of a peculiar odor, you guided the Company to camp near a patch of hallucinogenic plants, causing a surreal and disorienting night."
+        },
+        "-Nff8hO400S_PKIDPcMy": {
+            "id": "-Nff8hO400S_PKIDPcMy",
+            "name": " Neglecting the distant echoes, you camped near the lair of territorial bats, leading to a night of constant fluttering and nervous swatting."
+        },
+        "-Nff8jzxTqnSZWX9DNpU": {
+            "id": "-Nff8jzxTqnSZWX9DNpU",
+            "name": "Misjudging the significance of shifting shadows, you camped near an abandoned burial ground, resulting in a night of uneasy whispers and disturbed dreams."
+        },
+        "-Nff8mgsr25hjffHp_l7": {
+            "id": "-Nff8mgsr25hjffHp_l7",
+            "name": "Overlooking the distant creaks, you camped near an ancient, crumbling bridge, causing a night of nervous glances and heightened awareness of potential danger."
+        },
+        "-Nff8oLaVBZ1X0x6lNvP": {
+            "id": "-Nff8oLaVBZ1X0x6lNvP",
+            "name": " Ignoring the faint tremors in the ground, you led the Company to camp near a subterranean creature's dwelling, resulting in a night filled with unsettling vibrations and eerie noises."
+        },
+        "-Nff8pvdl1vTpjvPCS0K": {
+            "id": "-Nff8pvdl1vTpjvPCS0K",
+            "name": "Failing to notice the subtle change in the air, you camped near a patch of mold, causing discomfort and a night of restless coughing for the Company."
+        },
+        "-Nff8sh3gudJ82jPoISD": {
+            "id": "-Nff8sh3gudJ82jPoISD",
+            "name": "Underestimating the significance of distant cries, you unwittingly guided the Company into the territory of territorial birds, leading to a night of swooping attacks and ducking adventurers."
+        },
+        "-Nff8xTS62JRKKGRKZ4g": {
+            "id": "-Nff8xTS62JRKKGRKZ4g",
+            "name": "missing the distant flicker, you camped near a swarm of nocturnal insects, resulting in a night of buzzing annoyance and sleepless swatting."
+        },
+        "-Nff8zNGqGYO7s7i_Oas": {
+            "id": "-Nff8zNGqGYO7s7i_Oas",
+            "name": "Neglecting the subtle change in temperature, you guided the Company to camp near a breeding ground of persistent mosquitoes, causing a night of incessant itching and irritated adventurers."
+        },
+        "-Nff90payc24hHcqBiLN": {
+            "id": "-Nff90payc24hHcqBiLN",
+            "name": "Misjudging the significance of a peculiar silence, you camped near the hunting grounds of a stealthy predator, leading to a night of tense stillness and wary glances."
+        },
+        "-Nff92Ut1fLufpjiC2SN": {
+            "id": "-Nff92Ut1fLufpjiC2SN",
+            "name": " Overlooking the distant cries, you unwittingly guided the Company near a pack of territorial crows, resulting in a night of raucous cawing and disturbed sleep."
+        },
+        "-Nff94k1nj4ZLRbaTAgh": {
+            "id": "-Nff94k1nj4ZLRbaTAgh",
+            "name": " Ignoring the faint vibrations in the ground, you camped near a cave inhabited by a subterranean creature, causing a night of unsettling rumblings and nervous whispers."
+        },
+        "-Nff96YnU6cjKmgaacnp": {
+            "id": "-Nff96YnU6cjKmgaacnp",
+            "name": "Failing to notice the subtle change in wind direction, you led the Company into a thicket of pollen-producing plants, resulting in a night of sneezing fits and irritated noses."
+        },
+        "-Nff98GSBrgQ5Chorlvb": {
+            "id": "-Nff98GSBrgQ5Chorlvb",
+            "name": "Underestimating the importance of clear skies, you camped beneath the flight path of migrating bats, leading to a night of flapping wings and startled exclamations."
+        },
+        "-Nff99yeQIldoYndQsA4": {
+            "id": "-Nff99yeQIldoYndQsA4",
+            "name": "Dismissing the distant echoes, you unwittingly guided the Company near an ancient burial site, causing a night of eerie apparitions and unsettling dreams."
+        },
+        "-Nff9Hk2T85gFNZHEHrm": {
+            "id": "-Nff9Hk2T85gFNZHEHrm",
+            "name": "Underestimating the significance of distant ripples in the water, you guided the Company to camp near the territory of an amphibious predator, resulting in a night of lurking shadows and cautious whispers."
+        },
+        "-Nff9JzkwV4sRgSdNEmx": {
+            "id": "-Nff9JzkwV4sRgSdNEmx",
+            "name": "Dismissing the subtle change in the air, you camped near a field of hallucinogenic flowers, causing a night of bizarre visions and confused conversations among the Company."
+        },
+        "-Nff9LcTVEqTInPIoVqw": {
+            "id": "-Nff9LcTVEqTInPIoVqw",
+            "name": "Neglecting the distant howls, you unwittingly guided the Company into the hunting grounds of a pack of territorial wolves, resulting in a night of echoing howls and restless sleep."
+        },
+        "-Nff9NF-EGWcCEHalzRr": {
+            "id": "-Nff9NF-EGWcCEHalzRr",
+            "name": "sjudging the significance of a peculiar rock formation, you camped near a nesting site of aggressive birds, causing a night of dive-bombing attacks and ducking adventurers."
+        },
+        "-Nff9Ov5Pu72Vu8yDs-Z": {
+            "id": "-Nff9Ov5Pu72Vu8yDs-Z",
+            "name": "Overlooking the distant shimmer, you led the Company to camp near a patch of quicksand, resulting in a night of sinking boots and frustrated attempts to extract gear."
+        },
+        "-Nff9QgyCrN4WitfUPoF": {
+            "id": "-Nff9QgyCrN4WitfUPoF",
+            "name": "gnoring the subtle change in the wind, you camped near a colony of stinging insects, causing a night of irritated swatting and uncomfortable sleep."
+        },
+        "-Nff9TPuwgeYlnMC_q6k": {
+            "id": "-Nff9TPuwgeYlnMC_q6k",
+            "name": "Failing to notice the distant hoots, you unwittingly guided the Company near the nesting site of territorial owls, resulting in a night of hooting cacophony and disrupted rest."
+        }
+    }
+}

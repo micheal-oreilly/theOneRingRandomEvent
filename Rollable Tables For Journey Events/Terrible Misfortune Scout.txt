@@ -1,0 +1,87 @@
+{
+    "name": "JETerribleMisfotruneScout",
+    "showplayers": false,
+    "id": "-NfX9n8yi7zZuNdaYGkK",
+    "items": {
+        "-NfaptGlYKNsTd7zM7wt": {
+            "id": "-NfaptGlYKNsTd7zM7wt",
+            "name": "While exploring a seemingly safe path through the Lone-lands, you unknowingly lead the Company into a concealed Orc ambush. The sudden attack leaves you injured and the Company in disarray as they fight for survival."
+        },
+        "-Nfapz3ElunQ2_uiDG1y": {
+            "id": "-Nfapz3ElunQ2_uiDG1y",
+            "name": "In an attempt to find a shortcut, you guide the Company through a treacherous marsh. The ground proves unstable, and you find yourself sinking into quicksand, requiring a swift and perilous rescue."
+        },
+        "-NfaqzsqF5uLPW4ckqSc": {
+            "id": "-NfaqzsqF5uLPW4ckqSc",
+            "name": "As you venture into a dense thicket to find a suitable camping spot, you disturb a nest of aggressive giant spiders. The ensuing chaos results in your severe injury."
+        },
+        "-Nfar4l6eWNPHs_mma5Q": {
+            "id": "-Nfar4l6eWNPHs_mma5Q",
+            "name": "While forging a path through a foggy marsh, you fail to notice the quicksand ahead. The Company becomes stuck, and extracting everyone proves arduous, causing you injury in the process."
+        },
+        "-NfarA7_GKNrpiTPoqq9": {
+            "id": "-NfarA7_GKNrpiTPoqq9",
+            "name": "Seeking a shortcut through the hills, you inadvertently guide the Company into the territory of territorial Trolls. A violent encounter ensues, leaving you battered and the Company in disarray."
+        },
+        "-NfarNp47NBK-mraEuee": {
+            "id": "-NfarNp47NBK-mraEuee",
+            "name": "While setting up a camp in a seemingly serene grove, you overlook the subtle signs of an impending rockslide. The Company barely escapes, but you suffer injuries in the tumult."
+        },
+        "-NfarTZoiC_3L7EK5xep": {
+            "id": "-NfarTZoiC_3L7EK5xep",
+            "name": "Unaware of the ancient Elven warding in a particular area, you lead the Company through it, awakening dormant spirits that assail the group. Your injuries serve as a stark reminder of the consequences."
+        },
+        "-Nfarj7BXKg4FKxrKSYD": {
+            "id": "-Nfarj7BXKg4FKxrKSYD",
+            "name": "In your eagerness to find a hidden path, you inadvertently trespass into the territory of territorial wolves. A ferocious pack surrounds the Company, resulting in injuries as you fend them off."
+        },
+        "-NfarmQjcwMQnqeYwnPz": {
+            "id": "-NfarmQjcwMQnqeYwnPz",
+            "name": "While navigating a rocky pass, you fail to notice the unstable terrain. A sudden rockslide traps the Company, and you are injured while desperately trying to clear a path to safety."
+        },
+        "-NfarsuUq900iM4nnKsI": {
+            "id": "-NfarsuUq900iM4nnKsI",
+            "name": "Attempting to cross a treacherous river, you underestimate the strength of the current. The Company faces a perilous situation as they struggle against the water, and you suffer injuries in the process."
+        },
+        "-Nfarw6ILmeEk4o2ts_4": {
+            "id": "-Nfarw6ILmeEk4o2ts_4",
+            "name": " While navigating a dense forest, you inadvertently cross paths with an ancient Ents' territory. Misinterpreting your presence as a threat, they retaliate, resulting in injuries to both you and the Company."
+        },
+        "-Nfas0FlwRMORgwg3dOk": {
+            "id": "-Nfas0FlwRMORgwg3dOk",
+            "name": "While searching for a hidden trail, you disturb a nest of aggressive wargs. The Company is ambushed, and you suffer injuries while trying to fend off the relentless attackers."
+        },
+        "-Nfas2qjmEz0xgwEUQqt": {
+            "id": "-Nfas2qjmEz0xgwEUQqt",
+            "name": " Exploring an ancient ruin, you unknowingly trigger a long-forgotten trap. The Company is ensnared, and you bear the brunt of the trap's effects, sustaining injuries in the process."
+        },
+        "-Nfas7DYThYEgtf7Dc5o": {
+            "id": "-Nfas7DYThYEgtf7Dc5o",
+            "name": "Attempting to climb a steep mountain pass, you misjudge the stability of the rocks. A sudden rockfall ensues, causing chaos and resulting in injuries to both you and your companions."
+        },
+        "-NfasAiPcBrL7SbsnObT": {
+            "id": "-NfasAiPcBrL7SbsnObT",
+            "name": "While investigating a seemingly abandoned campsite, you disturb the restless spirits of long-dead warriors. The enraged specters attack, causing injuries and instilling a deep sense of foreboding in the Company."
+        },
+        "-NfasKu_yrg-Xg-OGFBG": {
+            "id": "-NfasKu_yrg-Xg-OGFBG",
+            "name": " While exploring a mist-shrouded valley, you inadvertently disturb the nesting grounds of eerie carrion birds. The agitated flock attacks, resulting in injuries to you and a harrowing struggle for the rest of the Company."
+        },
+        "-NfasMeUvJJ3Aqen0hT9": {
+            "id": "-NfasMeUvJJ3Aqen0hT9",
+            "name": "Venturing into a seemingly serene glade, you unknowingly awaken the wrath of an ancient tree-shepherd. The enraged being retaliates, causing injuries and a hasty retreat for the Company."
+        },
+        "-NfasOp0kaOxkxg6zUHJ": {
+            "id": "-NfasOp0kaOxkxg6zUHJ",
+            "name": "While investigating an abandoned watchtower, you trigger an ancient alarm mechanism. The Company faces a sudden onslaught from hidden foes, and you suffer injuries in the unexpected skirmish."
+        },
+        "-NfasQppiQWTY5PHOoyl": {
+            "id": "-NfasQppiQWTY5PHOoyl",
+            "name": "Crossing a seemingly stable rope bridge, you discover too late that it's been sabotaged. The bridge collapses, plunging the Company into chaos, and you sustain injuries during the tumultuous fall."
+        },
+        "-NfasSbPQQBJIRawfUOk": {
+            "id": "-NfasSbPQQBJIRawfUOk",
+            "name": "While examining a seemingly harmless grove for camping, you disturb a hive of gigantic, aggressive bees. The Company is engulfed in a swarm, and you bear the brunt of their stinging fury, suffering injuries in the process."
+        }
+    }
+}

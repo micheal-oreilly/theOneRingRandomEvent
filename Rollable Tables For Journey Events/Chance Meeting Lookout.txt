@@ -1,0 +1,83 @@
+{
+    "name": "JEChanceMeetingLookout",
+    "showplayers": false,
+    "id": "-NfXZWrgX_2qT_LIrJVm",
+    "items": {
+        "-Nfk5hPbAV5HqzOPVBth": {
+            "id": "-Nfk5hPbAV5HqzOPVBth",
+            "name": "While watching you  spotted a group of skilled woodsmen who shared their knowledge of the local flora, guiding you to edible plants and herbs for a hearty meal."
+        },
+        "-Nfk5wBT0URcaI0puaBl": {
+            "id": "-Nfk5wBT0URcaI0puaBl",
+            "name": " As you kept a keen eye on the horizon, you noticed a weathered ranger passing by. He shared valuable information about a hidden trail that could bypass dangerous territory, saving the Company precious time."
+        },
+        "-Nfk69fceSccmULukqNC": {
+            "id": "-Nfk69fceSccmULukqNC",
+            "name": "On your watch, you saw a lone rider approaching. It turned out to be a wandering bard who, captivated by your Company's tales, decided to join your journey, regaling you with songs that uplifted the spirits of all."
+        },
+        "-Nfk6GFyANuKPEJ870Ob": {
+            "id": "-Nfk6GFyANuKPEJ870Ob",
+            "name": "While on guard duty, you noticed a wise old scholar traveling through the area. Intrigued by your quest, he shared forgotten lore about the region, unveiling the secrets of ancient ruins and providing insights that may prove invaluable in the days to come."
+        },
+        "-Nfk6IaT1FJcbXnHRJJ_": {
+            "id": "-Nfk6IaT1FJcbXnHRJJ_",
+            "name": " During your watch, you spotted a roving merchant caravan. Grateful for your protection, the merchants offered rare and exotic goods as a token of appreciation, including elixirs that could bolster your Company's resilience against the challenges of the Lone-lands."
+        },
+        "-Nfk6LEKW7El7ppDsLXB": {
+            "id": "-Nfk6LEKW7El7ppDsLXB",
+            "name": " While surveying the landscape, you discerned the presence of a reclusive wizard passing through. Recognizing your Company's potential, he shared cryptic visions of the future, hinting at both peril and opportunity, leaving you with clues that could shape your journey."
+        },
+        "-Nfk6PniLmvHFZD1Odf3": {
+            "id": "-Nfk6PniLmvHFZD1Odf3",
+            "name": "our keen eyes spotted a lone rider clad in the armor of Gondor. This experienced warrior, seeking a cause, joined your Company, bringing not only martial prowess but also insights into the region's history and the ancient foes that once plagued the land."
+        },
+        "-Nfk6VFDD9JkWBVsw_-y": {
+            "id": "-Nfk6VFDD9JkWBVsw_-y",
+            "name": "As you kept watch, a group of nomadic traders emerged from the desolate landscape. Impressed by your Company's resilience, they shared a map revealing hidden oases and fresh water sources, crucial knowledge for surviving the arid stretches of the Lone-lands."
+        },
+        "-Nfk7WA_dH42UgT9sudD": {
+            "id": "-Nfk7WA_dH42UgT9sudD",
+            "name": "As you surveyed the landscape, you noticed a lone traveler wearing the emblem of a skilled mapmaker. Grateful for your hospitality, they provided a meticulously detailed map of the region, marking safe passages and hidden shortcuts for your Company."
+        },
+        "-Nfk7jsinTSCWb5anV4R": {
+            "id": "-Nfk7jsinTSCWb5anV4R",
+            "name": " As you kept a vigilant eye on the surroundings, you spotted a hooded figure approaching. Revealing themselves as a wandering ranger, they shared insights into the lore of the land, warning of ancient curses and providing guidance on how to navigate safely."
+        },
+        "-Nfk7s_xQNTsy-SThwCV": {
+            "id": "-Nfk7s_xQNTsy-SThwCV",
+            "name": "During your watch, you spotted a mischievous group of Hobbit wanderers. Despite their light-hearted demeanor, they proved to be skilled scavengers, offering your Company a collection of useful trinkets and hidden shortcuts known only to the most adventurous "
+        },
+        "-Nfk85TR34dO0ZyxxmKv": {
+            "id": "-Nfk85TR34dO0ZyxxmKv",
+            "name": "As you surveyed the surroundings, you noticed a wandering minstrel. Intrigued by your journey, they composed an epic ballad in your Company's honor. The enchanting melody not only boosted morale but attracted helpful woodland creatures that offered companionship on your quest."
+        },
+        "-Nfk8BLvSBoOux5qKmDJ": {
+            "id": "-Nfk8BLvSBoOux5qKmDJ",
+            "name": "While keeping a keen eye on the horizon, you spotted a group of Rohirrim riders. Grateful for your Company's watchfulness, they shared equestrian knowledge, teaching your members to ride with increased speed and agility through the desolate landscapes."
+        },
+        "-Nfk8Kb1zJZPUpYk1Qx3": {
+            "id": "-Nfk8Kb1zJZPUpYk1Qx3",
+            "name": "As you kept watch, a hooded figure approached the camp. It was none other than Aric the Ranger, a skilled tracker with knowledge of the ancient paths. Grateful for your Company's hospitality, he shared his insights into the treacherous terrain ahead, warning of potential ambushes and offering to guide you through the safest routes."
+        },
+        "-Nfk8NQZ-DJTomh-t5rO": {
+            "id": "-Nfk8NQZ-DJTomh-t5rO",
+            "name": "During your watch, you saw a lone figure approaching—it was Eilin the Elven Loremaster, known for her deep knowledge of Middle-earth's lore. Intrigued by your Company's quest, she shared forgotten tales of the Lone-lands and gifted you with a magical artifact—a crystal that could reveal hidden truths."
+        },
+        "-Nfk8QwhjJGISk3G7Ure": {
+            "id": "-Nfk8QwhjJGISk3G7Ure",
+            "name": "le on guard duty, you heard the distinctive sounds of Dwarven footsteps. Emerging from the shadows was Drolin Stonehammer, a skilled blacksmith on a quest of his own. Impressed by your Company's determination, he forged enchanted weapons, each imbued with protective charms against the dark forces that lurked in the Lone-lands."
+        },
+        "-Nfk8TWZSKV3uan0jBzm": {
+            "id": "-Nfk8TWZSKV3uan0jBzm",
+            "name": "As you scanned the horizon, you spotted a familiar face—Lilia Greenleaf, a wandering Elf known for her affinity with nature. Grateful for your Company's respectful presence, she shared the secrets of Elven waybread, granting your members sustenance that never spoiled and enhanced endurance."
+        },
+        "-Nfk8XbYBYwUmGqdqJOV": {
+            "id": "-Nfk8XbYBYwUmGqdqJOV",
+            "name": "During your watch, a mysterious figure stepped into the moonlight—it was Thrain Swiftfoot, a nimble Hobbit known for his exceptional scouting abilities. Recognizing your Company's need for stealth, he shared techniques for moving silently through the landscape, leaving no trace for potential foes to follow."
+        },
+        "-Nfk8_gj9pZPXyqF3FAm": {
+            "id": "-Nfk8_gj9pZPXyqF3FAm",
+            "name": "our watchful eyes caught sight of a majestic white horse approaching. Upon its back was Gwendolyn Shieldmaiden, a valiant rider from Rohan. Grateful for your Company's vigilance, she shared battle strategies and gifted you with the symbol of her house—an emblem that would inspire courage in times of need."
+        }
+    }
+}

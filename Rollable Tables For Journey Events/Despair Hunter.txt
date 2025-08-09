@@ -1,0 +1,183 @@
+{
+    "name": "JEDespairHunter",
+    "showplayers": false,
+    "id": "-NfS1t4fDICcGxuvLRXT",
+    "items": {
+        "-NfeS2xKqgmsEwqCbsxS": {
+            "id": "-NfeS2xKqgmsEwqCbsxS  ",
+            "name": "You enter a desolate area, the land twisted and scarred by ancient battles. The air is heavy with a sense of sorrow, and the Company feels an oppressive fear, as if the very land mourns."
+        },
+        "-NfeSIBsObGEP2YtDsfv": {
+            "id": "-NfeSIBsObGEP2YtDsfv",
+            "name": "While tracking game, you come across a clearing littered with the bones of animals, their lifeless eyes reflecting a profound sadness. The woods seem to whisper tales of death and decay, casting a chilling pallor over the once vibrant surroundings."
+        },
+        "-NfeSNdrGWWQobgUP5eL": {
+            "id": "-NfeSNdrGWWQobgUP5eL",
+            "name": "As you forage for food, you inadvertently disturb a nest of crows. Instead of flying away, they gather on the branches, cawing in an eerie unison that sends shivers down your spine. The air is thick with a foreboding sense of doom."
+        },
+        "-NfeSRquYqkdiDp3SunV": {
+            "id": "-NfeSRquYqkdiDp3SunV",
+            "name": "You discover a once verdant glade now tainted by an unnatural blight. The normally bustling wildlife has vanished, leaving behind an unsettling silence. The very soil underfoot seems to recoil from the touch, radiating an aura of malevolence."
+        },
+        "-NfeSUvZNwqetpGIhvm0": {
+            "id": "-NfeSUvZNwqetpGIhvm0",
+            "name": "Tracking a deer, you stumble upon a clearing where the remains of a fellow traveler are strung up in a crude display. The macabre scene, coupled with the distant howls of wolves, instills a pervasive dread, as if unseen eyes watch your every move."
+        },
+        "-NfeSrJ0lVZIP4Fyyfoy": {
+            "id": "-NfeSrJ0lVZIP4Fyyfoy",
+            "name": "A foul stench fills the air as you approach what appeared to be a freshwater stream. Instead, you find a stagnant pool tainted with a sickly black substance. The once-refreshing water now exudes a sinister aura, making the Company question the safety of their provisions."
+        },
+        "-NfeSwldJGl6wcZzUkp8": {
+            "id": "-NfeSwldJGl6wcZzUkp8",
+            "name": "While setting snares, you uncover a hidden cache of discarded weapons and armor, tarnished and rusted from ages past. The spectral echoes of forgotten battles seep into your consciousness, and an unexplainable fear grips the Company, sensing the lingering malice of those who fell in those long-forgotten conflicts."
+        },
+        "-NfeT3m0uDMSsC4-e48U": {
+            "id": "-NfeT3m0uDMSsC4-e48U",
+            "name": "The woods grow dense and suffocating, the usual sounds of nature replaced by unsettling whispers that seem to echo your every step. The very trees seem to watch with twisted, phantom faces, fostering an overwhelming sense of paranoia among the members of the Company."
+        },
+        "-NfeT6AeFZIWUkgfF4EV": {
+            "id": "-NfeT6AeFZIWUkgfF4EV",
+            "name": "A once lively brook now flows ominously crimson. The water's unnatural hue and the absence of any living creature nearby evoke a deep sense of unease. The Company can't help but feel like intruders in a realm tainted by an insidious, unseen force."
+        },
+        "-NfeTBTQrozcYl6pLHov": {
+            "id": "-NfeTBTQrozcYl6pLHov",
+            "name": "Following a trail, you stumble upon a circle of withered trees. Each tree seems to bear the marks of a tragic tale, their gnarled branches forming grotesque shapes that fill the Company with an unshakable sense of impending doom."
+        },
+        "-NfeTDPaTM-r0fJcvV7p": {
+            "id": "-NfeTDPaTM-r0fJcvV7p",
+            "name": "While on the hunt, you witness a murder of crows descending from the sky, their cacophonous cawing forming an unsettling chorus. The normally routine act of tracking game becomes an eerie dance with death as the shadow of unseen threats looms large."
+        },
+        "-NfeTIlcxXtulwVMIkgV": {
+            "id": "-NfeTIlcxXtulwVMIkgV",
+            "name": " In the pursuit of sustenance, you inadvertently disturb an ancient burial mound. The air thickens with an otherworldly sorrow, and the Company can't shake the feeling of being observed by restless spirits. The very earth seems to groan beneath the weight of forgotten sorrows."
+        },
+        "-NfeTL6aIxUE6EOYDF1e": {
+            "id": "-NfeTL6aIxUE6EOYDF1e",
+            "name": "As you set up a makeshift camp, the shadows cast by the dying embers dance in unsettling patterns. Whispers of past tragedies fill the air, and the Company is haunted by the ghosts of those who once sought refuge in this desolate land, their stories left untold."
+        },
+        "-NfeTRxU1EzjydXVZcaA": {
+            "id": "-NfeTRxU1EzjydXVZcaA",
+            "name": " While tracking game through a mist-shrouded forest, you come upon a clearing where the mist coalesces into ethereal shapes that mimic the forms of fallen warriors. The air resonates with phantom cries, and the Company is enveloped in an eerie lament that saps their morale."
+        },
+        "-NfeTTklnYolob3YVpIX": {
+            "id": "-NfeTTklnYolob3YVpIX",
+            "name": "You stumble upon a field of wilted flowers, once vibrant and full of life. The petals, now blackened, seem to absorb the light around them. A spectral fragrance hangs in the air, leaving the Company haunted by the memory of what beauty has been lost to the encroaching Shadow."
+        },
+        "-NfeTVhkIMvcWsgHtbj_": {
+            "id": "-NfeTVhkIMvcWsgHtbj_",
+            "name": " In pursuit of prey, you unwittingly cross into the domain of a malevolent spirit. The wind carries mournful whispers, and the very shadows seem to converge in malevolent shapes. The Company is gripped by a chilling fear as they sense the gaze of unseen eyes watching their every move."
+        },
+        "-NfeTahS48FRXUDVhE83": {
+            "id": "-NfeTahS48FRXUDVhE83",
+            "name": "As you forage for edible plants, you encounter a grove of twisted trees with roots that snake across the ground like skeletal fingers. The air is heavy with a sense of corruption, and the Company is filled with a growing dread that the land itself has turned against them."
+        },
+        "-NfeTcVNA-Z1NMYp1ZZs": {
+            "id": "-NfeTcVNA-Z1NMYp1ZZs",
+            "name": "While following a game trail, you discover a makeshift altar adorned with crude symbols of darkness. The air around it is thick with an unnatural chill, and the Company can't shake the feeling that they've trespassed into a sacred space corrupted by the foul influence of the Shadow."
+        },
+        "-NfeTe9xbWl9zUzer72f": {
+            "id": "-NfeTe9xbWl9zUzer72f",
+            "name": " In a desolate clearing, you find a solitary gravestone, weathered and forgotten. As the Company lingers, the wind carries ghostly whispers, recounting tales of the forgotten soul beneath. The weight of the past presses upon the Company, casting a somber pall over their journey."
+        },
+        "-NfeTqR4E2_zg6ypmk3F": {
+            "id": "-NfeTqR4E2_zg6ypmk3F",
+            "name": "Following a promising trail, you stumble upon a peculiar grove where the trees appear to weep dark tears. The air is heavy with an oppressive sorrow, and the Company can't escape the feeling that the very essence of the land mourns their presence."
+        },
+        "-NfeTs8f3URtd9GyIskA": {
+            "id": "-NfeTs8f3URtd9GyIskA",
+            "name": " While tracking game through a dense forest, you come across a circle of petrified animals, their eyes frozen in expressions of terror. The unnatural stillness of the scene chills the Company to the bone, as if the wildlife itself has succumbed to the encroaching darkness."
+        },
+        "-NfeTtjpN9ltBqb83adT": {
+            "id": "-NfeTtjpN9ltBqb83adT",
+            "name": " In pursuit of sustenance, you encounter a spectral figure, a lone spirit condemned to wander the desolate landscape. Its mournful gaze turns towards the Company, and an overwhelming sense of isolation and despair settles upon the adventurers."
+        },
+        "-NfeTvNziat70-I4Fxlr": {
+            "id": "-NfeTvNziat70-I4Fxlr",
+            "name": "As you traverse a rocky terrain, you discover ancient cave paintings depicting scenes of unspeakable horror. The art seems to come alive with a subtle, malevolent energy, causing the Company to question the very nature of the shadows that lurk within the caves."
+        },
+        "-NfeTx5I6JNFYDZHkCbK": {
+            "id": "-NfeTx5I6JNFYDZHkCbK",
+            "name": "While searching for game, you disturb a swarm of dark-winged insects that seem to materialize from the shadows. Their unsettling presence induces a creeping sense of dread, and the Company struggles to shake the feeling that these insects are harbingers of some impending doom."
+        },
+        "-NfeTy_okr7wTfQIlk-u": {
+            "id": "-NfeTy_okr7wTfQIlk-u",
+            "name": "Tracking a herd of animals, you chance upon a desecrated altar surrounded by ominous symbols. The air thickens with a tangible malevolence, and the Company is gripped by a profound sense of vulnerability, as if they have unwittingly stepped into the midst of a dark ritual."
+        },
+        "-NfeU9TzGlcle580LsYi": {
+            "id": "-NfeU9TzGlcle580LsYi",
+            "name": "While foraging for food, you encounter a spectral deer with eyes that seem to hold the weight of centuries. Its fleeting presence leaves the Company unsettled, as if the very spirit of the land has manifested to convey a silent warning."
+        },
+        "-NfeUB5WFYfhLQWl1pOW": {
+            "id": "-NfeUB5WFYfhLQWl1pOW",
+            "name": "Following the tracks of game, you chance upon an ancient battlefield. The earth is scarred with the remnants of long-forgotten conflicts, and the distant echoes of battle cries haunt the Company, evoking a deep sense of sorrow and futility."
+        },
+        "-NfeUCplkihbNWKv9Dlf": {
+            "id": "-NfeUCplkihbNWKv9Dlf",
+            "name": "Exploring a seemingly untouched grove, you find a pool of water that reflects haunting visions of the Company's fears and doubts. Each member sees their own inner struggles mirrored on the surface, intensifying the pervasive sense of unease."
+        },
+        "-NfeUETGQtypolaGoPi2": {
+            "id": "-NfeUETGQtypolaGoPi2",
+            "name": "While searching for game, you stumble upon a patch of twisted, thorned vines that seem to writhe in agony. The very plants recoil from your touch, and the Company can't escape the feeling that the very essence of nature is repulsed by their presence."
+        },
+        "-NfeUGDdy8QM8Y9_iQfT": {
+            "id": "-NfeUGDdy8QM8Y9_iQfT",
+            "name": "In the pursuit of prey, you come across a desecrated shrine where once sacred offerings have been replaced by twisted symbols of darkness. The air resonates with a malevolent energy, and the Company is plagued by visions of their own fears and weaknesses."
+        },
+        "-NfeUIAom7vQSRRJKozG": {
+            "id": "-NfeUIAom7vQSRRJKozG",
+            "name": "Following a promising trail, you encounter a seemingly abandoned campsite strewn with tattered belongings. The air is heavy with a palpable sense of loss, and the Company feels an overwhelming sadness as if the spirits of those who once sought refuge there linger in perpetual mourning."
+        },
+        "-NfeUT5h8ADxE_HkdBl2": {
+            "id": "-NfeUT5h8ADxE_HkdBl2",
+            "name": "While tracking game, you chance upon a gnarled tree with roots that seem to claw desperately at the ground. The very earth around it is tainted, and the Company feels an oppressive weight on their shoulders, as if the land itself is burdened by a malevolent force."
+        },
+        "-NfeUUkB_KKlDY6Uzo8M": {
+            "id": "-NfeUUkB_KKlDY6Uzo8M",
+            "name": " As you search for food, you encounter a spectral figure of a lost traveler who beckons towards an unseen destination. The Company is overcome with a profound sense of isolation, and the ghostly apparition leaves them questioning the true nature of their journey."
+        },
+        "-NfeUWIglOuJbQ__53kw": {
+            "id": "-NfeUWIglOuJbQ__53kw",
+            "name": "Following a promising trail, you find a circle of mushrooms that emit a sickly glow. The air becomes charged with an otherworldly energy, and the Company is consumed by a creeping feeling that they have trespassed into a realm where the boundaries between the living and the dead blur."
+        },
+        "-NfeUZXwsvD9fCR4LH65": {
+            "id": "-NfeUZXwsvD9fCR4LH65",
+            "name": "While navigating a dense forest, you come across a shadowy figure that flickers in and out of existence. Its mournful whispers echo tales of forgotten tragedies, instilling a deep sense of sorrow in the Company as they feel the weight of the land's history pressing upon them."
+        },
+        "-NfeUaPU2Xc7l0OHJ8h-": {
+            "id": "-NfeUaPU2Xc7l0OHJ8h-",
+            "name": "In the pursuit of prey, you chance upon an abandoned settlement, the remnants of which seem to bear witness to a long-lost civilization. The empty streets and crumbling structures evoke a haunting sense of abandonment, and the Company can't shake the feeling of being intruders in a realm reclaimed by the encroaching Shadow."
+        },
+        "-NfeUc-QdjsGYTAuEz4v": {
+            "id": "-NfeUc-QdjsGYTAuEz4v",
+            "name": "While tracking game, you uncover a hidden burial ground, the gravestones adorned with symbols of an ancient, forgotten language. The air is thick with a tangible sense of loss, and the Company feels the weight of the unspoken stories lingering in the silent tombs."
+        },
+        "-NfeUzvS3GGP-hYqk-xc": {
+            "id": "-NfeUzvS3GGP-hYqk-xc",
+            "name": "While foraging for food, you disturb a swarm of ghostly fireflies that cast an eerie glow over a clearing. The ethereal dance of the insects seems to convey a tragic tale, leaving the Company haunted by the unsettling beauty of a world touched by the encroaching Shadow."
+        },
+        "-NfeV0iCjep6mrFvnRAx": {
+            "id": "-NfeV0iCjep6mrFvnRAx",
+            "name": "Tracking game leads you to a clearing where the trees bear the scars of twisted faces carved into their trunks. The spectral visages seem to watch the Company with accusing eyes, and a pervasive sense of guilt and dread settles over the adventurers."
+        },
+        "-NfeV2TagvhgCL8Xztfw": {
+            "id": "-NfeV2TagvhgCL8Xztfw",
+            "name": "In the pursuit of sustenance, you discover a patch of land where the vegetation has withered away, leaving behind a desolate wasteland. The air is thick with a sense of impending doom, and the Company is gripped by a haunting vision of a future where life itself is choked by the Shadow."
+        },
+        "-NfeV5oI8agS0UNeWNiG": {
+            "id": "-NfeV5oI8agS0UNeWNiG",
+            "name": "While exploring a rocky outcrop, you find a cave entrance adorned with crude drawings depicting scenes of suffering and despair. The air within the cave is suffused with a malevolent energy, and the Company is plagued by unsettling visions of their own fears materializing in the shadows."
+        },
+        "-NfeV7L3iA66Xtr58s1V": {
+            "id": "-NfeV7L3iA66Xtr58s1V",
+            "name": " Following a promising trail, you come across a pack of wolves with eyes that gleam with an unnatural malevolence. The normally elusive creatures seem to bear the corruption of the land, and the Company is left with a growing sense of foreboding as the predatory gazes follow their every move."
+        },
+        "-NfeVAPX7m6cCpXMgWrn": {
+            "id": "-NfeVAPX7m6cCpXMgWrn",
+            "name": "While tracking game, you disturb a flock of ravens that circle overhead, cawing in a mournful chorus. The sky seems to darken with their presence, and the Company can't escape the feeling that these carrion birds are omens of an impending tragedy."
+        },
+        "-NfeVEi7q-vRubHMgaC2": {
+            "id": "-NfeVEi7q-vRubHMgaC2",
+            "name": "Following a promising trail, you enter a thicket where the trees seem to writhe and contort in silent agony. The air is thick with a palpable despair, and the Company is haunted by ghostly whispers that echo the regrets of those who once tread this desolate path."
+        }
+    }
+}

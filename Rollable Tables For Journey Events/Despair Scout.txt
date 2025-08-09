@@ -1,0 +1,211 @@
+{
+    "name": "JEDespairScout",
+    "showplayers": false,
+    "id": "-NfXYgQHMo5E97zYEx0f",
+    "items": {
+        "-Nfab5HLRSQf7IwX2xRS": {
+            "id": "-Nfab5HLRSQf7IwX2xRS",
+            "name": "You, leading the Company, unintentionally guide them through a blighted area. The land feels cursed, and the Company witnesses the twisted remnants of flora and fauna, increasing the pervasive sense of despair."
+        },
+        "-NfeW7uYKqos6DHKJxN1": {
+            "id": "-NfeW7uYKqos6DHKJxN1",
+            "name": "While setting up camp, you discover a series of mutilated animal corpses arranged in a sinister pattern, hinting at dark rituals performed by followers of the Shadow."
+        },
+        "-NfeW9rdvMqqXgDIXnTl": {
+            "id": "-NfeW9rdvMqqXgDIXnTl",
+            "name": "As you open a new trail, you stumble upon an ancient graveyard where the graves seem disturbed and claw marks scar the tombstones, suggesting the presence of restless spirits."
+        },
+        "-NfeWDc5jHuWGW8c1jrq": {
+            "id": "-NfeWDc5jHuWGW8c1jrq",
+            "name": "While scouting, you come across a once-beautiful glade now twisted and corrupted. The flora and fauna display signs of malevolent influence, filling you with growing unease."
+        },
+        "-NfeWFP9xA4MphqqC9Et": {
+            "id": "-NfeWFP9xA4MphqqC9Et",
+            "name": "In the process of setting up camp, you discover an abandoned campsite with torn and bloodied belongings, raising disturbing questions about what might have befallen the previous travelers."
+        },
+        "-NfeWK5-uyC-v33rH4Tk": {
+            "id": "-NfeWK5-uyC-v33rH4Tk",
+            "name": "While forging a new path, you encounter a spectral figure that silently points towards the direction you're headed, filling everyone with an eerie sense of foreboding."
+        },
+        "-NfeWM5cm8x4smJ2Mjuu": {
+            "id": "-NfeWM5cm8x4smJ2Mjuu",
+            "name": "As you explore a hidden trail, you stumble upon a cursed artifact left behind by agents of the Shadow. The oppressive aura it emanates sows doubt and fear among the members."
+        },
+        "-NfeWNlRVLhpgoGkqjHj": {
+            "id": "-NfeWNlRVLhpgoGkqjHj",
+            "name": "While setting up camp, you inadvertently disturb a nest of shadowy creatures that skitter away into the darkness, leaving the Company on edge as unsettling noises persist throughout the night."
+        },
+        "-NfeWPX-HavKej2OUs3U": {
+            "id": "-NfeWPX-HavKej2OUs3U",
+            "name": "During the exploration, you unknowingly lead the Company into a region where the boundary between the physical world and the Shadow realm is thin, causing disturbing visions and a pervasive sense of dread."
+        },
+        "-NfeWR5LL4nJlorQ4qNO": {
+            "id": "-NfeWR5LL4nJlorQ4qNO",
+            "name": "While opening a new trail, you stumble upon an ancient, decaying tree with twisted roots that seem to reach into the earth like skeletal fingers, creating an atmosphere of impending doom."
+        },
+        "-NfeWSmVlUEd8L8oCf8-": {
+            "id": "-NfeWSmVlUEd8L8oCf8-",
+            "name": "As you investigate a potential campsite, you discover an unsettling effigy made of bones and feathers, suggesting a macabre ritual that casts a chilling pall over the surroundings."
+        },
+        "-NfeWdEdl9VzkU_lHlPx": {
+            "id": "-NfeWdEdl9VzkU_lHlPx",
+            "name": "While traversing a hidden trail, you come across an abandoned shrine with shattered idols and cryptic symbols, amplifying the sense of foreboding and darkness that surrounds the Company."
+        },
+        "-NfeWep5OgMxYflTnm1b": {
+            "id": "-NfeWep5OgMxYflTnm1b",
+            "name": "As you open a new trail, you find a tattered journal belonging to a lost traveler, detailing encounters with malevolent spirits and unexplainable phenomena, intensifying the feeling of being watched."
+        },
+        "-NfeWgS5bNp7FbMcAedz": {
+            "id": "-NfeWgS5bNp7FbMcAedz",
+            "name": "While scouting, you stumble upon a desolate campsite with bloodstained footprints leading into the shadows, heightening the anxiety as the Company imagines the fate of those who once camped there."
+        },
+        "-NfeWiQrDh7pdNrOpJ-H": {
+            "id": "-NfeWiQrDh7pdNrOpJ-H",
+            "name": "During the exploration, you come across a pool of stagnant water reflecting twisted, spectral figures, evoking a sense of spectral haunting and filling the Company with a profound sense of dread."
+        },
+        "-NfeWk0wekr8owvybpIj": {
+            "id": "-NfeWk0wekr8owvybpIj",
+            "name": "While setting up camp, you uncover a hidden chamber with unsettling carvings depicting scenes of torture and despair, leaving an indelible mark on the Company's collective psyche."
+        },
+        "-NfeWo8qTjwMn_P9dkmu": {
+            "id": "-NfeWo8qTjwMn_P9dkmu",
+            "name": "As you forge a new path, you accidentally disturb an ancient burial site, unleashing a spectral presence that haunts the Company, each member feeling an oppressive weight on their shoulders."
+        },
+        "-NfeWpXLK5LYX7VwZgGD": {
+            "id": "-NfeWpXLK5LYX7VwZgGD",
+            "name": "While investigating a potential campsite, you encounter a lone, sorrowful spirit whispering cryptic warnings of impending doom, causing a chill to settle over the Company's hearts."
+        },
+        "-NfeWrIJEKopSosiTgzh": {
+            "id": "-NfeWrIJEKopSosiTgzh",
+            "name": "While exploring a hidden glade, you witness a shadowy figure vanishing into the mist, leaving the Company with a lingering sense of being pursued by unseen malevolence."
+        },
+        "-NfeWtoTGo99D-1eNWuq": {
+            "id": "-NfeWtoTGo99D-1eNWuq",
+            "name": "During the journey, you find a weathered map marked with ominous symbols, hinting at the presence of ancient evils that still linger in the desolate landscapes of Eriador."
+        },
+        "-NfeWxrtcVrWgePVeLna": {
+            "id": "-NfeWxrtcVrWgePVeLna",
+            "name": "As you open a new trail, you discover a forgotten shrine with flickering, dim candles and cryptic chants echoing in the air, amplifying the Company's anxiety as the shadows seem to close in."
+        },
+        "-NfeX0YawbV_zs2hMQEz": {
+            "id": "-NfeX0YawbV_zs2hMQEz",
+            "name": " While scouting, you stumble upon a clearing where ghostly apparitions enact scenes of past battles, the spectral echoes of conflict sending shivers down the spines of the Company."
+        },
+        "-NfeX22QVWb_vaKE-Ylw": {
+            "id": "-NfeX22QVWb_vaKE-Ylw",
+            "name": "As you set up camp, you uncover a hidden cave filled with unsettling whispers that seem to speak directly into the minds of the Company, sowing seeds of doubt and fear."
+        },
+        "-NfeX3mF0LHNMK9OgAQJ": {
+            "id": "-NfeX3mF0LHNMK9OgAQJ",
+            "name": "While forging a new path, you find an ancient, cursed well whose waters seem to reflect the faces of the Company twisted in anguish, casting a dark omen over the journey."
+        },
+        "-NfeX5oSZkoEEmSLQCN2": {
+            "id": "-NfeX5oSZkoEEmSLQCN2",
+            "name": "During the exploration, you chance upon an overgrown altar covered in bloodstains, the air heavy with the stench of dark rituals, intensifying the sense that malevolent forces are at play."
+        },
+        "-NfeX7JTw1vY-rt2yQl6": {
+            "id": "-NfeX7JTw1vY-rt2yQl6",
+            "name": "While opening a new trail, you encounter a spectral figure pleading for release from an otherworldly torment, the haunting wails echoing through the Company's minds long after the encounter."
+        },
+        "-NfeX9_rtIlwKP0N8SL3": {
+            "id": "-NfeX9_rtIlwKP0N8SL3",
+            "name": "As you investigate a potential campsite, you disturb a nest of shadowy insects that swarm ominously, creating an unnatural darkness that seems to consume the light around you."
+        },
+        "-NfeXB8MwJ0iCUdm6bzf": {
+            "id": "-NfeXB8MwJ0iCUdm6bzf",
+            "name": "While traversing a hidden path, you witness the spectral remnants of an ancient battle replaying before your eyes, the ghostly combatants seemingly reaching out to the Company for aid."
+        },
+        "-NfeXCl-fqpLclFX0sVG": {
+            "id": "-NfeXCl-fqpLclFX0sVG",
+            "name": "During the journey, you come across a petrified forest where the twisted trees bear grotesque faces, adding an eerie dimension to the desolation and stirring primal fears within the Company."
+        },
+        "-NfeXErAaVzg9EiAzOU1": {
+            "id": "-NfeXErAaVzg9EiAzOU1",
+            "name": "While scouting, you chance upon a cursed relic that pulses with dark energy, the malevolence radiating from it causing the Company to question the nature of their quest."
+        },
+        "-NfeXGJH9-OvYlQdCJ_L": {
+            "id": "-NfeXGJH9-OvYlQdCJ_L",
+            "name": "As you set up camp, the shadows seem to coalesce into menacing shapes, whispering of forgotten tragedies and impending doom, casting a long and unsettling night over the Company."
+        },
+        "-NfeXN5A1Z82VINXT2Fr": {
+            "id": "-NfeXN5A1Z82VINXT2Fr",
+            "name": "While opening a new trail, you discover an ancient, weathered tome filled with cryptic incantations and ominous prophecies, instilling a sense of impending doom within the Company."
+        },
+        "-NfeXOaU30dlbBncp3yd": {
+            "id": "-NfeXOaU30dlbBncp3yd",
+            "name": "As you explore a hidden glade, you find a mirror reflecting twisted, nightmarish versions of the Company's own reflections, heightening the feeling of being entangled in a web of malevolent forces."
+        },
+        "-NfeXQGQgBsGc30LGLRD": {
+            "id": "-NfeXQGQgBsGc30LGLRD",
+            "name": "During the exploration, you accidentally disturb a nest of shadowy creatures, their haunting cries echoing through the desolate landscape and amplifying the Company's unease."
+        },
+        "-NfeXRrBu1zCixgm-ack": {
+            "id": "-NfeXRrBu1zCixgm-ack",
+            "name": "While scouting, you come across a desecrated shrine where the lingering spiritual energy manifests as unsettling whispers, causing a growing sense of dread among the Company."
+        },
+        "-NfeXU83TzKFJBYWE_bd": {
+            "id": "-NfeXU83TzKFJBYWE_bd",
+            "name": "While setting up camp, you stumble upon a field of wilted flowers that seem to drain the life force from the surroundings, creating an eerie atmosphere of decay and despair."
+        },
+        "-NfeXV_qK3HvUCpo0JOd": {
+            "id": "-NfeXV_qK3HvUCpo0JOd",
+            "name": "As you forge a new path, you witness ethereal figures in tattered clothing silently beckoning towards the shadows, intensifying the feeling that unseen forces are manipulating the Company."
+        },
+        "-NfeXY1ZGeHZ_c6TC3Nc": {
+            "id": "-NfeXY1ZGeHZ_c6TC3Nc",
+            "name": "During the journey, you find an abandoned campsite adorned with crude effigies, each representing a member of the Company, fueling a growing paranoia that the shadows are conspiring against you."
+        },
+        "-NfeXZT5rd9ui92hcmHg": {
+            "id": "-NfeXZT5rd9ui92hcmHg",
+            "name": "While investigating a potential campsite, you unwittingly cross into a region where time feels distorted, glimpsing ghostly images of the past and future that leave the Company disoriented and anxious."
+        },
+        "-NfeX_vdGeRQFNs4T-le": {
+            "id": "-NfeX_vdGeRQFNs4T-le",
+            "name": "While opening a new trail, you encounter an ethereal mist that distorts perceptions, causing the Company to see phantoms and illusions, heightening the sense of the encroaching Shadow."
+        },
+        "-NfeXbnU3zVMz4xhetKR": {
+            "id": "-NfeXbnU3zVMz4xhetKR",
+            "name": "As you set up camp, you discover a cursed artifact emitting a haunting melody that seems to seep into the very souls of the Company, evoking a profound melancholy and fear."
+        },
+        "-NfeXfgYX65edqGFuHJR": {
+            "id": "-NfeXfgYX65edqGFuHJR",
+            "name": "While scouting, you come across a forgotten altar surrounded by withered flowers, each petal whispering tales of sorrow and betrayal, deepening the sense of impending tragedy."
+        },
+        "-NfeXh84xw5HRkoKIdZQ": {
+            "id": "-NfeXh84xw5HRkoKIdZQ",
+            "name": "During the exploration, you chance upon an ancient, gnarled tree with roots that writhe like serpents, leaving the Company with an unnerving feeling of being watched by unseen eyes."
+        },
+        "-NfeXitiezmIRe-65aex": {
+            "id": "-NfeXitiezmIRe-65aex",
+            "name": "While forging a new path, you disturb a swarm of shadowy ravens that caw in unison, their ominous cries foretelling an unseen doom that weighs heavily on the minds of the Company."
+        },
+        "-NfeXkaQNLbocEcLSZOJ": {
+            "id": "-NfeXkaQNLbocEcLSZOJ",
+            "name": "As you open a new trail, you discover a hidden chamber where the walls are adorned with unsettling paintings depicting scenes of despair and destruction, casting a shadow over the Company's morale."
+        },
+        "-NfeXlxW8OnOC0Yc6Tgh": {
+            "id": "-NfeXlxW8OnOC0Yc6Tgh",
+            "name": "While setting up camp, you inadvertently step into a patch of cursed ground, causing the very earth beneath you to tremble with a haunting resonance, filling the Company with a sense of dread."
+        },
+        "-NfeXnNtMh5-ad1Y-zQG": {
+            "id": "-NfeXnNtMh5-ad1Y-zQG",
+            "name": "As you explore a hidden glade, you come across a pool of inky black water that reflects nightmarish visions of the Company's future, leaving everyone unsettled and anxious about the journey ahead."
+        },
+        "-NfeXolRrcKt9IYcjzmc": {
+            "id": "-NfeXolRrcKt9IYcjzmc",
+            "name": "During the journey, you find a shattered, ancient artifact that once held the power to ward off darkness. Its broken state adds a layer of hopelessness to the Company's quest against the encroaching Shadow."
+        },
+        "-NfeXqmsW3aCKj_Nx_vg": {
+            "id": "-NfeXqmsW3aCKj_Nx_vg",
+            "name": "While investigating a potential campsite, you disturb a swarm of spectral insects that seem to devour the light around them, creating an unnaturally dark atmosphere that permeates the Company's surroundings."
+        },
+        "-NfeXtDdbhY8gsd75lvi": {
+            "id": "-NfeXtDdbhY8gsd75lvi",
+            "name": "While opening a new trail, you uncover a hidden cave filled with ominous whispers, each voice recounting tales of past horrors and predicting an ominous fate for those who tread this desolate path."
+        },
+        "-NfeXu_wbe_tlmIbrOI5": {
+            "id": "-NfeXu_wbe_tlmIbrOI5",
+            "name": " As you set up camp, you find an ancient, twisted thorn bush that seems to move of its own accord, entangling the Company in its dark branches and leaving a lingering sense of being ensnared by the Shadow."
+        }
+    }
+}

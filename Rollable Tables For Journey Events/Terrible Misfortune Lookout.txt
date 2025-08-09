@@ -1,0 +1,91 @@
+{
+    "name": "JETerribleMisfotruneLookout",
+    "showplayers": false,
+    "id": "-NfXEnDiANW-u18lHdWx",
+    "items": {
+        "-NfaaK7E6Hy5XwE0OYZm": {
+            "id": "-NfaaK7E6Hy5XwE0OYZm",
+            "name": "While keeping watch from a tall tree, you lose balance and fall, injuring themselves. The Company is left vulnerable, and you struggle to regain composure."
+        },
+        "-Nfat0tUiF5TzcHda46c": {
+            "id": "-Nfat0tUiF5TzcHda46c",
+            "name": "As you scan the horizon, a sudden gust of wind knocks you off balance, causing you to stumble and twist your ankle. The Company is left exposed as you grapple with the pain."
+        },
+        "-Nfat3Fok4FVjeTL1Xys": {
+            "id": "-Nfat3Fok4FVjeTL1Xys",
+            "name": "While perched on a rocky outcrop, surveying the surroundings, a misstep causes you to slip, and you tumble down, bruising yourself. The Company is left momentarily unguarded."
+        },
+        "-Nfat6pM2KO4caAjZyyO": {
+            "id": "-Nfat6pM2KO4caAjZyyO",
+            "name": "As you climb a makeshift watchtower for a better vantage point, the structure gives way beneath you, and you crash to the ground. The Company is now without a vigilant eye."
+        },
+        "-Nfat9pim_bLXbzHBHRq": {
+            "id": "-Nfat9pim_bLXbzHBHRq",
+            "name": "While peering through dense foliage, you disturb a nest of aggressive birds, and they attack, causing you to lose focus. The Company faces a brief chaotic moment as you fend off the enraged birds."
+        },
+        "-NfatFE-6HGnT7ndtNTF": {
+            "id": "-NfatFE-6HGnT7ndtNTF",
+            "name": " In the darkness of the night, you fail to notice a hidden crevice in the ground, and you stumble, twisting your wrist. The Company must endure a period without your effective watchfulness."
+        },
+        "-NfatIyPNpZFJz28ILzJ": {
+            "id": "-NfatIyPNpZFJz28ILzJ",
+            "name": "Attempting to climb a steep hill for a better view, loose rocks give way beneath your feet, causing you to slide down and sustain minor injuries. The Company is left without a clear lookout for a while."
+        },
+        "-NfatLx_Im-TKShE0iLr": {
+            "id": "-NfatLx_Im-TKShE0iLr",
+            "name": "While on watch in a dense forest, an unforeseen swarm of biting insects descends upon you, causing distraction and discomfort. The Company is left vulnerable as you try to fend off the relentless bugs."
+        },
+        "-NfatNgd04cCd4nQObF5": {
+            "id": "-NfatNgd04cCd4nQObF5",
+            "name": "During a night watch, you accidentally knock over a pile of stones, creating a loud noise that echoes through the quiet landscape. The Company now faces potential unwanted attention."
+        },
+        "-NfatPqLq4nR7XO5afCR": {
+            "id": "-NfatPqLq4nR7XO5afCR",
+            "name": "As you climb a tall rock for a better vantage point, a sudden rain shower makes the surface slippery, and you lose your footing. The Company is momentarily left unguarded as you struggle to regain control."
+        },
+        "-NfatRaElPPzFee8UF2I": {
+            "id": "-NfatRaElPPzFee8UF2I",
+            "name": " While perched on a cliffside, a large bird of prey mistakes you for a threat and attacks, causing you to lose focus. The Company is left without a lookout as you deal with the unexpected assault."
+        },
+        "-NfatZ7MFZ2IPbLcX9qD": {
+            "id": "-NfatZ7MFZ2IPbLcX9qD",
+            "name": " While perched on a cliffside, a large bird of prey mistakes you for a threat and attacks, causing you to lose focus. The Company is left without a lookout as you deal with the unexpected assault."
+        },
+        "-NfatbFudv_EDybu5mcV": {
+            "id": "-NfatbFudv_EDybu5mcV",
+            "name": " As you climb a tall tree for a better view, a sudden rainstorm hits, making the branches slippery. You lose your grip and fall, leaving the Company without a lookout in the stormy weather."
+        },
+        "-NfatcpziNNlccxPkOzW": {
+            "id": "-NfatcpziNNlccxPkOzW",
+            "name": " While standing watch on a cliff edge, a sudden earthquake shakes the ground, causing you to lose balance and fall. The Company is now without a lookout as you recover from the unexpected tremors."
+        },
+        "-Nfateeiqoxe7hzm91Rw": {
+            "id": "-Nfateeiqoxe7hzm91Rw",
+            "name": " During a night watch, a thick fog rolls in, obscuring your vision. Disoriented, you accidentally wander too close to the edge of a steep drop, leading to a fall. The Company is temporarily without a vigilant lookout."
+        },
+        "-NfathNmWtUvvdSLErew": {
+            "id": "-NfathNmWtUvvdSLErew",
+            "name": "hile on watch in a swampy area, you step on a concealed, unstable patch of ground, sinking into the mud. The Company must deal with your predicament as you struggle to free yourself."
+        },
+        "-Nfato_OWkX4O3f0cG1v": {
+            "id": "-Nfato_OWkX4O3f0cG1v",
+            "name": "While scaling a rocky incline to get a better view, a hidden snake slithers out, startling you and causing a hasty retreat. The Company is momentarily without a lookout as you recover from the surprise encounter."
+        },
+        "-NfatqSBq__pk6nwuWLo": {
+            "id": "-NfatqSBq__pk6nwuWLo",
+            "name": "While keeping watch from an ancient ruin's wall, a piece of crumbling masonry gives way beneath you, and you fall, alerting the Company with a loud crash. The area is now more precarious without a stable lookout point."
+        },
+        "-NfatsNcBouz2v2i1M9F": {
+            "id": "-NfatsNcBouz2v2i1M9F",
+            "name": "As you ascend a hill to scan the surroundings, a sudden gust of wind snatches your hat, causing you to turn your attention away. The Company is left unwatched for a moment as you chase after your lost headgear."
+        },
+        "-NfatuOjeTpYkonQX4Yb": {
+            "id": "-NfatuOjeTpYkonQX4Yb",
+            "name": "While observing the landscape from a treetop, a swarm of aggressive bees is disturbed, and you are forced to descend rapidly, leaving the Company without a lookout until you escape the buzzing insects."
+        },
+        "-NfatwLayCcDbYllIsCz": {
+            "id": "-NfatwLayCcDbYllIsCz",
+            "name": "While standing watch on a riverbank, a slippery rock causes you to lose your balance and fall into the water. The Company must cope with your unexpected plunge as you struggle to swim to safety."
+        }
+    }
+}

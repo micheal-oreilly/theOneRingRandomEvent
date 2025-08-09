@@ -1,0 +1,127 @@
+{
+    "name": "JEChanceMeetingHunter",
+    "showplayers": false,
+    "id": "-NfS4pTxJUUEDP2scUDr",
+    "items": {
+        "-NfacpJk0uHWUeZAjAY3": {
+            "id": "-NfacpJk0uHWUeZAjAY3",
+            "name": "While hunting, you stumble upon a friendly group of Wood Elves. These elves offer valuable information about the Lone-lands, share provisions, and even gift the Company enchanted arrows for protection."
+        },
+        "-NffKH1Xy5wzdaEDvmJC": {
+            "id": "-NffKH1Xy5wzdaEDvmJC",
+            "name": "While foraging for food, you encounter a skilled herbalist in the wilderness. They share their knowledge of local flora, pointing out edible plants and herbs that can be used for healing. This newfound wisdom enhances the Company's ability to sustain themselves on the journey."
+        },
+        "-NffKLWZXyx5hKz-mgqc": {
+            "id": "-NffKLWZXyx5hKz-mgqc",
+            "name": "During a hunt, you come across a nomadic group of Dwarven traders. They appreciate your skills and, in exchange for sharing some of your catch, provide the Company with sturdy Dwarven-made gear, including durable leather cloaks for added protection against the elements."
+        },
+        "-NffKNFVuQukShyj-ExA": {
+            "id": "-NffKNFVuQukShyj-ExA",
+            "name": "While tracking game, you unexpectedly cross paths with a friendly ranger from the North. This seasoned tracker imparts valuable insights about the terrain and warns you of potential dangers ahead. The Company gains a temporary guide, boosting their navigation and avoiding potential pitfalls."
+        },
+        "-NffKP3xGC-CSj5r3H7k": {
+            "id": "-NffKP3xGC-CSj5r3H7k",
+            "name": "While on the trail of prey, you encounter a wise old Hobbit hermit. Grateful for your company and respecting your skills, the hermit shares hidden shortcuts and safe havens in the Lone-lands. The Company's journey becomes smoother with this newfound local knowledge."
+        },
+        "-NffK_MTMsukkhZfHYDU": {
+            "id": "-NffK_MTMsukkhZfHYDU",
+            "name": "While tracking game, you chance upon a group of skilled Elven archers practicing their craft. Impressed by your hunting prowess, they teach the Company advanced archery techniques and gift enchanted arrows that glow faintly in the dark, aiding the Company in night hunts."
+        },
+        "-NffKbKWiAsI8zqEJTQu": {
+            "id": "-NffKbKWiAsI8zqEJTQu",
+            "name": "While on a hunting expedition, you encounter a friendly pack of wolves. Surprisingly, they seem to understand your presence and guide the Company to a hidden clearing abundant with game. The wolves accompany you for a while, offering additional protection against potential threats."
+        },
+        "-NffKe-Ykv-lDsYeosL_": {
+            "id": "-NffKe-Ykv-lDsYeosL_",
+            "name": "While on the lookout for prey, you discover a secluded campsite belonging to a group of skilled Rangers of the North. They share valuable insights about the region, warn of dangerous creatures, and offer a map with secret trails, significantly expediting the Company's journey."
+        },
+        "-NffKfoxqYgNOxA6kIEQ": {
+            "id": "-NffKfoxqYgNOxA6kIEQ",
+            "name": " While hunting, you stumble upon a forgotten Dúnedain watchtower. The lone ranger stationed there, impressed by your skills, gifts the Company a cache of ancient arrows and shares tales of the region's history, providing a deeper understanding of the challenges ahead."
+        },
+        "-NffKiBFpljylKQGD1pY": {
+            "id": "-NffKiBFpljylKQGD1pY",
+            "name": "While tracking game, you come across a mysterious hooded figure. Instead of hostility, they offer cryptic guidance about the Lone-lands' mysteries, leaving the Company with a sense of forewarning that aids in avoiding potential hazards on the journey."
+        },
+        "-NffKmdGh7oif7ztNvHu": {
+            "id": "-NffKmdGh7oif7ztNvHu",
+            "name": "During a successful hunt, you stumble upon a group of jovial Hobbit farmers traveling to market. Grateful for your skills, they share tales of the best trade routes and hidden settlements in the Lone-lands, providing the Company with valuable information for safer and more prosperous journeys."
+        },
+        "-NffKqTZEKM2yUsiMleg": {
+            "id": "-NffKqTZEKM2yUsiMleg",
+            "name": "While tracking game, you encounter a friendly flock of migratory birds. The birds, surprisingly intelligent, guide you to a hidden oasis where fresh water and nourishing plants abound. The Company enjoys a replenishing break, thanks to the avian guides."
+        },
+        "-NffKt19dpkm2f5p4Tms": {
+            "id": "-NffKt19dpkm2f5p4Tms",
+            "name": "During a hunt, you cross paths with a solitary Ent wandering through the wilderness. Moved by your respect for nature, the Ent imparts ancient knowledge about the flora and fauna of the Lone-lands, enhancing the Company's understanding of the ecosyste"
+        },
+        "-NffKuk9ADyvLLU_JvSu": {
+            "id": "-NffKuk9ADyvLLU_JvSu",
+            "name": "While pursuing game, you come across a nomadic band of friendly Men from the East. Impressed by your hunting prowess, they share insights into local customs, offering the Company a safe passage through regions usually considered perilous."
+        },
+        "-NffKxWyY6FykbYK8FJ4": {
+            "id": "-NffKxWyY6FykbYK8FJ4",
+            "name": "While hunting, you chance upon a peculiar herb that, when consumed, grants temporary enhanced senses. The Company benefits from improved awareness, making it easier to avoid potential threats and locate resources during the next leg of the journey."
+        },
+        "-NffL85_5OecbbzdL5k8": {
+            "id": "-NffL85_5OecbbzdL5k8",
+            "name": "While tracking game, you discover a hidden shrine dedicated to a benevolent woodland spirit. As a token of gratitude for respecting their sanctuary, the spirit grants the Company a boon, making the journey through the Lone-lands more serene and less treacherous."
+        },
+        "-NffL9sVf37WGkduxvcU": {
+            "id": "-NffL9sVf37WGkduxvcU",
+            "name": "During a hunt, you stumble upon a forgotten cache left behind by a group of friendly Dwarven prospectors. They had gathered precious minerals and gems, and in gratitude for your company, they share some of their findings, providing the Company with tradable resources."
+        },
+        "-NffLBPCIMHzpV6t3Ft9": {
+            "id": "-NffLBPCIMHzpV6t3Ft9",
+            "name": "While foraging for food, you encounter a group of skilled Elven musicians performing in a hidden glade. Their enchanting melodies attract helpful woodland creatures, providing the Company with an unexpected and harmonious escort through the next part of the journey."
+        },
+        "-NffLDAv0PpF9BlniR9z": {
+            "id": "-NffLDAv0PpF9BlniR9z",
+            "name": "While tracking game, you come across a band of friendly Rangers patrolling the area. Impressed by your skills, they share information about potential threats and provide the Company with a magical warding token that wards off malevolent spirits in the Lone-lands."
+        },
+        "-NffLEv3MY_DZuGm0-UK": {
+            "id": "-NffLEv3MY_DZuGm0-UK",
+            "name": "During a successful hunt, you uncover an ancient cache of Dúnedain provisions. These well-preserved supplies include special herbs and rations, enhancing the Company's ability to endure the hardships of the Lone-lands for an extended period."
+        },
+        "-NffLJGYgdlFafJcd1-3": {
+            "id": "-NffLJGYgdlFafJcd1-3",
+            "name": "While tracking game, you chance upon a gathering of friendly Ents. Moved by your respect for nature, they gift the Company with enchanted leaves that, when burned, create a protective smoke warding off insects and unfriendly creatures during the night."
+        },
+        "-NffLKkcWI1JmobOOjFi": {
+            "id": "-NffLKkcWI1JmobOOjFi",
+            "name": "During a hunt, you encounter a wise and reclusive Elf healer. Impressed by your skills, they share knowledge of herbal remedies and healing techniques, providing the Company with enhanced first aid abilities for the remainder of the journey."
+        },
+        "-NffLMqb2lkT22LhHgwZ": {
+            "id": "-NffLMqb2lkT22LhHgwZ",
+            "name": "While foraging for food, you discover a group of friendly Riverfolk traders. Grateful for your company, they offer the Company unique and exotic provisions, including herbs with mystical properties that enhance the Company's resilience."
+        },
+        "-NffLOSrFQXt5Y4LOfZH": {
+            "id": "-NffLOSrFQXt5Y4LOfZH",
+            "name": "While tracking game, you stumble upon an ancient standing stone. A passing Elf, attuned to the ancient magic, recognizes your potential and imparts a minor blessing, granting the Company enhanced fortune in finding game and avoiding ill omens."
+        },
+        "-NffLUC2aGj8DrI4HnfO": {
+            "id": "-NffLUC2aGj8DrI4HnfO",
+            "name": "During a successful hunt, you come across a hidden glen inhabited by fairies. Pleased with your presence, they gift the Company with enchanted berries that provide a brief but invigorating burst of energy, aiding the Company in a particularly challenging part of the journey."
+        },
+        "-NffLXgV4qjMECaSFOOE": {
+            "id": "-NffLXgV4qjMECaSFOOE",
+            "name": "While foraging, you chance upon a friendly group of traveling bards. In exchange for sharing tales of your journey, they gift the Company with a magical song that uplifts spirits and provides a brief respite from fatigue."
+        },
+        "-NffLZMcyUABSCPg_4cS": {
+            "id": "-NffLZMcyUABSCPg_4cS",
+            "name": "During a hunt, you discover a concealed entrance to an ancient Dwarven mine. Exploring the tunnels, you find forgotten caches of preserved food and rare minerals, providing the Company with sustenance and tradeable resources."
+        },
+        "-NffLbWmTg6JfF7AXDnH": {
+            "id": "-NffLbWmTg6JfF7AXDnH",
+            "name": "While tracking game, you encounter a skilled falconer. Impressed by your hunting skills, they offer to train one of the Company's members in the art of falconry, providing a valuable asset for scouting and hunting."
+        },
+        "-NffLf-ZRXNkg5DmwKuE": {
+            "id": "-NffLf-ZRXNkg5DmwKuE",
+            "name": "During a successful hunt, you stumble upon a hidden pool with rejuvenating properties. Bathing in its waters, the Company gains a temporary boost to vitality, making them more resilient to the hardships of the Lone-lands."
+        },
+        "-NffLgbs3p_WltznU0i_": {
+            "id": "-NffLgbs3p_WltznU0i_",
+            "name": "While foraging for food, you come across a friendly pack of riding deer. Grateful for not disturbing them, they offer to carry some of the Company's provisions, lightening the load and making the journey more manageable."
+        }
+    }
+}

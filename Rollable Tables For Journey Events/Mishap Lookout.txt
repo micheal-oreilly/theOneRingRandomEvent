@@ -1,0 +1,211 @@
+{
+    "name": "JEMishapLookout",
+    "showplayers": false,
+    "id": "-NfXZ9tNGFeCCX5Y1u4O",
+    "items": {
+        "-NfabzBhDcHL6P-PmBeo": {
+            "id": "-NfabzBhDcHL6P-PmBeo",
+            "name": "You realize that crucial supplies were left behind, forcing the Company to halt. Fatigue sets in as they scramble to find alternative solutions, such as makeshift tools and foraging for edible plants."
+        },
+        "-NfemklUEQOXYcWR5Kv3": {
+            "id": "-NfemklUEQOXYcWR5Kv3",
+            "name": "While keeping a vigilant watch, you stumble upon a concealed patch of thorny bushes. Untangling yourself and ensuring the path is safe for the Company results in a delay and an extra dose of fatigue for you."
+        },
+        "-Nfen1z_l-Jwf9BBK3HB": {
+            "id": "-Nfen1z_l-Jwf9BBK3HB",
+            "name": "As you scan the horizon for potential threats, you accidentally disturb a nest of stinging insects. Dealing with the ensuing swarm requires time and energy, causing a delay in the journey and leaving you fatigued."
+        },
+        "-Nfen3amwqZWDvQY7Mp5": {
+            "id": "-Nfen3amwqZWDvQY7Mp5",
+            "name": "While on watch duty, you come across a mysterious ancient ruin. Investigating it leads to a minor collapse, and clearing the path takes extra effort, resulting in a delay and increased fatigue."
+        },
+        "-Nfen5SMNt1TPDB3954P": {
+            "id": "-Nfen5SMNt1TPDB3954P",
+            "name": "While keeping an eye out for danger, you step into a concealed animal burrow. Extricating yourself and ensuring no creatures are disturbed causes a delay and leaves you more fatigued than anticipated."
+        },
+        "-Nfen8bSsBzY6kdVPcMy": {
+            "id": "-Nfen8bSsBzY6kdVPcMy",
+            "name": "While on the lookout for potential threats, you accidentally disturb a swarm of aggressive insects. Fending them off and ensuring the safety of the Company adds a delay to the journey and leaves you fatigued from the encounter."
+        },
+        "-NfenA9Dpav20TQOtsPx": {
+            "id": "-NfenA9Dpav20TQOtsPx",
+            "name": "While surveying the surroundings, you inadvertently disturb a nest of venomous snakes. Dealing with the unexpected threat causes a delay in the journey and leaves you fatigued from the tension and exertion."
+        },
+        "-NfenE_Sqy_ZpfJIkrE_": {
+            "id": "-NfenE_Sqy_ZpfJIkrE_",
+            "name": "During your watch, you accidentally trigger a hidden mechanism, revealing a concealed underground chamber. Exploring it proves time-consuming, resulting in a delay for the Company and leaving you fatigued."
+        },
+        "-NfenGFRV0ceMcwPj8kB": {
+            "id": "-NfenGFRV0ceMcwPj8kB",
+            "name": "While keeping a sharp eye for danger, you accidentally startle a group of herbivores. Calming them down and ensuring they don't pose a threat consumes time, causing a delay in the journey and leaving you fatigued."
+        },
+        "-NfenJWunJBuAL-aENBo": {
+            "id": "-NfenJWunJBuAL-aENBo",
+            "name": "As you maintain a watchful gaze, you disturb a swarm of biting insects. Fending them off and ensuring the safety of the Company adds a delay to the journey and leaves you fatigued from the constant swatting and movement."
+        },
+        "-NfenM-f0AHES1kiuMA8": {
+            "id": "-NfenM-f0AHES1kiuMA8",
+            "name": "While scanning the terrain for potential dangers, you trigger a concealed trap set by earlier travelers. Disabling it takes time, resulting in a delay for the Company and leaving you fatigued from the effort."
+        },
+        "-NfenNe7lOAW4QzbOb5U": {
+            "id": "-NfenNe7lOAW4QzbOb5U",
+            "name": "During your watch, you accidentally step on a hidden animal den. Dealing with the startled creatures and ensuring their safe departure causes a delay in the journey and leaves you more fatigued than expected."
+        },
+        "-NfenVIVhD9yocXoj5vx": {
+            "id": "-NfenVIVhD9yocXoj5vx",
+            "name": "Keeping a keen eye on the surroundings, you disturb a nest of territorial birds. The ensuing aerial chaos requires the Company to take cover, causing a delay in the journey and leaving you fatigued from the unexpected avian encounter."
+        },
+        "-NfenYZwMeWZROaTnscX": {
+            "id": "-NfenYZwMeWZROaTnscX",
+            "name": "While on watch, you accidentally stumble upon a patch of quicksand. Extracting yourself and helping others navigate around it takes time, resulting in a delay for the Company and leaving you fatigued from the effort."
+        },
+        "-Nfen_qIiXA6zpww7zQ-": {
+            "id": "-Nfen_qIiXA6zpww7zQ-",
+            "name": "As you keep watch, you inadvertently step on a concealed ant hill. Dealing with the irritated ants and ensuring they don't become a nuisance to the Company adds a delay to the journey and leaves you fatigued."
+        },
+        "-NfencHKMjg_W_GRtUKa": {
+            "id": "-NfencHKMjg_W_GRtUKa",
+            "name": "While scanning for potential threats, you trigger a hidden beehive. The ensuing chaos forces a detour, causing a delay in the journey and leaving you fatigued from the buzzing swarm and hasty retreat."
+        },
+        "-Nfenf3LXjVaoJ4N2CbX": {
+            "id": "-Nfenf3LXjVaoJ4N2CbX",
+            "name": "During your watch, you disturb a group of territorial wildlife. Calming the creatures and ensuring they don't pose a threat takes time, resulting in a delay for the Company and leaving you fatigued from the unexpected wildlife encounter."
+        },
+        "-Nfeni8eNyEAitKn1htL": {
+            "id": "-Nfeni8eNyEAitKn1htL",
+            "name": "While on watch duty, you accidentally trigger an ancient mechanism, revealing a hidden cave. Investigating the cave takes time, causing a delay in the journey and leaving you fatigued from the unexpected discovery."
+        },
+        "-NfenqI0rSFG908a1EjH": {
+            "id": "-NfenqI0rSFG908a1EjH",
+            "name": "While keeping watch, you disturb a group of mischievous woodland creatures. The ensuing playful antics create a delay in the journey as the Company enjoys an unexpected moment of levity, but you are left fatigued from the effort of shooing them away."
+        },
+        "-NfensZw6sBxSrTLp_3d": {
+            "id": "-NfensZw6sBxSrTLp_3d",
+            "name": "As you maintain a vigilant watch, you accidentally step on a patch of Elvish singing flowers. The enchanted flora reacts to your intrusion, causing a delay in the journey as the Company enjoys an impromptu concert, leaving you fatigued from the magical encounter."
+        },
+        "-NfenuhBJbMA94CELupG": {
+            "id": "-NfenuhBJbMA94CELupG",
+            "name": "While scanning the horizon for danger, you inadvertently disturb a flock of shadowbirds. The eerie birds cause a delay in the journey as the Company weathers their unsettling presence, leaving you fatigued from the otherworldly encounter."
+        },
+        "-Nfeo7OANNWX2ICoEgBv": {
+            "id": "-Nfeo7OANNWX2ICoEgBv",
+            "name": "While on watch, you notice a distant storm approaching. The Company decides to find shelter, causing a delay in the journey and leaving you fatigued from the preparations and the subsequent wait for the storm to pass."
+        },
+        "-Nfeo9HBRYET5tgLDF8c": {
+            "id": "-Nfeo9HBRYET5tgLDF8c",
+            "name": "As you keep watch, you accidentally lead the Company into a dense thicket. Navigating through the tangled vegetation takes time, resulting in a delay in the journey and leaving you fatigued from the effort of bushwhacking."
+        },
+        "-NfeoApbCY3kYOBEabD5": {
+            "id": "-NfeoApbCY3kYOBEabD5",
+            "name": "While maintaining a vigilant watch, you overlook a subtle change in the terrain. The Company takes a wrong turn, requiring backtracking and causing a delay in the journey. The additional effort leaves you fatigued."
+        },
+        "-NfeoEd_IPTj_GhF7a3p": {
+            "id": "-NfeoEd_IPTj_GhF7a3p",
+            "name": " While scanning for danger, you overlook a dwindling water supply. The Company must divert to find a water source, causing a delay in the journey and leaving you fatigued from the unexpected search for a vital resource."
+        },
+        "-NfeoItx3owAOAh_JJhl": {
+            "id": "-NfeoItx3owAOAh_JJhl",
+            "name": "While on watch duty, you misjudge the terrain, leading the Company into a challenging mountain pass. The difficult terrain causes a delay in the journey, and the extra effort leaves you fatigued from the arduous climb."
+        },
+        "-NfeoYofeCdpGCLKpUfW": {
+            "id": "-NfeoYofeCdpGCLKpUfW",
+            "name": "While maintaining a vigilant watch, you overlook a hidden wasp nest. The angry swarm forces the Company to take a detour, causing a delay in the journey and leaving you fatigued from the unexpected encounter with the stinging insects."
+        },
+        "-Nfeoa_y1aS24XqSCAVo": {
+            "id": "-Nfeoa_y1aS24XqSCAVo",
+            "name": "As you keep watch, a sudden downpour catches the Company off guard. The wet and slippery terrain slows your progress, causing a delay in the journey and leaving you fatigued from the additional challenges posed by the rain"
+        },
+        "-Nfeoe_LpFuoIw8aGvp1": {
+            "id": "-Nfeoe_LpFuoIw8aGvp1",
+            "name": "During your watch, you accidentally trigger an ancient trap designed to deter intruders. Dealing with the mechanism and ensuring the path is safe adds a delay to the journey and leaves you fatigued from the unexpected hazard."
+        },
+        "-NfeohSiKWXjNTopocCG": {
+            "id": "-NfeohSiKWXjNTopocCG",
+            "name": " While on watch duty, you fail to notice a patch of poisonous plants. The Company must navigate carefully, causing a delay in the journey, and you are left fatigued from the caution required to avoid the toxic flora."
+        },
+        "-NfeojwPxDy_ALbGoGN4": {
+            "id": "-NfeojwPxDy_ALbGoGN4",
+            "name": " While keeping a sharp eye for danger, you unknowingly step on a patch of thorny vines. Untangling yourself and ensuring the path is safe adds a delay to the journey and leaves you fatigued from the unexpected encounter with the prickly vegetation."
+        },
+        "-NfeopTCf5BKNwyCEyqM": {
+            "id": "-NfeopTCf5BKNwyCEyqM",
+            "name": "While scanning the surroundings, you disturb a group of burrowing creatures. The unexpected appearance of the creatures forces the Company to find an alternative route, causing a delay in the journey and leaving you fatigued from the effort of avoiding the creatures."
+        },
+        "-NfeorjZHKTav26K38OF": {
+            "id": "-NfeorjZHKTav26K38OF",
+            "name": "As you maintain a vigilant watch, you accidentally step on a hidden ant mound. The agitated ants force the Company to pause and deal with the insect annoyance, causing a delay in the journey and leaving you fatigued from the constant biting."
+        },
+        "-Nfeotiu-LrckOje9WTf": {
+            "id": "-Nfeotiu-LrckOje9WTf",
+            "name": "While on watch duty, you inadvertently startle a herd of herbivores. The startled creatures block the path, causing a delay in the journey as the Company waits for them to disperse, leaving you fatigued from the unforeseen wildlife encounter."
+        },
+        "-NfepF9rEVuoGPVg-PuG": {
+            "id": "-NfepF9rEVuoGPVg-PuG",
+            "name": "While maintaining a vigilant watch, you inadvertently trigger an old Elvish ward. The magical barrier causes a detour, adding a delay to the journey as the Company navigates around the mystical obstacle, leaving you fatigued from the encounter with ancient magic."
+        },
+        "-NfepHQ6_-TPL-k8gkAN": {
+            "id": "-NfepHQ6_-TPL-k8gkAN",
+            "name": "As you keep watch, you disturb a nest of fireflies that emit blinding light when agitated. The Company must wait for the lights to disperse, causing a delay in the journey and leaving you fatigued from the unexpected encounter with luminescent insects"
+        },
+        "-NfepXltpMACI1KSSEKK": {
+            "id": "-NfepXltpMACI1KSSEKK",
+            "name": "While maintaining a sharp eye for danger, you inadvertently set off a trap that releases a burst of blinding pollen. The Company must wait for the pollen to disperse, causing a delay in the journey and leaving you fatigued from the unexpected encounter with hazardous flora"
+        },
+        "-Nfepg7sbOQjbBQmsifi": {
+            "id": "-Nfepg7sbOQjbBQmsifi",
+            "name": "As you maintain a vigilant watch, you accidentally step on a hidden rune-covered stone. The magical disturbance forces the Company to tread carefully, causing a delay in the journey and leaving you fatigued from the unexpected encounter with ancient enchantments."
+        },
+        "-NfeplaQ4NgBkd1NgEwV": {
+            "id": "-NfeplaQ4NgBkd1NgEwV",
+            "name": "During your watch, you accidentally startle a flock of enchanted songbirds. The mesmerizing tunes disrupt the Company's progress, causing a delay as they enjoy the unexpected concert, leaving you fatigued from the magical encounter."
+        },
+        "-NfepoJwr7YbYLRj1toB": {
+            "id": "-NfepoJwr7YbYLRj1toB",
+            "name": "While on watch duty, you inadvertently activate an ancient Elvish illusion. The disorienting magical display causes a delay in the journey as the Company navigates through illusions, leaving you fatigued from the unexpected encounter with Elvish magic."
+        },
+        "-Nfeq003mEmy3ezlUq7W": {
+            "id": "-Nfeq003mEmy3ezlUq7W",
+            "name": "During your watch, you accidentally step on a patch of soil enchanted with sleep-inducing magic. The drowsiness affects the Company, causing a delay in the journey as they rest to recover, leaving you fatigued from the unexpected encounter with enchantments."
+        },
+        "-Nfeq96FCLoKHL0j614P": {
+            "id": "-Nfeq96FCLoKHL0j614P",
+            "name": "While scanning for potential threats, you disturb a nest of spectral bats. The ethereal creatures create illusions to distract the Company, causing a delay in the journey as they navigate through the phantom images, leaving you fatigued from the otherworldly encounter."
+        },
+        "-NfeqCxxv-v4THVwUG9M": {
+            "id": "-NfeqCxxv-v4THVwUG9M",
+            "name": "While on watch duty, you unknowingly cross an invisible boundary guarded by ancient tree spirits. The offended ents cause a delay in the journey as the Company offers apologies and assurances, leaving you fatigued from the unexpected encounter with ancient guardians."
+        },
+        "-NfeqQLluDivOmDvmj6m": {
+            "id": "-NfeqQLluDivOmDvmj6m",
+            "name": "As you maintain a vigilant watch, you inadvertently step into a concealed animal burrow. Ensuring the safety of the Company and avoiding further disturbances causes a delay in the journey, leaving you fatigued from the unexpected encounter with wildlife."
+        },
+        "-NfeqTv5Df4SoYMGWR73": {
+            "id": "-NfeqTv5Df4SoYMGWR73",
+            "name": "While scanning for danger, you overlook a subtle change in the terrain. The Company must backtrack to find the correct path, causing a delay in the journey and leaving you fatigued from the additional effort of retracing your steps."
+        },
+        "-NfeqW_poZLrLa2rROHZ": {
+            "id": "-NfeqW_poZLrLa2rROHZ",
+            "name": "During your watch, you accidentally lead the Company onto a treacherous, muddy path. Navigating through the slippery terrain takes extra time, causing a delay in the journey and leaving you fatigued from the unexpected encounter with challenging landscapes."
+        },
+        "-NfeqZktpnZcIN3AJ22k": {
+            "id": "-NfeqZktpnZcIN3AJ22k",
+            "name": "While on watch duty, you misjudge the depth of a river crossing. The Company has to find an alternative route, causing a delay in the journey, and you are left fatigued from the extra effort required to navigate the unexpected obstacle."
+        },
+        "-NfeqjkEtCiqA9607YXh": {
+            "id": "-NfeqjkEtCiqA9607YXh",
+            "name": "While keeping watch, you overlook a hidden sinkhole. The Company must carefully navigate around it, causing a delay in the journey and leaving you fatigued from the unexpected encounter with challenging terrain."
+        },
+        "-NfeqlvOHOu10eeT265H": {
+            "id": "-NfeqlvOHOu10eeT265H",
+            "name": "As you maintain a vigilant watch, a sudden gust of wind blows away essential maps. The Company spends time recovering and reorienting, causing a delay in the journey and leaving you fatigued from the effort of regaining lost information."
+        },
+        "-NfeqpZfVyIafaXr0xrw": {
+            "id": "-NfeqpZfVyIafaXr0xrw",
+            "name": " During your watch, you underestimate the depth of a swampy area. The Company has to navigate carefully to avoid getting stuck, causing a delay in the journey, and you are left fatigued from the extra effort required to traverse the challenging terrain."
+        },
+        "-NfeqsGtAWN3Kkf6QtFc": {
+            "id": "-NfeqsGtAWN3Kkf6QtFc",
+            "name": " During your watch, you underestimate the depth of a swampy area. The Company has to navigate carefully to avoid getting stuck, causing a delay in the journey, and you are left fatigued from the extra effort required to traverse the challenging terrain."
+        }
+    }
+}

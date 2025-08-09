@@ -1,0 +1,215 @@
+{
+    "name": "JEDespairLookout",
+    "showplayers": false,
+    "id": "-NfXYk146aUX7MFngqKQ",
+    "items": {
+        "-NfeYK_AxVaX-XJuRm3L": {
+            "id": "-NfeYK_AxVaX-XJuRm3L",
+            "name": "While keeping watch, you notice shadowy figures moving silently in the distance. As you focus, the figures reveal themselves to be the lingering spirits of long-dead warriors, their hollow eyes fixed upon the Company"
+        },
+        "-NfeYMPJaJD6h4O1jW9U": {
+            "id": "-NfeYMPJaJD6h4O1jW9U",
+            "name": "As you scout for a suitable campsite, you come across a decaying, abandoned village. The wind carries eerie whispers of its tragic past, leaving an unsettling feeling of imminent doom."
+        },
+        "-NfeYO0C-hlLTN0FIl53": {
+            "id": "-NfeYO0C-hlLTN0FIl53",
+            "name": "While exploring the surroundings, you stumble upon a weathered, ancient tree with twisted roots that seem to reach into the very heart of the earth. Its presence exudes a haunting aura, sending shivers down your spine."
+        },
+        "-NfeYPfnBUFGeM32rhke": {
+            "id": "-NfeYPfnBUFGeM32rhke",
+            "name": "In the distance, you spot a lone, hooded figure standing atop a desolate hill. As your gaze meets theirs, an unspoken sorrow fills the air, amplifying the Company's growing unease."
+        },
+        "-NfeYR9vTSm90U8ei3mH": {
+            "id": "-NfeYR9vTSm90U8ei3mH",
+            "name": "During your watch, you notice a gathering of crows ominously circling overhead. Their cawing forms a disconcerting chorus, echoing through the empty expanse and heightening the pervasive sense of impending doom."
+        },
+        "-NfeYSfcbGlxCrznNKBa": {
+            "id": "-NfeYSfcbGlxCrznNKBa",
+            "name": "While searching for signs of danger, you stumble upon an ancient burial ground. The weathered tombstones bear names long forgotten, and a cold wind whispers tales of the restless dead, increasing the Company's apprehension."
+        },
+        "-NfeYXKmCr5VTDKcnMol": {
+            "id": "-NfeYXKmCr5VTDKcnMol",
+            "name": "As you survey the landscape, you come across a desecrated shrine, its sacred symbols defiled. The air becomes heavy with an otherworldly presence, and a faint, mournful wail echoes through the desolate land, unsettling the Company."
+        },
+        "-NfeYYnK8mFJvT5sIHXX": {
+            "id": "-NfeYYnK8mFJvT5sIHXX",
+            "name": "hile on the lookout, you witness a sudden and unnatural eclipse, casting an eerie darkness across the land. The shadows seem to coalesce into ominous shapes, heightening the pervasive fear that the very land is succumbing to the encroaching darkness."
+        },
+        "-NfeYaqKzttyOwD4VJjc": {
+            "id": "-NfeYaqKzttyOwD4VJjc",
+            "name": "As you climb a rise for a better view, you see a spectral procession of long-dead kings, their hollow eyes fixed upon the Company with an unspoken warning. The weight of their gaze instills a deep sense of foreboding."
+        },
+        "-NfeYdZhqcQF6uw3LT51": {
+            "id": "-NfeYdZhqcQF6uw3LT51",
+            "name": "While scanning the horizon, you discover an ancient, twisted tree covered in dark moss. Its gnarled branches seem to form unsettling shapes, creating an illusion of malevolent figures lurking in the shadows, intensifying the Company's unease."
+        },
+        "-NfeYfKfctgql4RXE_eg": {
+            "id": "-NfeYfKfctgql4RXE_eg",
+            "name": "During your watch, you notice an unusual pattern in the stars, forming a spectral image of a hooded figure. The celestial display casts an unsettling glow, as if the very heavens themselves bear witness to the Company's journey into darkness."
+        },
+        "-NfeYgrfjlB2YUmtXtJz": {
+            "id": "-NfeYgrfjlB2YUmtXtJz",
+            "name": "As you investigate a potential campsite, you find an abandoned, tattered journal. Its pages tell a tale of a previous Company that met a tragic end in this very place, the inked words resonating with an unspoken curse that lingers in the air."
+        },
+        "-NfeYsVYTGihMIRDujb0": {
+            "id": "-NfeYsVYTGihMIRDujb0",
+            "name": "While surveying the landscape, you stumble upon an ancient, crumbling statue of a forgotten hero. As the wind whispers through the broken form, it carries a mournful lament, leaving the Company with a sense of sorrow and impending doom."
+        },
+        "-NfeYu-YZ_U7_Jv1tFmv": {
+            "id": "-NfeYu-YZ_U7_Jv1tFmv",
+            "name": "As you keep watch, you notice the moon's reflection in a murky pond forming an eerie face. The visage contorts into expressions of agony, reflecting the suffering of the land itself and deepening the Company's growing unease."
+        },
+        "-NfeYvco6vGW_kfcvdYc": {
+            "id": "-NfeYvco6vGW_kfcvdYc",
+            "name": "During your scouting, you find an abandoned campsite, its embers still warm. Nearby, you discover a torn map marked with cryptic symbols. The realization that others met their demise here amplifies the Company's fear."
+        },
+        "-NfeYyj2sUE1-VS7IbYF": {
+            "id": "-NfeYyj2sUE1-VS7IbYF",
+            "name": "While searching for potential threats, you come across a desolate graveyard. The tombstones, marked with unknown runes, seem to resonate with a spectral energy that fills the air with a haunting and oppressive weight."
+        },
+        "-NfeZ-UpopWtVWDhWg6r": {
+            "id": "-NfeZ-UpopWtVWDhWg6r",
+            "name": "As you ascend a hill for a better vantage point, you witness the manifestation of a ghostly figure, a tragic spirit doomed to wander the desolate landscape. Its mournful gaze lingers on the Company, leaving an indelible mark of sorrow."
+        },
+        "-NfeZ15eSEWaAVg3lkvE": {
+            "id": "-NfeZ15eSEWaAVg3lkvE",
+            "name": "While on watch duty, you spot a group of shadowy figures dancing at the edge of the woods. Their movements are twisted and unnatural, casting a malevolent spell that heightens the Company's sense of impending doom."
+        },
+        "-NfeZ4fA9QOH4JnMLSwJ": {
+            "id": "-NfeZ4fA9QOH4JnMLSwJ",
+            "name": "During your watch, you notice a peculiar rock formation resembling faces contorted in agony. As the wind whistles through the hollows, an otherworldly chorus of anguished whispers ensues, instilling a deep sense of dread within the Company."
+        },
+        "-NfeZAMFWyMYZQ4Xo617": {
+            "id": "-NfeZAMFWyMYZQ4Xo617",
+            "name": "As you search for signs of danger, you discover an abandoned watchtower. Its crumbling walls bear the marks of a long-forgotten siege, and the distant echo of phantom battle cries fills the air, unnerving the Company."
+        },
+        "-NfeZDB6ovhw6Kxnrp7x": {
+            "id": "-NfeZDB6ovhw6Kxnrp7x",
+            "name": "While keeping watch, you witness a flock of ravens circling overhead. Their ominous caws seem to form a dark prophecy, foretelling doom and despair for the Company as they continue their journey through the desolate lands."
+        },
+        "-NfeZFEWsUJpPso9rg3f": {
+            "id": "-NfeZFEWsUJpPso9rg3f",
+            "name": "As you explore a seemingly untouched glade, you stumble upon a wilted flower with petals resembling delicate faces. The air becomes thick with an oppressive sadness, leaving the Company with an unshakable feeling of melancholy."
+        },
+        "-NfeZH76Lt4peAVLJk0N": {
+            "id": "-NfeZH76Lt4peAVLJk0N",
+            "name": "During your watch, you see a distant waterfall that appears to flow with dark, inky liquid. Its ominous glow and the distant wails carried by the wind hint at a cursed source, intensifying the Company's growing sense of foreboding."
+        },
+        "-NfeZNdRrHmhgaULqrWj": {
+            "id": "-NfeZNdRrHmhgaULqrWj",
+            "name": "While scanning the horizon, you notice a cluster of withered trees forming a haunting silhouette. Their twisted branches seem to reach out like skeletal fingers, casting elongated shadows that dance with unnatural movements, deepening the Company's unease."
+        },
+        "-NfeZPad3qY4NjSUVqQn": {
+            "id": "-NfeZPad3qY4NjSUVqQn",
+            "name": "As you search for potential threats, you find a forgotten altar adorned with ancient symbols. A sudden chill grips the air, and ghostly whispers rise from the weathered stones, revealing tales of forgotten sacrifices and despair."
+        },
+        "-NfeZRGzu8xFr4Ab0Ghj": {
+            "id": "-NfeZRGzu8xFr4Ab0Ghj",
+            "name": "During your watch, you come across a weathered tome lying open in the middle of the trail. Its pages, filled with ominous prophecies, seem to flicker with dark energy, as if the words themselves are a harbinger of the Company's impending doom."
+        },
+        "-NfeZTXTv2rfj_cbZBwX": {
+            "id": "-NfeZTXTv2rfj_cbZBwX",
+            "name": "While keeping an eye out for danger, you spot a flickering light in the distance. Investigating, you find an abandoned campfire with embers that pulse with an unnatural glow, casting long, disquieting shadows on the surrounding landscape."
+        },
+        "-NfeZViHRHTnvmVzg6LX": {
+            "id": "-NfeZViHRHTnvmVzg6LX",
+            "name": "As you survey the desolate surroundings, you notice a spectral figure standing at the edge of a cliff. The ghostly form gazes out into the abyss, and its mournful sighs echo through the air, leaving the Company with an overwhelming sense of sorrow."
+        },
+        "-NfeZXN1dVV0mFHE2xPl": {
+            "id": "-NfeZXN1dVV0mFHE2xPl",
+            "name": " While on watch duty, you come across a field of wilting flowers. Each petal bears a faint image of a long-lost face, and a cold breeze carries whispers of sorrow and regret, heightening the Company's awareness of the lingering despair in the land."
+        },
+        "-NfeZbSDkmVCB_wW6enJ": {
+            "id": "-NfeZbSDkmVCB_wW6enJ",
+            "name": "During your vigilant watch, you notice a swarm of shadowy insects converging on a particular spot. As they disperse, they reveal an ancient, cursed artifact, emanating an aura of malevolence that sends a shiver down the Company's collective spine."
+        },
+        "-NfeZdhH8gdi0MlMJK1f": {
+            "id": "-NfeZdhH8gdi0MlMJK1f",
+            "name": "le exploring a rocky outcrop, you discover a cave entrance covered in unsettling runes. Inside, the echoes of ancient curses reverberate, creating an oppressive atmosphere that fills the Company with an undeniable sense of impending doom."
+        },
+        "-NfeZgSbD9WeDD5H7XjH": {
+            "id": "-NfeZgSbD9WeDD5H7XjH",
+            "name": "As you climb a hill for a better view, you witness a gathering storm that seems to be composed of swirling shadows. Lightning illuminates the ominous shapes, revealing glimpses of spectral faces and intensifying the Company's growing fear."
+        },
+        "-NfeZieLPXfsNRmlv7DF": {
+            "id": "-NfeZieLPXfsNRmlv7DF",
+            "name": "While scouting, you come across a weathered tapestry hanging from a tree. The scenes depicted seem to shift, showing moments of tragedy and despair, as if the fabric itself is a cursed reflection of the Company's journey."
+        },
+        "-NfeZkM7_bNon80vckmS": {
+            "id": "-NfeZkM7_bNon80vckmS",
+            "name": "During your watch, you spot a group of skeletal remains arranged in a macabre tableau. The bones seem to whisper tales of betrayal and suffering, casting a grim pallor over the Company as they confront the remnants of a dark history"
+        },
+        "-NfeZlupS4CPCDbBRTHx": {
+            "id": "-NfeZlupS4CPCDbBRTHx",
+            "name": "As you search for signs of danger, you encounter a mysterious mist that weaves through the landscape. Within its tendrils, haunting whispers of lost souls echo, amplifying the Company's unease as they become acutely aware of the unseen sorrows lingering in the Lone-lands."
+        },
+        "-NfeZrYGooVN7VXhMEKu": {
+            "id": "-NfeZrYGooVN7VXhMEKu",
+            "name": "While on watch duty, you notice an ancient standing stone adorned with faded symbols. As the moonlight bathes it, the symbols seem to briefly flare with an eerie glow, revealing a silent lament that seeps into the Company's hearts."
+        },
+        "-NfeZt65Qdtj8BjGXo43": {
+            "id": "-NfeZt65Qdtj8BjGXo43",
+            "name": "As you keep watch over the desolate landscape, a sudden gust of wind carries haunting melodies. Following the ethereal music, you find an abandoned harp, its strings playing by unseen hands, leaving the Company with a lingering sense of sorrow."
+        },
+        "-NfeZuqxm5Hv7jfKeJef": {
+            "id": "-NfeZuqxm5Hv7jfKeJef",
+            "name": " During your vigilant watch, you glimpse a flickering shadow on the ground. Investigating, you find an old, tattered journal with entries chronicling the descent into madness of its author, casting a pall over the Company's spirits."
+        },
+        "-NfeZxKVXqVQ3hQBpuFw": {
+            "id": "-NfeZxKVXqVQ3hQBpuFw",
+            "name": "While scanning the horizon, you see a distant figure on a hill, draped in a tattered cloak. As you approach, the figure dissolves into shadows, leaving an unshakable feeling that the land itself is watching, judging, and despairing."
+        },
+        "-NfeZzMrT67MeqdPVhmU": {
+            "id": "-NfeZzMrT67MeqdPVhmU",
+            "name": "While exploring a rocky ravine, you find ancient petroglyphs etched into the stones. The images depict scenes of suffering and torment, and the longer you gaze, the more the etchings seem to come to life, enveloping the Company in a veil of despair."
+        },
+        "-Nfe_M5PyzgMgAd3wUY-": {
+            "id": "-Nfe_M5PyzgMgAd3wUY-",
+            "name": "During your watch, you come across a field of flowers with petals resembling ghostly faces. As a mournful wind passes through, the faces seem to weep, casting an unsettling aura that lingers, heightening the Company's unease."
+        },
+        "-Nfe_OFL8SWl3aKQ3tbR": {
+            "id": "-Nfe_OFL8SWl3aKQ3tbR",
+            "name": "While scouting, you notice a lone tree with twisted branches. Its shadow on the ground forms disturbing silhouettes that seem to writhe in agony, creating an eerie scene that sends a chill through the Company."
+        },
+        "-Nfe_PvEIfFJR7RjzXBj": {
+            "id": "-Nfe_PvEIfFJR7RjzXBj",
+            "name": "As you climb a hill for a better vantage point, you witness a spectral procession of long-dead warriors. Their ethereal forms march silently, their hollow gazes fixed on the Company, leaving an indelible mark of sorrow and dread."
+        },
+        "-Nfe_SKMl1dYZdC9N00G": {
+            "id": "-Nfe_SKMl1dYZdC9N00G",
+            "name": "While exploring a dense thicket, you stumble upon a desecrated shrine covered in blackened vines. The air grows heavy with the stench of decay, and a haunting chorus of distant wails fills the Company with a sense of impending"
+        },
+        "-Nfe_V8h-nXH2qU9sKp1": {
+            "id": "-Nfe_V8h-nXH2qU9sKp1",
+            "name": "As you keep watch over the landscape, you spot a series of ancient standing stones aligned in a mysterious pattern. The stones seem to resonate with an otherworldly energy, heightening the Company's awareness of the encroaching Shadow."
+        },
+        "-Nfe_XoymfVz65eYY6ir": {
+            "id": "-Nfe_XoymfVz65eYY6ir",
+            "name": "While scanning the surroundings, you come across a forsaken well. Its depths seem bottomless, and as you peer into the darkness, you hear the haunting echoes of distant cries, instilling a deep sense of sorrow in the Company."
+        },
+        "-Nfe_cXcPDzguAteSomu": {
+            "id": "-Nfe_cXcPDzguAteSomu",
+            "name": "During your watch, you notice a gathering of shadowy figures beneath a twisted tree. As you approach, the figures dissolve into wisps of darkness, leaving only the mournful echoes of distant weeping that linger in the air, unsettling the Company."
+        },
+        "-Nfe_eH9QQUoGg2821Yu": {
+            "id": "-Nfe_eH9QQUoGg2821Yu",
+            "name": "While scanning the surroundings, you discover a crumbling ruin with inscriptions that seem to tell the tragic tale of a doomed love. The melancholic aura of the place intensifies, enveloping the Company in a sense of heartache and despair."
+        },
+        "-Nfe_fqFt_TOj8ficv2W": {
+            "id": "-Nfe_fqFt_TOj8ficv2W",
+            "name": "As you explore a narrow pass, you stumble upon a series of ancient, faded paintings on the rock walls. The scenes depict the fall of a once-mighty kingdom, and the longer you gaze, the more the images seem to seep into the Company's collective psyche, instilling a deepening sense of despair."
+        },
+        "-Nfe_hPUnIF4Kd7doTIy": {
+            "id": "-Nfe_hPUnIF4Kd7doTIy",
+            "name": "While on watch duty, you witness the sudden manifestation of ghostly apparitions. These spectral figures move through the air with silent screams, each one representing a forgotten tragedy that weighs heavily on the hearts of the Company."
+        },
+        "-Nfe_j1d62WXrlIMoFWw": {
+            "id": "-Nfe_j1d62WXrlIMoFWw",
+            "name": "During your vigilant watch, you find a forgotten shrine with wilted offerings. The air thickens with an oppressive sadness as if the very spirits of the land mourn the loss of their once sacred place, casting a shadow of despair over the Company."
+        },
+        "-Nfe_k_mOep13FA7j8WY": {
+            "id": "-Nfe_k_mOep13FA7j8WY",
+            "name": "While scouting, you stumble upon a desolate battlefield where the echoes of ancient clashes still linger. The spectral images of fallen warriors rise and march in silence, their eyes fixed on the Company, imparting a profound sense of sorrow and impending doom."
+        }
+    }
+}
